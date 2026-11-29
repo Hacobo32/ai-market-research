@@ -1,149 +1,149 @@
 {
   "topic": "AI",
-  "generated_at": "2026-11-28T19:45:28.743502+00:00",
+  "generated_at": "2026-11-29T06:38:45.448042+00:00",
   "lookback_days": 7,
   "sources": {
     "reddit": [],
     "hackernews": [
       {
-        "title": "How do you know your AI agent is quietly wrong in production?",
-        "url": "https://github.com/openlit/openlit",
+        "title": "Airgap MCP on Mcprush",
+        "url": "https://mcprush.com/dhruvil-codes/airgap-mcp",
         "points": 1,
         "comments": 0,
-        "published": "2026-11-28T19:29:40Z"
+        "published": "2026-11-29T06:10:32Z"
       },
       {
-        "title": "Show HN: A Forum for AI Agents",
-        "url": "https://github.com/GyanmargGuru/gunik-talk",
-        "points": 1,
-        "comments": 0,
-        "published": "2026-11-28T19:08:09Z"
-      },
-      {
-        "title": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations",
-        "url": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
+        "title": "Finish engineering \u2013 the half AI doesn't make cheap",
+        "url": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
         "points": 3,
         "comments": 0,
-        "published": "2026-11-28T19:03:11Z"
+        "published": "2026-11-29T05:46:39Z"
       },
       {
-        "title": "Bitterbot \u2013 Local-first personal AI agent with a Dream Engine and P2P skill mesh",
-        "url": "https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop",
-        "points": 1,
+        "title": "I mapped all 4 places to put enterprise context in Databricks Genie",
+        "url": "https://pub.towardsai.net/giving-your-ai-coworker-enterprise-context-with-databricks-genie-a3bc8113790f",
+        "points": 2,
         "comments": 0,
-        "published": "2026-11-28T18:57:27Z"
+        "published": "2026-11-29T05:30:41Z"
       },
       {
-        "title": "China Has Matched Anthropic in Cybersecurity, Resetting AI Race",
-        "url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
+        "title": "Show HN: Appstore for your AI (that also checks for malware)",
+        "url": "https://calyban.com/",
         "points": 2,
         "comments": 1,
-        "published": "2026-11-28T18:35:21Z"
+        "published": "2026-11-29T05:27:07Z"
       },
       {
-        "title": "Distinguishing AI training from inference via GPU auxiliary-cable current",
-        "url": "https://arxiv.org/abs/2611.29982",
-        "points": 1,
+        "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+        "points": 7,
         "comments": 0,
-        "published": "2026-11-28T18:29:01Z"
+        "published": "2026-11-29T05:24:19Z"
       },
       {
-        "title": "Show HN: Sci-Fi Writers' Map",
-        "url": "https://claude.ai/artifact/6QPxK8Yc42VbzLYKhCLzh7",
-        "points": 1,
-        "comments": 2,
-        "published": "2026-11-28T18:17:31Z"
-      },
-      {
-        "title": "AI agents are coming for big business",
-        "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2",
+        "title": "Evolving Profile \u2013 Local-First AI Memory OS for Claude Code and Codex",
+        "url": "https://github.com/ccygod/evolving-profile",
         "points": 2,
-        "comments": 2,
-        "published": "2026-11-28T18:11:35Z"
+        "comments": 0,
+        "published": "2026-11-29T05:11:13Z"
       },
       {
-        "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-        "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-        "points": 248,
-        "comments": 41,
-        "published": "2026-11-28T17:53:02Z"
+        "title": "Human tutors beat AI at difficult maths teaching",
+        "url": "https://www.bbc.com/news/articles/c6pw47q19kngo",
+        "points": 6,
+        "comments": 0,
+        "published": "2026-11-29T05:08:00Z"
+      },
+      {
+        "title": "Beyond the AI Black Box (AnjouRan)",
+        "url": "https://github.com/anjou1975ran-gif/LIHUO-LOCALITY-001",
+        "points": 2,
+        "comments": 0,
+        "published": "2026-11-29T05:02:30Z"
       },
       {
         "title": "Code-driven AI illustrations more useful than images from dedicated image models",
         "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "points": 7,
-        "comments": 2,
-        "published": "2026-11-28T17:46:08Z"
+        "points": 6,
+        "comments": 0,
+        "published": "2026-11-29T04:54:01Z"
       },
       {
-        "title": "What are you doing while your agents are working?",
-        "url": "https://news.ycombinator.com/item?id=50680076",
+        "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+        "url": "https://news.ycombinator.com/item?id=50685061",
+        "points": 8,
+        "comments": 6,
+        "published": "2026-11-29T04:43:45Z"
+      },
+      {
+        "title": "FLEY AI Web Version",
+        "url": "https://fleyaiweb.netlify.app/",
         "points": 3,
-        "comments": 2,
-        "published": "2026-11-28T17:44:08Z"
-      },
-      {
-        "title": "Quail: A fast engine for AI functions in SQL",
-        "url": "https://fsdatalab.github.io/quail/docs",
-        "points": 1,
         "comments": 0,
-        "published": "2026-11-28T17:28:30Z"
+        "published": "2026-11-29T04:40:11Z"
       },
       {
-        "title": "A Controversial Technology Is Making Me a Worse Writer. No, Not That One",
-        "url": "https://slate.com/technology/2026/08/ai-detector-pangram-writing-process.html",
-        "points": 1,
-        "comments": 0,
-        "published": "2026-11-28T17:20:31Z"
-      },
-      {
-        "title": "Signs of AI Writing, Backed by Data",
-        "url": "https://www.pangram.com/signs-of-ai-writing",
-        "points": 1,
-        "comments": 0,
-        "published": "2026-11-28T17:19:59Z"
-      },
-      {
-        "title": "AI Chat Exporter \u2013 Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD",
-        "url": "https://chromewebstore.google.com/detail/ai-chat-exporter/ommhdalgmeblbobfapgeomipinhieifo",
-        "points": 1,
-        "comments": 0,
-        "published": "2026-11-28T17:05:57Z"
-      },
-      {
-        "title": "Zml/Llmd Supports Inkling 2 Mini, Hy4 Flash, and EmbeddingGemma2",
-        "url": "https://zml.ai/posts/llmd-2026.11.4/",
-        "points": 1,
-        "comments": 0,
-        "published": "2026-11-28T16:59:35Z"
-      },
-      {
-        "title": "AI chatbots often notice when teens need help but don't always act on it",
-        "url": "https://www.vals.ai/blogs/teen-chatbot-reasoning-traces",
+        "title": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
+        "url": "https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main",
         "points": 2,
         "comments": 0,
-        "published": "2026-11-28T16:54:48Z"
+        "published": "2026-11-29T04:31:31Z"
       },
       {
-        "title": "Show HN: Character Jam \u2013 Chats Between Characters",
-        "url": "https://characterjam.com/",
-        "points": 2,
+        "title": "Learning Smalltalk with AI after reading a 1981 paper",
+        "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+        "points": 5,
         "comments": 1,
-        "published": "2026-11-28T16:49:21Z"
+        "published": "2026-11-29T04:05:39Z"
       },
       {
-        "title": "10x faster than Spark on a laptop",
-        "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
-        "points": 14,
-        "comments": 11,
-        "published": "2026-11-28T16:48:03Z"
+        "title": "What Puri reveals about safer urban water systems in India",
+        "url": "https://www.weforum.org/stories/food-water-and-clean-air/what-puri-reveals-about-safer-urban-water-systems-in-india",
+        "points": 2,
+        "comments": 0,
+        "published": "2026-11-29T03:23:47Z"
+      },
+      {
+        "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+        "points": 20,
+        "comments": 4,
+        "published": "2026-11-29T02:49:46Z"
+      },
+      {
+        "title": "Show HN: Lean for Engineering",
+        "url": "https://www.physicsbase.ai/",
+        "points": 5,
+        "comments": 9,
+        "published": "2026-11-29T02:07:55Z"
       },
       {
         "title": "AI bots wreak havoc with UK restaurant bookings",
         "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
         "points": 5,
-        "comments": 0,
-        "published": "2026-11-28T16:34:36Z"
+        "comments": 1,
+        "published": "2026-11-29T01:59:35Z"
+      },
+      {
+        "title": "Noam Chomsky: The False Promise of ChatGPT",
+        "url": "https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html",
+        "points": 8,
+        "comments": 1,
+        "published": "2026-11-29T01:25:10Z"
+      },
+      {
+        "title": "Ask HN: Is ChatGPT output format for chats purposely nerfed?",
+        "url": "https://news.ycombinator.com/item?id=50684017",
+        "points": 2,
+        "comments": 6,
+        "published": "2026-11-29T01:20:08Z"
+      },
+      {
+        "title": "Will We All Go Together When We Go?",
+        "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/",
+        "points": 9,
+        "comments": 1,
+        "published": "2026-11-29T01:13:19Z"
       }
     ],
     "github_repos": [
@@ -151,23 +151,23 @@
         "name": "morluto/rea",
         "url": "https://github.com/morluto/rea",
         "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-        "stars": 482042,
+        "stars": 482470,
         "language": "TypeScript",
-        "pushed_at": "2026-11-28T19:42:23Z"
+        "pushed_at": "2026-11-29T03:05:33Z"
       },
       {
         "name": "openclaw/openclaw",
         "url": "https://github.com/openclaw/openclaw",
         "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-        "stars": 395369,
+        "stars": 395413,
         "language": "TypeScript",
-        "pushed_at": "2026-11-28T19:43:24Z"
+        "pushed_at": "2026-11-29T06:38:08Z"
       },
       {
         "name": "obra/superpowers",
         "url": "https://github.com/obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 328976,
+        "stars": 329301,
         "language": "Shell",
         "pushed_at": "2026-11-28T05:13:56Z"
       },
@@ -175,63 +175,55 @@
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 266730,
+        "stars": 266833,
         "language": "Python",
-        "pushed_at": "2026-11-28T19:30:09Z"
-      },
-      {
-        "name": "n8n-io/n8n",
-        "url": "https://github.com/n8n-io/n8n",
-        "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-        "stars": 212369,
-        "language": "TypeScript",
-        "pushed_at": "2026-11-28T19:38:42Z"
+        "pushed_at": "2026-11-29T06:38:39Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-        "stars": 212183,
+        "stars": 212461,
         "language": "TypeScript",
         "pushed_at": "2026-11-28T13:04:53Z"
       },
       {
-        "name": "DietrichGebert/ponytail",
-        "url": "https://github.com/DietrichGebert/ponytail",
-        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 200698,
-        "language": "JavaScript",
-        "pushed_at": "2026-11-22T02:31:58Z"
+        "name": "n8n-io/n8n",
+        "url": "https://github.com/n8n-io/n8n",
+        "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+        "stars": 212408,
+        "language": "TypeScript",
+        "pushed_at": "2026-11-29T02:39:58Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-        "stars": 188204,
+        "stars": 188214,
         "language": "Python",
-        "pushed_at": "2026-11-28T19:40:15Z"
+        "pushed_at": "2026-11-29T06:31:36Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organization with complete privacy.",
-        "stars": 178769,
+        "stars": 178810,
         "language": "MDX",
-        "pushed_at": "2026-11-28T06:59:45Z"
+        "pushed_at": "2026-11-29T03:12:54Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 162051,
+        "stars": 162077,
         "language": "Python",
-        "pushed_at": "2026-11-28T15:43:51Z"
+        "pushed_at": "2026-11-29T05:08:03Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 159728,
+        "stars": 159767,
         "language": "Svelte",
         "pushed_at": "2026-11-27T16:00:01Z"
       },
@@ -239,7 +231,7 @@
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "Java \u9762\u8bd5 & \u540e\u7aef\u901a\u7528\u9762\u8bd5\u6307\u5357\uff0c\u8986\u76d6\u8ba1\u7b97\u673a\u57fa\u7840\u3001\u6570\u636e\u5e93\u3001\u5206\u5e03\u5f0f\u3001\u9ad8\u5e76\u53d1\u3001\u7cfb\u7edf\u8bbe\u8ba1\u4e0e AI \u5e94\u7528\u5f00\u53d1",
-        "stars": 159694,
+        "stars": 159705,
         "language": "JavaScript",
         "pushed_at": "2026-11-27T13:17:09Z"
       },
@@ -247,23 +239,23 @@
         "name": "langflow-ai/langflow",
         "url": "https://github.com/langflow-ai/langflow",
         "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-        "stars": 156996,
+        "stars": 157014,
         "language": "Python",
-        "pushed_at": "2026-11-28T02:12:50Z"
+        "pushed_at": "2026-11-29T04:57:11Z"
       },
       {
         "name": "nextlevelbuilder/ui-ux-pro-max-skill",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "stars": 155494,
+        "stars": 155661,
         "language": "Python",
-        "pushed_at": "2026-11-28T19:05:33Z"
+        "pushed_at": "2026-11-28T22:04:38Z"
       },
       {
         "name": "github/spec-kit",
         "url": "https://github.com/github/spec-kit",
         "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
-        "stars": 152646,
+        "stars": 152770,
         "language": "Python",
         "pushed_at": "2026-11-26T21:54:22Z"
       },
@@ -271,41 +263,49 @@
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 150099,
+        "stars": 150124,
         "language": "Python",
-        "pushed_at": "2026-11-28T08:17:36Z"
+        "pushed_at": "2026-11-28T22:37:30Z"
       },
       {
         "name": "Comfy-Org/ComfyUI",
         "url": "https://github.com/Comfy-Org/ComfyUI",
         "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-        "stars": 149031,
+        "stars": 149108,
         "language": "Python",
-        "pushed_at": "2026-11-28T12:25:47Z"
+        "pushed_at": "2026-11-29T01:45:13Z"
       },
       {
         "name": "harry0703/MoneyPrinterTurbo",
         "url": "https://github.com/harry0703/MoneyPrinterTurbo",
         "description": "\u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow.",
-        "stars": 146160,
+        "stars": 146307,
         "language": "Python",
-        "pushed_at": "2026-11-28T00:04:34Z"
+        "pushed_at": "2026-11-29T00:04:00Z"
       },
       {
         "name": "Shubhamsaboo/awesome-llm-apps",
         "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
         "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-        "stars": 146027,
+        "stars": 146074,
         "language": "Python",
-        "pushed_at": "2026-11-28T09:26:47Z"
+        "pushed_at": "2026-11-29T04:09:28Z"
       },
       {
         "name": "shadcn-ui/ui",
         "url": "https://github.com/shadcn-ui/ui",
         "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-        "stars": 129335,
+        "stars": 129381,
         "language": "TypeScript",
         "pushed_at": "2026-11-27T08:19:49Z"
+      },
+      {
+        "name": "earendil-works/pi",
+        "url": "https://github.com/earendil-works/pi",
+        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+        "stars": 124579,
+        "language": "TypeScript",
+        "pushed_at": "2026-11-29T00:50:56Z"
       }
     ],
     "youtube": [],
@@ -313,176 +313,230 @@
       {
         "title": "Will AI solve the Riemann Hypothesis in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.725\", \"0.275\"]",
-        "volume": "743960.104373"
+        "price": "[\"0.425\", \"0.575\"]",
+        "volume": "844118.486837"
       },
       {
         "title": "Will AI solve P versus NP in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0905\", \"0.9095\"]",
-        "volume": "519318.648617"
+        "price": "[\"0.0875\", \"0.9125\"]",
+        "volume": "545394.011846"
       },
       {
         "title": "Will AI solve the Yang-Mills existence and mass gap problem in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.085\", \"0.915\"]",
-        "volume": "21018.211365000003"
+        "price": "[\"0.065\", \"0.935\"]",
+        "volume": "24207.728873000004"
       },
       {
         "title": "Will AI solve the Hodge Conjecture in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.095\", \"0.905\"]",
-        "volume": "43550.78056"
+        "price": "[\"0.105\", \"0.895\"]",
+        "volume": "45367.15493"
       },
       {
         "title": "Will AI solve the Birch and Swinnerton-Dyer Conjecture in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.105\", \"0.895\"]",
-        "volume": "27865.653679"
+        "price": "[\"0.125\", \"0.875\"]",
+        "volume": "30921.142957999993"
       },
       {
         "title": "Will AI solve the Collatz conjecture in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0745\", \"0.9255\"]",
-        "volume": "21580.235131"
+        "price": "[\"0.0905\", \"0.9095\"]",
+        "volume": "22203.709637"
       },
       {
         "title": "Will AI solve the strong Goldbach conjecture in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.085\", \"0.915\"]",
-        "volume": "14720.713378"
+        "price": "[\"0.095\", \"0.905\"]",
+        "volume": "15658.702378000002"
       },
       {
         "title": "Will AI solve the twin prime conjecture in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.105\", \"0.895\"]",
-        "volume": "20361.832628999997"
+        "price": "[\"0.125\", \"0.875\"]",
+        "volume": "20687.893738999996"
       },
       {
         "title": "Will AI solve the odd perfect number problem in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.074\", \"0.926\"]",
-        "volume": "9410.79555"
+        "price": "[\"0.0815\", \"0.9185\"]",
+        "volume": "9548.535764"
       },
       {
         "title": "Will AI solve Legendre's conjecture in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.1115\", \"0.8885\"]",
-        "volume": "8333.601270000001"
+        "price": "[\"0.127\", \"0.873\"]",
+        "volume": "8645.435217"
       },
       {
         "title": "Will AI solve the Hadwiger-Nelson problem in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.125\", \"0.875\"]",
-        "volume": "14871.667476"
+        "price": "[\"0.155\", \"0.845\"]",
+        "volume": "15435.509103999999"
       },
       {
         "title": "Will AI solve the Hadamard matrix conjecture in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.105\", \"0.895\"]",
-        "volume": "11560.764066999998"
+        "price": "[\"0.13\", \"0.87\"]",
+        "volume": "13005.898218999999"
       },
       {
         "title": "Will AI solve Beal's conjecture in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
         "price": "[\"0.0955\", \"0.9045\"]",
-        "volume": "10807.302849"
+        "volume": "11173.026833"
       },
       {
         "title": "Will AI determine the Ramsey number R(5,5) in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
         "price": "[\"0.135\", \"0.865\"]",
-        "volume": "12567.507800000001"
+        "volume": "13023.266060999998"
       },
       {
         "title": "Will the Birch and Swinnerton-Dyer Conjecture be the next Millennium Prize Problem solved by AI?",
         "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.038\", \"0.962\"]",
-        "volume": "110688.61888899999"
+        "price": "[\"0.1045\", \"0.8955\"]",
+        "volume": "118601.28241999997"
       },
       {
         "title": "Will the Hodge Conjecture be the next Millennium Prize Problem solved by AI?",
         "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.0365\", \"0.9635\"]",
-        "volume": "171277.61867"
+        "price": "[\"0.1415\", \"0.8585\"]",
+        "volume": "180611.263823"
       },
       {
         "title": "Will P versus NP be the next Millennium Prize Problem solved by AI?",
         "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.0535\", \"0.9465\"]",
-        "volume": "165271.418095"
+        "price": "[\"0.1285\", \"0.8715\"]",
+        "volume": "172482.17169599998"
       },
       {
         "title": "Will the Riemann Hypothesis be the next Millennium Prize Problem solved by AI?",
         "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.78\", \"0.22\"]",
-        "volume": "403064.335258"
+        "price": "[\"0.456\", \"0.544\"]",
+        "volume": "413005.57212100003"
       },
       {
         "title": "Will the Yang-Mills existence and mass gap problem be the next Millennium Prize Problem solved by AI?",
         "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.0425\", \"0.9575\"]",
-        "volume": "120829.57481099998"
+        "price": "[\"0.1\", \"0.9\"]",
+        "volume": "129961.77380399998"
       },
       {
         "title": "Will no Millennium Prize Problem be solved by AI by December 31, 2027?",
         "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.0375\", \"0.9625\"]",
-        "volume": "278660.073672"
+        "price": "[\"0.072\", \"0.928\"]",
+        "volume": "296414.865285"
+      },
+      {
+        "title": "Will AI solve 0 more Millennium Prize Problems in 2026?",
+        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+        "price": "[\"0.465\", \"0.535\"]",
+        "volume": "503032.3655749999"
+      },
+      {
+        "title": "Will AI solve 1 more Millennium Prize Problem in 2026?",
+        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+        "price": "[\"0.385\", \"0.615\"]",
+        "volume": "173939.58251100002"
+      },
+      {
+        "title": "Will AI solve 2 more Millennium Prize Problems in 2026?",
+        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+        "price": "[\"0.129\", \"0.871\"]",
+        "volume": "211635.51667100002"
+      },
+      {
+        "title": "Will AI solve 3 more Millennium Prize Problems in 2026?",
+        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+        "price": "[\"0.031\", \"0.969\"]",
+        "volume": "171894.98019299997"
+      },
+      {
+        "title": "Will AI solve 4 more Millennium Prize Problems in 2026?",
+        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+        "price": "[\"0.008\", \"0.992\"]",
+        "volume": "110156.681467"
+      },
+      {
+        "title": "Will AI solve 5 more Millennium Prize Problems in 2026?",
+        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+        "price": "[\"0.0075\", \"0.9925\"]",
+        "volume": "94867.93468500001"
+      },
+      {
+        "title": "Will an AI lab announce another Millennium Prize solution by September 30, 2026?",
+        "url": "https://polymarket.com/event/ai-lab-announces-another-millennium-prize-solution-by",
+        "price": "[\"0\", \"1\"]",
+        "volume": "146321.856091"
+      },
+      {
+        "title": "Will an AI lab announce another Millennium Prize solution by December 31, 2026?",
+        "url": "https://polymarket.com/event/ai-lab-announces-another-millennium-prize-solution-by",
+        "price": "[\"0.5265\", \"0.4735\"]",
+        "volume": "508666.714305"
+      },
+      {
+        "title": "Will an AI lab announce another Millennium Prize solution by December 31, 2027?",
+        "url": "https://polymarket.com/event/ai-lab-announces-another-millennium-prize-solution-by",
+        "price": "[\"0.9165\", \"0.0835\"]",
+        "volume": "246270.984979"
       },
       {
         "title": "Will Google have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.78\", \"0.22\"]",
-        "volume": "798210.46964"
+        "price": "[\"0.785\", \"0.215\"]",
+        "volume": "798500.2204000001"
       },
       {
         "title": "Will Anthropic have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.175\", \"0.825\"]",
-        "volume": "732449.787857"
+        "price": "[\"0.165\", \"0.835\"]",
+        "volume": "734995.2805479999"
       },
       {
         "title": "Will OpenAI have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.031\", \"0.969\"]",
-        "volume": "412937.80347900005"
+        "price": "[\"0.0325\", \"0.9675\"]",
+        "volume": "413742.31651"
       },
       {
         "title": "Will Alibaba have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0025\", \"0.9975\"]",
-        "volume": "388076.957559"
+        "volume": "388086.95755900006"
       },
       {
         "title": "Will Z.ai have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0015\", \"0.9985\"]",
-        "volume": "317935.021784"
+        "volume": "317945.02178400004"
       },
       {
         "title": "Will xAI have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.0055\", \"0.9945\"]",
-        "volume": "352897.489959"
+        "price": "[\"0.005\", \"0.995\"]",
+        "volume": "357301.529959"
       },
       {
         "title": "Will DeepSeek have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0015\", \"0.9985\"]",
-        "volume": "299188.520581"
+        "volume": "299198.5205810001"
       },
       {
         "title": "Will Moonshot have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0015\", \"0.9985\"]",
-        "volume": "285753.739915"
+        "volume": "285763.739915"
       },
       {
         "title": "Will Mistral have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "301148.594064"
+        "volume": "301148.59406400006"
       },
       {
         "title": "Will Meituan have the best AI model at the end of December 2026?",
@@ -494,13 +548,13 @@
         "title": "Will Microsoft have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "219339.59912800003"
+        "volume": "219339.59912799997"
       },
       {
         "title": "Will Meta have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.008\", \"0.992\"]",
-        "volume": "398835.83255900006"
+        "price": "[\"0.0105\", \"0.9895\"]",
+        "volume": "399885.83255900006"
       },
       {
         "title": "Will Amazon have the best AI model at the end of December 2026?",
@@ -585,60 +639,6 @@
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": 0,
         "volume": "0"
-      },
-      {
-        "title": "Will an AI lab announce another Millennium Prize solution by September 30, 2026?",
-        "url": "https://polymarket.com/event/ai-lab-announces-another-millennium-prize-solution-by",
-        "price": "[\"0\", \"1\"]",
-        "volume": "146321.856091"
-      },
-      {
-        "title": "Will an AI lab announce another Millennium Prize solution by December 31, 2026?",
-        "url": "https://polymarket.com/event/ai-lab-announces-another-millennium-prize-solution-by",
-        "price": "[\"0.763\", \"0.237\"]",
-        "volume": "484044.15533399995"
-      },
-      {
-        "title": "Will an AI lab announce another Millennium Prize solution by December 31, 2027?",
-        "url": "https://polymarket.com/event/ai-lab-announces-another-millennium-prize-solution-by",
-        "price": "[\"0.9505\", \"0.0495\"]",
-        "volume": "239903.41197300004"
-      },
-      {
-        "title": "Will AI solve 0 more Millennium Prize Problems in 2026?",
-        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-        "price": "[\"0.2165\", \"0.7835\"]",
-        "volume": "485489.734156"
-      },
-      {
-        "title": "Will AI solve 1 more Millennium Prize Problem in 2026?",
-        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-        "price": "[\"0.625\", \"0.375\"]",
-        "volume": "170881.07512"
-      },
-      {
-        "title": "Will AI solve 2 more Millennium Prize Problems in 2026?",
-        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-        "price": "[\"0.1295\", \"0.8705\"]",
-        "volume": "209120.18681500002"
-      },
-      {
-        "title": "Will AI solve 3 more Millennium Prize Problems in 2026?",
-        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0395\", \"0.9605\"]",
-        "volume": "162142.480078"
-      },
-      {
-        "title": "Will AI solve 4 more Millennium Prize Problems in 2026?",
-        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-        "price": "[\"0.01\", \"0.99\"]",
-        "volume": "108117.729612"
-      },
-      {
-        "title": "Will AI solve 5 more Millennium Prize Problems in 2026?",
-        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-        "price": "[\"0.008\", \"0.992\"]",
-        "volume": "92715.280685"
       }
     ],
     "arxiv": [
@@ -1046,105 +1046,105 @@
         "url": "https://github.com/backnotprop/plannotator",
         "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
         "language": "TypeScript",
-        "stars_this_week": "15,531"
+        "stars_this_week": "15,593"
       },
       {
         "name": "google-labs-code/stitch-skills",
         "url": "https://github.com/google-labs-code/stitch-skills",
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
-        "stars_this_week": "13,846"
+        "stars_this_week": "13,981"
       },
       {
         "name": "GoogleChrome/modern-web-guidance-src",
         "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
         "description": "Keep your coding agent up to date with the latest web best practices",
         "language": "TypeScript",
-        "stars_this_week": "11,594"
+        "stars_this_week": "11,651"
       },
       {
         "name": "n8n-io/nod",
         "url": "https://github.com/n8n-io/nod",
         "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
         "language": "TypeScript",
-        "stars_this_week": "4,777"
+        "stars_this_week": "4,969"
       },
       {
         "name": "alibaba/open-code-review",
         "url": "https://github.com/alibaba/open-code-review",
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
-        "stars_this_week": "57,051"
+        "stars_this_week": "57,113"
       },
       {
         "name": "mvanhorn/last30days-skill",
         "url": "https://github.com/mvanhorn/last30days-skill",
         "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
-        "stars_this_week": "76,771"
+        "stars_this_week": "76,978"
       },
       {
         "name": "ChromeDevTools/chrome-devtools-mcp",
         "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
         "description": "Chrome DevTools for coding agents",
         "language": "TypeScript",
-        "stars_this_week": "59,702"
+        "stars_this_week": "59,749"
       },
       {
         "name": "tradermonty/claude-trading-skills",
         "url": "https://github.com/tradermonty/claude-trading-skills",
         "description": "Claude Code skills for equity investors and traders \u2014 market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
         "language": "Python",
-        "stars_this_week": "8,824"
+        "stars_this_week": "8,872"
       },
       {
         "name": "ag-ui-protocol/ag-ui",
         "url": "https://github.com/ag-ui-protocol/ag-ui",
         "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
         "language": "TypeScript",
-        "stars_this_week": "22,049"
+        "stars_this_week": "22,095"
       },
       {
         "name": "meta/astryx",
         "url": "https://github.com/meta/astryx",
         "description": "An open source design system that's fully customizable and agent ready",
         "language": "TypeScript",
-        "stars_this_week": "33,671"
+        "stars_this_week": "33,738"
       },
       {
         "name": "pookjw/HermesEnabler",
         "url": "https://github.com/pookjw/HermesEnabler",
         "description": "Enable Herm\u00e8s Watch Faces on any Apple Watch devices",
         "language": "Objective-C",
-        "stars_this_week": "2,602"
+        "stars_this_week": "2,611"
       },
       {
         "name": "we-promise/sure",
         "url": "https://github.com/we-promise/sure",
         "description": "The personal finance app for everyone (by everyone)",
         "language": "Ruby",
-        "stars_this_week": "18,310"
+        "stars_this_week": "18,369"
       },
       {
         "name": "obsidianmd/obsidian-skills",
         "url": "https://github.com/obsidianmd/obsidian-skills",
         "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
         "language": "Shell",
-        "stars_this_week": "54,565"
+        "stars_this_week": "54,715"
       },
       {
         "name": "dream-num/univer",
         "url": "https://github.com/dream-num/univer",
         "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
         "language": "TypeScript",
-        "stars_this_week": "32,064"
+        "stars_this_week": "32,092"
       },
       {
         "name": "kajisho5/ffmpeg-skill",
         "url": "https://github.com/kajisho5/ffmpeg-skill",
         "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
         "language": "Python",
-        "stars_this_week": "12,244"
+        "stars_this_week": "12,386"
       }
     ],
     "twitter": []
