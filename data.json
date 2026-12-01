@@ -1,149 +1,149 @@
 {
   "topic": "AI",
-  "generated_at": "2026-11-30T07:19:41.015455+00:00",
+  "generated_at": "2026-12-01T01:32:26.502702+00:00",
   "lookback_days": 7,
   "sources": {
     "reddit": [],
     "hackernews": [
       {
-        "title": "I Build Engines Before I Build AI Agents\uff1f",
-        "url": "https://www.reddit.com/r/AI_Agents/comments/1y7oaqc/why_i_build_engines_before_i_build_ai_agents/",
+        "title": "RAM prices could be cut in half in 2028 and even hit \"pre-AI pricing\"",
+        "url": "https://www.windowslatest.com/2026/11/30/ram-prices-could-be-cut-in-half-in-2028-and-even-hit-pre-ai-pricing-analysts-say-but-micron-and-sk-hynix-warn-the-shortage-isnt-ending/",
         "points": 1,
         "comments": 0,
-        "published": "2026-11-30T06:37:34Z"
+        "published": "2026-12-01T01:27:44Z"
       },
       {
-        "title": "Show HN: MinGent \u2013 A supply-chain-resistant AI agent for Windows",
-        "url": "https://mingent.org/",
-        "points": 3,
+        "title": "It's Getting Hard to Ignore AI [video]",
+        "url": "https://www.youtube.com/watch?v=cj9MZ3xItao",
+        "points": 1,
         "comments": 0,
-        "published": "2026-11-30T05:55:21Z"
+        "published": "2026-12-01T01:27:08Z"
       },
       {
-        "title": "Acorn \u2013 earn money running AI jobs on your Mac",
-        "url": "https://acorncompute.com/",
-        "points": 3,
+        "title": "Kradle evaluates frontier AI in multi\u2011agent, dynamic, Minecraft worlds",
+        "url": "https://www.kradle.ai",
+        "points": 1,
         "comments": 0,
-        "published": "2026-11-30T05:48:00Z"
+        "published": "2026-12-01T01:20:47Z"
       },
       {
-        "title": "Winning Comma AI's PCB Golf Contest",
-        "url": "https://anasmalas.com/7999/",
+        "title": "Privacy first trustworthy AI is here",
+        "url": "https://github.com/MSkill1/zynkbot",
+        "points": 1,
+        "comments": 0,
+        "published": "2026-12-01T01:20:39Z"
+      },
+      {
+        "title": "Stop Reading AI-Generated Code. Start Verifying It",
+        "url": "https://choutos.codeberg.page/blog/posts/stop-reading-ai-generated-code/",
         "points": 2,
-        "comments": 0,
-        "published": "2026-11-30T05:46:38Z"
-      },
-      {
-        "title": "Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)",
-        "url": "https://keen.cloud",
-        "points": 2,
-        "comments": 0,
-        "published": "2026-11-30T05:17:44Z"
-      },
-      {
-        "title": "Full water bottles may soon pass US airport security",
-        "url": "https://www.executivetraveller.com/tsa-precheck-full-water-bottles",
-        "points": 2,
-        "comments": 0,
-        "published": "2026-11-30T05:15:15Z"
-      },
-      {
-        "title": "I built a open source firewall for AI agents because prompts aren't security",
-        "url": "https://quaspar.com/technologies/charavyuha",
-        "points": 3,
-        "comments": 0,
-        "published": "2026-11-30T05:03:18Z"
-      },
-      {
-        "title": "TypeFlow \u2013 Your AI-Powered Keyboard and Writing Assistant",
-        "url": "https://apps.apple.com/in/app/typeflow-ai-keyboard-writer/id6478379763",
-        "points": 3,
         "comments": 1,
-        "published": "2026-11-30T04:59:43Z"
+        "published": "2026-12-01T00:51:51Z"
       },
       {
-        "title": "Show HN: FOSS identity-based sandbox platform on K8s that eliminates credentials",
-        "url": "https://github.com/octelium/cordium",
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "points": 1,
+        "comments": 0,
+        "published": "2026-12-01T00:47:56Z"
+      },
+      {
+        "title": "AI helps a robot dog go on a solo hike in the Swiss Alps",
+        "url": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html",
+        "points": 1,
+        "comments": 0,
+        "published": "2026-12-01T00:46:18Z"
+      },
+      {
+        "title": "The Organizational AI Gap",
+        "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+        "points": 2,
+        "comments": 0,
+        "published": "2026-12-01T00:41:43Z"
+      },
+      {
+        "title": "GPT-6 Astra sabotages AI safety efforts",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+        "points": 82,
+        "comments": 30,
+        "published": "2026-12-01T00:22:15Z"
+      },
+      {
+        "title": "AI Gas Price Platform Sued for Alleged Price Fixing",
+        "url": "https://gizmodo.com/ai-pricing-platform-used-by-major-gas-stations-sued-for-alleged-price-fixing-2000846974",
+        "points": 1,
+        "comments": 1,
+        "published": "2026-12-01T00:19:56Z"
+      },
+      {
+        "title": "Valve cancels Steam Next Fest due to AI slop",
+        "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
         "points": 4,
-        "comments": 0,
-        "published": "2026-11-30T04:28:48Z"
-      },
-      {
-        "title": "Ask HN: What does the future of AI look like?",
-        "url": "https://news.ycombinator.com/item?id=50695640",
-        "points": 3,
-        "comments": 2,
-        "published": "2026-11-30T04:08:09Z"
-      },
-      {
-        "title": "Ask HN: Is AI making you gain weight?",
-        "url": "https://news.ycombinator.com/item?id=50695592",
-        "points": 6,
-        "comments": 4,
-        "published": "2026-11-30T03:59:57Z"
-      },
-      {
-        "title": "Ask HN: I can't come to a conclusion about AI. What should I do?",
-        "url": "https://news.ycombinator.com/item?id=50695529",
-        "points": 3,
-        "comments": 2,
-        "published": "2026-11-30T03:47:59Z"
-      },
-      {
-        "title": "AI and the Burden of Thinking",
-        "url": "https://journal.nyphilosophy.org/p/ai-and-the-burden-of-thinking",
-        "points": 2,
-        "comments": 0,
-        "published": "2026-11-30T03:31:09Z"
-      },
-      {
-        "title": "Show HN: Sibuna \u2013 A FOSS easy clustered load balancer to protect from AI bots",
-        "url": "https://github.com/insanai/sibuna",
-        "points": 1,
-        "comments": 0,
-        "published": "2026-11-30T03:26:08Z"
-      },
-      {
-        "title": "WPML vs. Gato: what it's like to translate a WooCommerce shop with each",
-        "url": "https://gatoaitranslations.com/blog/wpml-vs-gato-ai-translations",
-        "points": 1,
-        "comments": 0,
-        "published": "2026-11-30T03:00:00Z"
-      },
-      {
-        "title": "Show HN: InkFolio \u2013 Handwritten notes app with AI for iPad and iPhone",
-        "url": "https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573",
-        "points": 2,
-        "comments": 1,
-        "published": "2026-11-30T02:38:45Z"
-      },
-      {
-        "title": "We Built an AI Coworker at YC That You Can Use for Free [video]",
-        "url": "https://www.youtube.com/watch?v=2e0fJekCBxk",
-        "points": 2,
-        "comments": 1,
-        "published": "2026-11-30T01:32:17Z"
-      },
-      {
-        "title": "Show HN: Ask for anything, we'll find the person who can help",
-        "url": "https://www.matchclick.ai/",
-        "points": 2,
-        "comments": 1,
-        "published": "2026-11-30T00:45:09Z"
-      },
-      {
-        "title": "Eve's Revenge: What If AI Breaks RSA?",
-        "url": "https://niyikiza.com/posts/eves-revenge/",
-        "points": 18,
-        "comments": 5,
-        "published": "2026-11-30T00:23:09Z"
-      },
-      {
-        "title": "Tim Bray: Can AI Be Made Ethical?",
-        "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
-        "points": 18,
         "comments": 3,
-        "published": "2026-11-30T00:11:34Z"
+        "published": "2026-12-01T00:17:23Z"
+      },
+      {
+        "title": "Quadric Gets Loopy: Inkling 2 Mini on the Chimera GPNPU in a Few Hours",
+        "url": "https://quadric.ai/blog/quadric-gets-loopy-inkling-2-mini-looped-transformer-gpnpu",
+        "points": 1,
+        "comments": 0,
+        "published": "2026-12-01T00:15:34Z"
+      },
+      {
+        "title": "Advice buying local AI machine",
+        "url": "https://news.ycombinator.com/item?id=50708743",
+        "points": 4,
+        "comments": 6,
+        "published": "2026-12-01T00:09:02Z"
+      },
+      {
+        "title": "AI Awards for Atari",
+        "url": "https://ai-awards-for-atari.github.io/2026/",
+        "points": 1,
+        "comments": 2,
+        "published": "2026-11-30T23:54:40Z"
+      },
+      {
+        "title": "AI, Crypto, and Quantum Computers. What Anthropic's announcement means for us.",
+        "url": "https://community.safebots.ai/t/ai-crypto-and-quantum-computers/47",
+        "points": 1,
+        "comments": 0,
+        "published": "2026-11-30T23:47:05Z"
+      },
+      {
+        "title": "A magazine editor tries to defend AI writing",
+        "url": "https://chengela.substack.com/p/an-editor-tries-to-defend-ai-writing",
+        "points": 1,
+        "comments": 1,
+        "published": "2026-11-30T23:46:17Z"
+      },
+      {
+        "title": "Michael Nielsen takes down his free AI textbook after 13 years",
+        "url": "https://maccus.fr/en/michael-nielsen-deep-learning-book/",
+        "points": 1,
+        "comments": 0,
+        "published": "2026-11-30T23:46:16Z"
+      },
+      {
+        "title": "A year of building a game with AI coding agents",
+        "url": "https://rjcorwin.github.io/blog/a-year-of-coding-with-ai.html",
+        "points": 1,
+        "comments": 0,
+        "published": "2026-11-30T23:43:18Z"
+      },
+      {
+        "title": "A continual-learning, granular memory research harness",
+        "url": "https://aptifold.ai/",
+        "points": 1,
+        "comments": 1,
+        "published": "2026-11-30T23:43:14Z"
+      },
+      {
+        "title": "Deterministic tools with probabilistic interfaces are the future of AI",
+        "url": "https://weidev.nl/blog/deterministic-tools-with-probabilistic-interfaces",
+        "points": 1,
+        "comments": 0,
+        "published": "2026-11-30T23:32:49Z"
       }
     ],
     "github_repos": [
@@ -151,23 +151,23 @@
         "name": "morluto/rea",
         "url": "https://github.com/morluto/rea",
         "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-        "stars": 483765,
+        "stars": 484840,
         "language": "TypeScript",
-        "pushed_at": "2026-11-30T07:19:13Z"
+        "pushed_at": "2026-12-01T01:32:27Z"
       },
       {
         "name": "openclaw/openclaw",
         "url": "https://github.com/openclaw/openclaw",
         "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-        "stars": 395449,
+        "stars": 395490,
         "language": "TypeScript",
-        "pushed_at": "2026-11-30T07:18:44Z"
+        "pushed_at": "2026-12-01T01:31:56Z"
       },
       {
         "name": "obra/superpowers",
         "url": "https://github.com/obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 330130,
+        "stars": 330849,
         "language": "Shell",
         "pushed_at": "2026-11-28T05:13:56Z"
       },
@@ -175,39 +175,39 @@
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 267094,
+        "stars": 267297,
         "language": "Python",
-        "pushed_at": "2026-11-30T07:15:31Z"
+        "pushed_at": "2026-12-01T01:30:09Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
-        "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-        "stars": 213187,
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "stars": 213796,
         "language": "TypeScript",
-        "pushed_at": "2026-11-29T19:41:16Z"
+        "pushed_at": "2026-11-30T23:57:33Z"
       },
       {
         "name": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-        "stars": 212525,
+        "stars": 212629,
         "language": "TypeScript",
-        "pushed_at": "2026-11-30T07:12:55Z"
+        "pushed_at": "2026-12-01T01:25:43Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-        "stars": 188235,
+        "stars": 188233,
         "language": "Python",
-        "pushed_at": "2026-11-30T07:19:18Z"
+        "pushed_at": "2026-12-01T01:25:34Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organization with complete privacy.",
-        "stars": 178899,
+        "stars": 178962,
         "language": "MDX",
         "pushed_at": "2026-11-30T03:15:19Z"
       },
@@ -215,23 +215,23 @@
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 162134,
+        "stars": 162178,
         "language": "Python",
-        "pushed_at": "2026-11-30T07:08:55Z"
+        "pushed_at": "2026-12-01T01:24:59Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 159841,
+        "stars": 159908,
         "language": "Svelte",
-        "pushed_at": "2026-11-27T16:00:01Z"
+        "pushed_at": "2026-12-01T00:38:57Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "Java \u9762\u8bd5 & \u540e\u7aef\u901a\u7528\u9762\u8bd5\u6307\u5357\uff0c\u8986\u76d6\u8ba1\u7b97\u673a\u57fa\u7840\u3001\u6570\u636e\u5e93\u3001\u5206\u5e03\u5f0f\u3001\u9ad8\u5e76\u53d1\u3001\u7cfb\u7edf\u8bbe\u8ba1\u4e0e AI \u5e94\u7528\u5f00\u53d1",
-        "stars": 159716,
+        "stars": 159731,
         "language": "JavaScript",
         "pushed_at": "2026-11-27T13:17:09Z"
       },
@@ -239,15 +239,15 @@
         "name": "langflow-ai/langflow",
         "url": "https://github.com/langflow-ai/langflow",
         "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-        "stars": 157029,
+        "stars": 157040,
         "language": "Python",
-        "pushed_at": "2026-11-30T06:35:01Z"
+        "pushed_at": "2026-11-30T23:41:14Z"
       },
       {
         "name": "nextlevelbuilder/ui-ux-pro-max-skill",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "stars": 156060,
+        "stars": 156383,
         "language": "Python",
         "pushed_at": "2026-11-30T07:04:38Z"
       },
@@ -255,39 +255,39 @@
         "name": "github/spec-kit",
         "url": "https://github.com/github/spec-kit",
         "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
-        "stars": 152993,
+        "stars": 153150,
         "language": "Python",
-        "pushed_at": "2026-11-26T21:54:22Z"
+        "pushed_at": "2026-11-30T23:19:46Z"
       },
       {
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 150170,
+        "stars": 150204,
         "language": "Python",
-        "pushed_at": "2026-11-30T04:43:06Z"
+        "pushed_at": "2026-12-01T01:29:58Z"
       },
       {
         "name": "Comfy-Org/ComfyUI",
         "url": "https://github.com/Comfy-Org/ComfyUI",
         "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-        "stars": 149286,
+        "stars": 149372,
         "language": "Python",
-        "pushed_at": "2026-11-30T07:17:07Z"
+        "pushed_at": "2026-12-01T01:22:18Z"
       },
       {
         "name": "harry0703/MoneyPrinterTurbo",
         "url": "https://github.com/harry0703/MoneyPrinterTurbo",
         "description": "\u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow.",
-        "stars": 146679,
+        "stars": 146910,
         "language": "Python",
-        "pushed_at": "2026-11-30T06:25:32Z"
+        "pushed_at": "2026-12-01T01:19:32Z"
       },
       {
         "name": "Shubhamsaboo/awesome-llm-apps",
         "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
         "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-        "stars": 146283,
+        "stars": 146420,
         "language": "Python",
         "pushed_at": "2026-11-29T20:52:57Z"
       },
@@ -295,374 +295,512 @@
         "name": "shadcn-ui/ui",
         "url": "https://github.com/shadcn-ui/ui",
         "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-        "stars": 129492,
+        "stars": 129546,
         "language": "TypeScript",
-        "pushed_at": "2026-11-27T08:19:49Z"
+        "pushed_at": "2026-11-30T12:42:44Z"
       },
       {
         "name": "earendil-works/pi",
         "url": "https://github.com/earendil-works/pi",
         "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-        "stars": 124778,
+        "stars": 124924,
         "language": "TypeScript",
-        "pushed_at": "2026-11-30T05:30:43Z"
+        "pushed_at": "2026-12-01T00:31:05Z"
       }
     ],
     "youtube": [],
     "polymarket": [
       {
-        "title": "Will AI solve the Riemann Hypothesis in 2026?",
+        "title": "AI lab announces Riemann Hypothesis solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.61\", \"0.39\"]",
-        "volume": "1081352.915011"
+        "price": "[\"0.545\", \"0.455\"]",
+        "volume": "1127028.8136369998"
       },
       {
-        "title": "Will AI solve P versus NP in 2026?",
+        "title": "AI lab announces P vs NP solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.093\", \"0.907\"]",
-        "volume": "579679.705767"
+        "price": "[\"0.0775\", \"0.9225\"]",
+        "volume": "630053.3825119999"
       },
       {
-        "title": "Will AI solve the Yang-Mills existence and mass gap problem in 2026?",
-        "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.07\", \"0.93\"]",
-        "volume": "24760.452205"
-      },
-      {
-        "title": "Will AI solve the Hodge Conjecture in 2026?",
-        "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.09\", \"0.91\"]",
-        "volume": "47584.943409"
-      },
-      {
-        "title": "Will AI solve the Birch and Swinnerton-Dyer Conjecture in 2026?",
-        "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.115\", \"0.885\"]",
-        "volume": "32152.698749999996"
-      },
-      {
-        "title": "Will AI solve the Collatz conjecture in 2026?",
-        "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0495\", \"0.9505\"]",
-        "volume": "31587.857758"
-      },
-      {
-        "title": "Will AI solve the strong Goldbach conjecture in 2026?",
+        "title": "AI lab announces Yang-Mills solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
         "price": "[\"0.065\", \"0.935\"]",
-        "volume": "17050.194947000004"
+        "volume": "25005.579855"
       },
       {
-        "title": "Will AI solve the twin prime conjecture in 2026?",
+        "title": "AI lab announces Hodge Conjecture solution in 2026?",
+        "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
+        "price": "[\"0.075\", \"0.925\"]",
+        "volume": "48105.788678"
+      },
+      {
+        "title": "AI lab announces Birch and Swinnerton-Dyer solution in 2026?",
+        "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
+        "price": "[\"0.095\", \"0.905\"]",
+        "volume": "32857.325419999994"
+      },
+      {
+        "title": "AI lab announces Collatz conjecture solution in 2026?",
+        "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
+        "price": "[\"0.0365\", \"0.9635\"]",
+        "volume": "32602.905635"
+      },
+      {
+        "title": "AI lab announces strong Goldbach solution in 2026?",
+        "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
+        "price": "[\"0.065\", \"0.935\"]",
+        "volume": "17629.377046"
+      },
+      {
+        "title": "AI lab announces twin prime conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
         "price": "[\"0.085\", \"0.915\"]",
-        "volume": "21670.20762199999"
+        "volume": "21981.745683999994"
       },
       {
-        "title": "Will AI solve the odd perfect number problem in 2026?",
+        "title": "AI lab announces odd perfect number solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0755\", \"0.9245\"]",
-        "volume": "9671.285902000001"
+        "price": "[\"0.0475\", \"0.9525\"]",
+        "volume": "14995.115076000002"
       },
       {
-        "title": "Will AI solve Legendre's conjecture in 2026?",
+        "title": "AI lab announces Legendre's conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.1035\", \"0.8965\"]",
-        "volume": "9334.116593"
+        "price": "[\"0.0615\", \"0.9385\"]",
+        "volume": "10276.413526000002"
       },
       {
-        "title": "Will AI solve the Hadwiger-Nelson problem in 2026?",
+        "title": "AI lab announces Hadwiger-Nelson problem solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
         "price": "[\"0.085\", \"0.915\"]",
-        "volume": "16721.430658"
+        "volume": "16749.347180999997"
       },
       {
-        "title": "Will AI solve the Hadamard matrix conjecture in 2026?",
+        "title": "AI lab announces Hadamard conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.105\", \"0.895\"]",
-        "volume": "15843.136241999999"
+        "price": "[\"0.085\", \"0.915\"]",
+        "volume": "16363.796828999999"
       },
       {
-        "title": "Will AI solve Beal's conjecture in 2026?",
+        "title": "AI lab announces Beal conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0865\", \"0.9135\"]",
-        "volume": "11260.065832999999"
+        "price": "[\"0.0785\", \"0.9215\"]",
+        "volume": "11407.296408999999"
       },
       {
-        "title": "Will AI determine the Ramsey number R(5,5) in 2026?",
+        "title": "AI lab announces Ramsey number R(5,5) in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.115\", \"0.885\"]",
-        "volume": "14203.898051999999"
-      },
-      {
-        "title": "Will the Birch and Swinnerton-Dyer Conjecture be the next Millennium Prize Problem solved by AI?",
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.0995\", \"0.9005\"]",
-        "volume": "126726.322356"
-      },
-      {
-        "title": "Will the Hodge Conjecture be the next Millennium Prize Problem solved by AI?",
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.0845\", \"0.9155\"]",
-        "volume": "187318.27540099996"
-      },
-      {
-        "title": "Will P versus NP be the next Millennium Prize Problem solved by AI?",
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.0815\", \"0.9185\"]",
-        "volume": "178461.792674"
-      },
-      {
-        "title": "Will the Riemann Hypothesis be the next Millennium Prize Problem solved by AI?",
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.568\", \"0.432\"]",
-        "volume": "459341.191359"
-      },
-      {
-        "title": "Will the Yang-Mills existence and mass gap problem be the next Millennium Prize Problem solved by AI?",
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.0775\", \"0.9225\"]",
-        "volume": "139199.51238399997"
-      },
-      {
-        "title": "Will no Millennium Prize Problem be solved by AI by December 31, 2027?",
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.0445\", \"0.9555\"]",
-        "volume": "307401.04595299996"
-      },
-      {
-        "title": "Will AI solve 0 more Millennium Prize Problems in 2026?",
-        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-        "price": "[\"0.391\", \"0.609\"]",
-        "volume": "549901.068015"
-      },
-      {
-        "title": "Will AI solve 1 more Millennium Prize Problem in 2026?",
-        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-        "price": "[\"0.47\", \"0.53\"]",
-        "volume": "184426.52157799999"
-      },
-      {
-        "title": "Will AI solve 2 more Millennium Prize Problems in 2026?",
-        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-        "price": "[\"0.078\", \"0.922\"]",
-        "volume": "218259.055571"
-      },
-      {
-        "title": "Will AI solve 3 more Millennium Prize Problems in 2026?",
-        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0245\", \"0.9755\"]",
-        "volume": "175248.51574300003"
-      },
-      {
-        "title": "Will AI solve 4 more Millennium Prize Problems in 2026?",
-        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0065\", \"0.9935\"]",
-        "volume": "113120.66791199999"
-      },
-      {
-        "title": "Will AI solve 5 more Millennium Prize Problems in 2026?",
-        "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-        "price": "[\"0.005\", \"0.995\"]",
-        "volume": "98329.41453200002"
+        "price": "[\"0.095\", \"0.905\"]",
+        "volume": "16623.651916"
       },
       {
         "title": "Will Alibaba have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.0425\", \"0.9575\"]",
-        "volume": "73647.754494"
+        "price": "[\"0\", \"1\"]",
+        "volume": "92420.242724"
       },
       {
         "title": "Will Moonshot have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "35596.715017"
+        "price": "[\"0\", \"1\"]",
+        "volume": "35597.715017"
       },
       {
         "title": "Will Baidu have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "28000.008392000003"
+        "price": "[\"0\", \"1\"]",
+        "volume": "28001.008392"
       },
       {
         "title": "Will Z.ai have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.0015\", \"0.9985\"]",
-        "volume": "38303.81861799999"
+        "price": "[\"0\", \"1\"]",
+        "volume": "44902.90461799999"
       },
       {
         "title": "Will Xiaomi have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.9515\", \"0.0485\"]",
-        "volume": "68453.14511000003"
+        "price": "[\"1\", \"0\"]",
+        "volume": "116531.58032"
       },
       {
         "title": "Will DeepSeek have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "32479.301054"
+        "price": "[\"0\", \"1\"]",
+        "volume": "32480.301054"
       },
       {
         "title": "Will ByteDance have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "21294.304986"
+        "price": "[\"0\", \"1\"]",
+        "volume": "21294.304986000003"
       },
       {
         "title": "Will MiniMax have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "23106.682882"
+        "price": "[\"0\", \"1\"]",
+        "volume": "23107.682881999997"
       },
       {
         "title": "Will Meituan have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.0005\", \"0.9995\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "1961.4022049999999"
       },
       {
         "title": "Will Tencent have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.007\", \"0.993\"]",
-        "volume": "33537.959058"
+        "price": "[\"0\", \"1\"]",
+        "volume": "42694.090557999996"
       },
       {
         "title": "Will StepFun have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "4419.271"
+        "price": "[\"0\", \"1\"]",
+        "volume": "14746.689"
       },
       {
         "title": "Will any other company have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company A have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company B have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company C have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company D have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company E have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company F have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company G have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company H have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company I have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company J have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company K have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company L have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Company M have the best Chinese AI model at the end of November 2026?",
         "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
-        "price": "[\"0.5\", \"0.5\"]",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Anthropic have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "535353.915716"
+      },
+      {
+        "title": "Will Meta have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "177992.89328900003"
+      },
+      {
+        "title": "Will Google have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"1\", \"0\"]",
+        "volume": "462570.52805499994"
+      },
+      {
+        "title": "Will Alibaba have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "185272.999164"
+      },
+      {
+        "title": "Will Moonshot have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "80488.27632399999"
+      },
+      {
+        "title": "Will OpenAI have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "250854.605811"
+      },
+      {
+        "title": "Will Baidu have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "5528.324116"
+      },
+      {
+        "title": "Will Z.ai have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "110030.12613099998"
+      },
+      {
+        "title": "Will Xiaomi have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "48446.72194999999"
+      },
+      {
+        "title": "Will SpaceXAI have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "149576.82473300002"
+      },
+      {
+        "title": "Will DeepSeek have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "95475.99237400001"
+      },
+      {
+        "title": "Will Amazon have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "3269.7210999999998"
+      },
+      {
+        "title": "Will ByteDance have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "5451.502099999999"
+      },
+      {
+        "title": "Will Nvidia have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "2050.189071"
+      },
+      {
+        "title": "Will Thinky have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "1887.3809999999999"
+      },
+      {
+        "title": "Will MiniMax have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "2517.971"
+      },
+      {
+        "title": "Will Mistral have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "2342.8091000000004"
+      },
+      {
+        "title": "Will Meituan have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "3966.936999999999"
+      },
+      {
+        "title": "Will Tencent have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "3505.9375"
+      },
+      {
+        "title": "Will StepFun have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "3448.170716"
+      },
+      {
+        "title": "Will Microsoft have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "4212.178100000001"
+      },
+      {
+        "title": "Will any other company have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company A have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company B have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company C have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company D have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company E have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company F have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company G have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company H have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company I have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company J have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company K have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company L have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company M have the best AI model at the end of November 2026?",
+        "url": "https://polymarket.com/event/which-company-has-the-best-ai-model-end-of-november",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       },
       {
         "title": "Will Google have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.795\", \"0.205\"]",
-        "volume": "804584.4105120002"
+        "price": "[\"0.815\", \"0.185\"]",
+        "volume": "815558.7119179999"
       },
       {
         "title": "Will Anthropic have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.175\", \"0.825\"]",
-        "volume": "744078.960725"
+        "price": "[\"0.125\", \"0.875\"]",
+        "volume": "772924.818887"
       },
       {
         "title": "Will OpenAI have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.0255\", \"0.9745\"]",
-        "volume": "416597.6393760001"
+        "price": "[\"0.0245\", \"0.9755\"]",
+        "volume": "421544.06957700005"
       },
       {
         "title": "Will Alibaba have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0015\", \"0.9985\"]",
-        "volume": "388861.3075590001"
+        "volume": "390440.24055900006"
       },
       {
         "title": "Will Z.ai have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0015\", \"0.9985\"]",
-        "volume": "318375.188784"
+        "volume": "341938.12878400006"
       },
       {
         "title": "Will xAI have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.0075\", \"0.9925\"]",
-        "volume": "364976.432293"
+        "price": "[\"0.003\", \"0.997\"]",
+        "volume": "366318.35209299996"
       },
       {
         "title": "Will DeepSeek have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0015\", \"0.9985\"]",
-        "volume": "303128.68758100003"
+        "volume": "306711.62758100004"
       },
       {
         "title": "Will Moonshot have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.0015\", \"0.9985\"]",
-        "volume": "286193.90691500006"
+        "price": "[\"0.0005\", \"0.9995\"]",
+        "volume": "286932.84691499994"
       },
       {
         "title": "Will Mistral have the best AI model at the end of December 2026?",
@@ -685,14 +823,14 @@
       {
         "title": "Will Meta have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.0105\", \"0.9895\"]",
-        "volume": "401808.76327600004"
+        "price": "[\"0.0065\", \"0.9935\"]",
+        "volume": "403150.70327600004"
       },
       {
         "title": "Will Amazon have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "159689.447649"
+        "volume": "160689.44764900004"
       },
       {
         "title": "Will Baidu have the best AI model at the end of December 2026?",
@@ -770,6 +908,156 @@
         "title": "Will any other company have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": 0,
+        "volume": "0"
+      },
+      {
+        "title": "Will Alibaba be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "21218.969726"
+      },
+      {
+        "title": "Will Moonshot be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"1\", \"0\"]",
+        "volume": "32338.497847000002"
+      },
+      {
+        "title": "Will Baidu be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "10455.570133"
+      },
+      {
+        "title": "Will Z.ai be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "26322.132594000002"
+      },
+      {
+        "title": "Will Xiaomi be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "17709.254094999997"
+      },
+      {
+        "title": "Will DeepSeek be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "7590.779877000001"
+      },
+      {
+        "title": "Will ByteDance be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "7276.036644"
+      },
+      {
+        "title": "Will MiniMax be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "8295.573797000001"
+      },
+      {
+        "title": "Will Meituan be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "2289.8999999999996"
+      },
+      {
+        "title": "Will Tencent be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "13566.880745999999"
+      },
+      {
+        "title": "Will StepFun be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "2909.4779579999995"
+      },
+      {
+        "title": "Will any other company be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company A be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company B be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company C be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company D be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company E be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company F be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company G be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company H be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company I be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company J be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company K be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company L be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company M be the third-best Chinese AI company at the end of November 2026?",
+        "url": "https://polymarket.com/event/third-best-chinese-ai-company-end-of-november",
+        "price": "[\"0\", \"1\"]",
         "volume": "0"
       }
     ],
@@ -1209,105 +1497,105 @@
         "url": "https://github.com/backnotprop/plannotator",
         "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
         "language": "TypeScript",
-        "stars_this_week": "15,742"
+        "stars_this_week": "15,884"
       },
       {
         "name": "google-labs-code/stitch-skills",
         "url": "https://github.com/google-labs-code/stitch-skills",
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
-        "stars_this_week": "14,508"
+        "stars_this_week": "14,872"
       },
       {
         "name": "GoogleChrome/modern-web-guidance-src",
         "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
         "description": "Keep your coding agent up to date with the latest web best practices",
         "language": "TypeScript",
-        "stars_this_week": "11,820"
+        "stars_this_week": "12,045"
       },
       {
         "name": "n8n-io/nod",
         "url": "https://github.com/n8n-io/nod",
         "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
         "language": "TypeScript",
-        "stars_this_week": "5,355"
+        "stars_this_week": "5,679"
       },
       {
         "name": "alibaba/open-code-review",
         "url": "https://github.com/alibaba/open-code-review",
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
-        "stars_this_week": "57,326"
+        "stars_this_week": "57,487"
       },
       {
         "name": "mvanhorn/last30days-skill",
         "url": "https://github.com/mvanhorn/last30days-skill",
         "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
-        "stars_this_week": "77,718"
+        "stars_this_week": "78,245"
       },
       {
         "name": "ChromeDevTools/chrome-devtools-mcp",
         "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
         "description": "Chrome DevTools for coding agents",
         "language": "TypeScript",
-        "stars_this_week": "59,875"
+        "stars_this_week": "59,977"
       },
       {
         "name": "tradermonty/claude-trading-skills",
         "url": "https://github.com/tradermonty/claude-trading-skills",
         "description": "Claude Code skills for equity investors and traders \u2014 market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
         "language": "Python",
-        "stars_this_week": "9,132"
+        "stars_this_week": "9,233"
       },
       {
         "name": "ag-ui-protocol/ag-ui",
         "url": "https://github.com/ag-ui-protocol/ag-ui",
         "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
         "language": "TypeScript",
-        "stars_this_week": "22,196"
+        "stars_this_week": "22,284"
       },
       {
         "name": "meta/astryx",
         "url": "https://github.com/meta/astryx",
         "description": "An open source design system that's fully customizable and agent ready",
         "language": "TypeScript",
-        "stars_this_week": "33,953"
+        "stars_this_week": "34,118"
       },
       {
         "name": "pookjw/HermesEnabler",
         "url": "https://github.com/pookjw/HermesEnabler",
         "description": "Enable Herm\u00e8s Watch Faces on any Apple Watch devices",
         "language": "Objective-C",
-        "stars_this_week": "2,660"
+        "stars_this_week": "2,699"
       },
       {
         "name": "we-promise/sure",
         "url": "https://github.com/we-promise/sure",
         "description": "The personal finance app for everyone (by everyone)",
         "language": "Ruby",
-        "stars_this_week": "18,487"
+        "stars_this_week": "18,597"
       },
       {
         "name": "obsidianmd/obsidian-skills",
         "url": "https://github.com/obsidianmd/obsidian-skills",
         "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
         "language": "Shell",
-        "stars_this_week": "55,135"
+        "stars_this_week": "55,355"
       },
       {
         "name": "dream-num/univer",
         "url": "https://github.com/dream-num/univer",
         "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
         "language": "TypeScript",
-        "stars_this_week": "32,182"
+        "stars_this_week": "32,250"
       },
       {
         "name": "kajisho5/ffmpeg-skill",
         "url": "https://github.com/kajisho5/ffmpeg-skill",
         "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
         "language": "Python",
-        "stars_this_week": "12,775"
+        "stars_this_week": "13,041"
       }
     ],
     "twitter": []
