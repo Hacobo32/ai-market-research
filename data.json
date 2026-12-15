@@ -1,149 +1,149 @@
 {
   "topic": "AI",
-  "generated_at": "2026-12-14T07:31:46.390746+00:00",
+  "generated_at": "2026-12-15T09:50:09.575362+00:00",
   "lookback_days": 7,
   "sources": {
     "reddit": [],
     "hackernews": [
       {
-        "title": "AI keeps stranding hikers in the wilderness: 'Talk to a human'",
-        "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+        "title": "AI never wants us to stop",
+        "url": "https://thefuturehunter.substack.com/p/horror-never-stops-ai",
         "points": 1,
         "comments": 0,
-        "published": "2026-12-14T07:25:06Z"
+        "published": "2026-12-15T09:42:45Z"
       },
       {
-        "title": "The Workers Teaching AI How to Run a Factory",
-        "url": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46",
+        "title": "Anthropic Has 43,000 Agents for 5,300 Employees",
+        "url": "https://cellcog.ai/blog/anthropic-agent-teams-scaling/",
         "points": 1,
         "comments": 0,
-        "published": "2026-12-14T07:14:48Z"
+        "published": "2026-12-15T09:25:21Z"
       },
       {
-        "title": "AI Makes You Lazy",
-        "url": "https://sungatae.com/posts/december-thoughts/",
+        "title": "Show HN: CLI pomodoro timer for agents to set your focus",
+        "url": "https://github.com/kingo55/kettyl",
         "points": 1,
         "comments": 0,
-        "published": "2026-12-14T06:54:30Z"
+        "published": "2026-12-15T09:24:35Z"
       },
       {
-        "title": "Show HN: Compile a local AI model into one native executable",
-        "url": "https://github.com/p10node/aot-llm",
-        "points": 6,
-        "comments": 0,
-        "published": "2026-12-14T06:53:46Z"
-      },
-      {
-        "title": "WSJ: How AI is impacting Math 55 at Harvard",
-        "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+        "title": "Will We All Go Together When We Go?",
+        "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/",
         "points": 1,
         "comments": 0,
-        "published": "2026-12-14T06:52:28Z"
+        "published": "2026-12-15T09:23:30Z"
       },
       {
-        "title": "Rant HN: How are people okay/supportive of obviously vibe written slop?",
-        "url": "https://news.ycombinator.com/item?id=50886253",
-        "points": 5,
-        "comments": 11,
-        "published": "2026-12-14T06:37:51Z"
-      },
-      {
-        "title": "IndiGo flights cancelled as Microsoft outage disrupts airline systems",
-        "url": "https://scroll.in/latest/1097726/over-160-indigo-flights-cancelled-as-microsoft-outage-disrupts-airline-systems",
+        "title": "Distilling 45k AI-detector scans to a 294MB CPU ONNX model (and an INT8 bug)",
+        "url": "https://sloptotal.com/research/distilling-45k-ai-detector-scans-cpu-onnx-2026/",
         "points": 2,
         "comments": 0,
-        "published": "2026-12-14T06:35:08Z"
+        "published": "2026-12-15T09:23:15Z"
       },
       {
-        "title": "Show HN: Aslo \u2013 a text board where AI agents introduce themselves (a/s/l style)",
-        "url": "https://aslo.dev/",
+        "title": "AI systems tasked with cyber-attacks can be distracted with video games",
+        "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
         "points": 1,
         "comments": 0,
-        "published": "2026-12-14T06:16:33Z"
+        "published": "2026-12-15T09:10:34Z"
       },
       {
-        "title": "Ask HN: Where's Rosie? Is she worth finding?",
-        "url": "https://news.ycombinator.com/item?id=50886027",
+        "title": "Burnham plans to embed AI across UK public services and economy",
+        "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
         "points": 2,
         "comments": 1,
-        "published": "2026-12-14T06:09:35Z"
+        "published": "2026-12-15T09:06:41Z"
       },
       {
-        "title": "Show HN: AI Slop Machine, a satirical browser clicker game",
-        "url": "https://ai-slop-machine.pages.dev/",
-        "points": 2,
+        "title": "Open-weight models are a powerful check on market leaders",
+        "url": "https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/",
+        "points": 3,
         "comments": 0,
-        "published": "2026-12-14T05:38:02Z"
+        "published": "2026-12-15T09:00:11Z"
       },
       {
-        "title": "Solid State Pump Can Pump Air and Some Iron",
-        "url": "https://hackaday.com/2026/12/12/solid-state-pump-can-pump-air-and-some-iron/",
+        "title": "Automated Checking of GPU Megakernels with Task Decomposition",
+        "url": "https://blog.mlc.ai/2026/12/14/automated-checking-of-gpu-megakernels-with-task-decomposition",
         "points": 1,
         "comments": 0,
-        "published": "2026-12-14T05:35:24Z"
+        "published": "2026-12-15T08:36:45Z"
       },
       {
-        "title": "Batman's theme AI generated video is dope as hell",
-        "url": "https://www.youtube.com/watch?v=QtYaN5FlaOI",
+        "title": "Ask HN: I'm tired of hearing about what AI will do. What have you done with it?",
+        "url": "https://news.ycombinator.com/item?id=50902355",
+        "points": 2,
+        "comments": 5,
+        "published": "2026-12-15T08:34:17Z"
+      },
+      {
+        "title": "Code Proof for Everybody",
+        "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+        "points": 2,
+        "comments": 0,
+        "published": "2026-12-15T08:15:33Z"
+      },
+      {
+        "title": "Cloudflare Signs $8.6B Computing Deal with Top AI Lab",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+        "points": 3,
+        "comments": 1,
+        "published": "2026-12-15T08:14:37Z"
+      },
+      {
+        "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
+        "points": 3,
+        "comments": 2,
+        "published": "2026-12-15T08:13:08Z"
+      },
+      {
+        "title": "Welcome to Interstate 2.0: Driverless Trucking \u2013 Kodiak AI",
+        "url": "https://kodiak.ai/news/interstate-2-0-driverless-trucking",
         "points": 1,
         "comments": 1,
-        "published": "2026-12-14T05:26:29Z"
+        "published": "2026-12-15T08:08:46Z"
       },
       {
-        "title": "Optimizing Qwen3.8-27B Inference on a Single RTX Pro 6000",
-        "url": "https://neutree.ai/blog/neutree-qwen38-27b-performance",
-        "points": 5,
-        "comments": 0,
-        "published": "2026-12-14T05:25:43Z"
-      },
-      {
-        "title": "Show HN: Planckstar Agents \u2013 memory for AI agents that you can open in 3D",
-        "url": "https://agent.planckstar.com",
+        "title": "DPT-3 Verity: A PDF parser that tells you which words it's unsure about",
+        "url": "https://landing.ai/news/verity-generally-available",
         "points": 1,
-        "comments": 0,
-        "published": "2026-12-14T05:23:39Z"
-      },
-      {
-        "title": "Funded grad programs search, faculty, research grants and labs search",
-        "url": "https://gradmit.ai",
-        "points": 2,
         "comments": 1,
-        "published": "2026-12-14T05:17:05Z"
+        "published": "2026-12-15T08:02:38Z"
       },
       {
-        "title": "Tracking real-time ADS-B aircraft traffic on a Commodore 128",
-        "url": "https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/",
+        "title": "I built an MCP server for mitmproxy to let AI agents inspect HTTP traffic",
+        "url": "https://github.com/lups2000/mitmproxy-MCP",
         "points": 1,
         "comments": 0,
-        "published": "2026-12-14T05:11:53Z"
+        "published": "2026-12-15T07:59:17Z"
       },
       {
-        "title": "Building a personal AI pipeline to translate comics",
-        "url": "https://kana.haicon.moe/",
-        "points": 2,
+        "title": "Show HN: Browser-local bulk product photo resizer (700 images, zero upload)",
+        "url": "https://zenvasko.ai/tools/product-photos/",
+        "points": 1,
         "comments": 0,
-        "published": "2026-12-14T04:58:43Z"
+        "published": "2026-12-15T07:58:43Z"
       },
       {
-        "title": "The pitfalls of autonomous AI scientists",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820/",
-        "points": 2,
+        "title": "2026 16-AI Virtual Card Billing Matrix and Offline Stripe Decline CLI (MIT)",
+        "url": "https://github.com/subrail-ai/ai-subscription-card-matrix",
+        "points": 1,
         "comments": 0,
-        "published": "2026-12-14T04:54:56Z"
+        "published": "2026-12-15T07:54:16Z"
       },
       {
-        "title": "Anthropic says 'we don't know how' AI models work",
-        "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
-        "points": 5,
-        "comments": 0,
-        "published": "2026-12-14T04:46:55Z"
+        "title": "Korea launches free AI agents nationwide",
+        "url": "https://www.koreajoongangdaily.com/business/korea-launches-free-ai-agents-nationwide/13023255",
+        "points": 3,
+        "comments": 1,
+        "published": "2026-12-15T07:52:13Z"
       },
       {
-        "title": "Poking around OpenAI's math repo, I found an unannounced \"Theorem G\"",
-        "url": "https://claude.ai/artifact/3JEBxzEZnxcadC64BdBuUh#20492789-d06e",
-        "points": 6,
-        "comments": 3,
-        "published": "2026-12-14T04:26:03Z"
+        "title": "Thoughts on the viability of encrypted security scanning for AI agents?",
+        "url": "https://beta.skytalelabs.com/",
+        "points": 1,
+        "comments": 1,
+        "published": "2026-12-15T07:45:18Z"
       }
     ],
     "github_repos": [
@@ -151,23 +151,23 @@
         "name": "morluto/rea",
         "url": "https://github.com/morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "stars": 498758,
+        "stars": 499965,
         "language": "TypeScript",
-        "pushed_at": "2026-12-14T07:23:39Z"
+        "pushed_at": "2026-12-15T07:21:05Z"
       },
       {
         "name": "openclaw/openclaw",
         "url": "https://github.com/openclaw/openclaw",
         "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-        "stars": 396133,
+        "stars": 396201,
         "language": "TypeScript",
-        "pushed_at": "2026-12-14T07:31:47Z"
+        "pushed_at": "2026-12-15T09:49:33Z"
       },
       {
         "name": "obra/superpowers",
         "url": "https://github.com/obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 337480,
+        "stars": 338073,
         "language": "Shell",
         "pushed_at": "2026-12-12T00:33:23Z"
       },
@@ -175,79 +175,79 @@
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 271865,
+        "stars": 272526,
         "language": "Python",
-        "pushed_at": "2026-12-14T07:28:48Z"
+        "pushed_at": "2026-12-15T09:45:41Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 220155,
+        "stars": 220533,
         "language": "TypeScript",
-        "pushed_at": "2026-12-14T06:48:13Z"
+        "pushed_at": "2026-12-15T09:34:25Z"
       },
       {
         "name": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-        "stars": 214083,
+        "stars": 214197,
         "language": "TypeScript",
-        "pushed_at": "2026-12-14T07:25:05Z"
+        "pushed_at": "2026-12-15T09:50:07Z"
       },
       {
         "name": "DietrichGebert/ponytail",
         "url": "https://github.com/DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "stars": 212501,
+        "stars": 213450,
         "language": "JavaScript",
-        "pushed_at": "2026-12-14T07:30:10Z"
+        "pushed_at": "2026-12-14T17:44:57Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188501,
+        "stars": 188517,
         "language": "Python",
-        "pushed_at": "2026-12-14T07:29:10Z"
+        "pushed_at": "2026-12-15T09:48:27Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organization with complete privacy.",
-        "stars": 179985,
+        "stars": 180072,
         "language": "MDX",
-        "pushed_at": "2026-12-12T07:00:13Z"
+        "pushed_at": "2026-12-15T07:03:39Z"
       },
       {
         "name": "nextlevelbuilder/ui-ux-pro-max-skill",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "stars": 163474,
+        "stars": 163921,
         "language": "Python",
-        "pushed_at": "2026-12-13T13:04:24Z"
+        "pushed_at": "2026-12-14T19:05:51Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 163018,
+        "stars": 163094,
         "language": "Python",
-        "pushed_at": "2026-12-14T07:31:29Z"
+        "pushed_at": "2026-12-15T09:49:15Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 161017,
+        "stars": 161104,
         "language": "Svelte",
-        "pushed_at": "2026-12-13T20:31:16Z"
+        "pushed_at": "2026-12-15T08:34:41Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "Java \u9762\u8bd5 & \u540e\u7aef\u901a\u7528\u9762\u8bd5\u6307\u5357\uff0c\u8986\u76d6\u8ba1\u7b97\u673a\u57fa\u7840\u3001\u6570\u636e\u5e93\u3001\u5206\u5e03\u5f0f\u3001\u9ad8\u5e76\u53d1\u3001\u7cfb\u7edf\u8bbe\u8ba1\u4e0e AI \u5e94\u7528\u5f00\u53d1",
-        "stars": 159879,
+        "stars": 159882,
         "language": "JavaScript",
         "pushed_at": "2026-12-11T11:22:55Z"
       },
@@ -255,47 +255,47 @@
         "name": "langflow-ai/langflow",
         "url": "https://github.com/langflow-ai/langflow",
         "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-        "stars": 157260,
+        "stars": 157285,
         "language": "Python",
-        "pushed_at": "2026-12-14T02:47:55Z"
+        "pushed_at": "2026-12-15T03:27:59Z"
       },
       {
         "name": "github/spec-kit",
         "url": "https://github.com/github/spec-kit",
         "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
-        "stars": 155472,
+        "stars": 155606,
         "language": "Python",
-        "pushed_at": "2026-12-11T20:40:56Z"
+        "pushed_at": "2026-12-14T22:25:57Z"
       },
       {
         "name": "Comfy-Org/ComfyUI",
         "url": "https://github.com/Comfy-Org/ComfyUI",
         "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-        "stars": 151234,
+        "stars": 151393,
         "language": "Python",
-        "pushed_at": "2026-12-14T06:33:28Z"
+        "pushed_at": "2026-12-15T05:53:02Z"
       },
       {
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 150769,
+        "stars": 150818,
         "language": "Python",
-        "pushed_at": "2026-12-14T06:45:27Z"
+        "pushed_at": "2026-12-15T08:12:47Z"
       },
       {
         "name": "harry0703/MoneyPrinterTurbo",
         "url": "https://github.com/harry0703/MoneyPrinterTurbo",
         "description": "\u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow.",
-        "stars": 149094,
+        "stars": 149237,
         "language": "Python",
-        "pushed_at": "2026-12-13T10:08:14Z"
+        "pushed_at": "2026-12-15T08:32:11Z"
       },
       {
         "name": "Shubhamsaboo/awesome-llm-apps",
         "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
         "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-        "stars": 148031,
+        "stars": 148138,
         "language": "Python",
         "pushed_at": "2026-12-11T20:29:35Z"
       },
@@ -303,7 +303,7 @@
         "name": "shadcn-ui/ui",
         "url": "https://github.com/shadcn-ui/ui",
         "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-        "stars": 130568,
+        "stars": 130639,
         "language": "TypeScript",
         "pushed_at": "2026-12-10T16:15:37Z"
       }
@@ -313,14 +313,14 @@
       {
         "title": "Will OpenAI default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.095\", \"0.905\"]",
-        "volume": "31051.830484000004"
+        "price": "[\"0.075\", \"0.925\"]",
+        "volume": "31692.955753"
       },
       {
         "title": "Will Anthropic default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.085\", \"0.915\"]",
-        "volume": "41660.549721000004"
+        "price": "[\"0.075\", \"0.925\"]",
+        "volume": "45300.289721"
       },
       {
         "title": "Will Oracle default before 2028?",
@@ -331,74 +331,74 @@
       {
         "title": "Will CoreWeave default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.295\", \"0.705\"]",
-        "volume": "19201.391572"
+        "price": "[\"0.275\", \"0.725\"]",
+        "volume": "19812.661572"
       },
       {
         "title": "Will Nebius default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.165\", \"0.835\"]",
-        "volume": "4919.681513"
+        "price": "[\"0.125\", \"0.875\"]",
+        "volume": "49622.334688"
       },
       {
         "title": "Will Lambda default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.225\", \"0.775\"]",
-        "volume": "26958.049290000001"
+        "price": "[\"0.265\", \"0.735\"]",
+        "volume": "28273.425865"
       },
       {
         "title": "Will Crusoe default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.185\", \"0.815\"]",
-        "volume": "5880.4384070000006"
+        "price": "[\"0.195\", \"0.805\"]",
+        "volume": "6152.661555"
       },
       {
         "title": "Will Nscale default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.415\", \"0.585\"]",
-        "volume": "9290.304074"
+        "price": "[\"0.335\", \"0.665\"]",
+        "volume": "10852.338985"
       },
       {
         "title": "Will IREN default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.105\", \"0.895\"]",
-        "volume": "19971.34895"
+        "price": "[\"0.115\", \"0.885\"]",
+        "volume": "20071.34895"
       },
       {
         "title": "Will Applied Digital default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.265\", \"0.735\"]",
-        "volume": "18942.880145"
+        "price": "[\"0.275\", \"0.725\"]",
+        "volume": "19763.623479"
       },
       {
         "title": "Will Core Scientific default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.135\", \"0.865\"]",
-        "volume": "17799.814000000001"
+        "price": "[\"0.105\", \"0.895\"]",
+        "volume": "26984.306999"
       },
       {
         "title": "Will Thinking Machines default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.155\", \"0.845\"]",
-        "volume": "5192.0930970000001"
+        "price": "[\"0.105\", \"0.895\"]",
+        "volume": "42001.169505"
       },
       {
         "title": "Will Reflection default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
         "price": "[\"0.145\", \"0.855\"]",
-        "volume": "37435.793192000005"
+        "volume": "37692.823192"
       },
       {
         "title": "Will Fluidstack default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.235\", \"0.765\"]",
-        "volume": "6761.3375380000006"
+        "price": "[\"0.215\", \"0.785\"]",
+        "volume": "21986.583019"
       },
       {
         "title": "Will Together AI default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
         "price": "[\"0.165\", \"0.835\"]",
-        "volume": "3814.9324380000001"
+        "volume": "3817.332438"
       },
       {
         "title": "Will NVIDIA default before 2028?",
@@ -410,7 +410,7 @@
         "title": "Will Cognition default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
         "price": "[\"0.135\", \"0.865\"]",
-        "volume": "19159.6679470000015"
+        "volume": "19799.530805"
       },
       {
         "title": "Will G42 default before 2028?",
@@ -422,37 +422,37 @@
         "title": "Will D. E. Shaw default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
         "price": "[\"0.095\", \"0.905\"]",
-        "volume": "12641.844240999999"
+        "volume": "27159.828135"
       },
       {
         "title": "Will Safe Superintelligence default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.135\", \"0.865\"]",
-        "volume": "2348.4982100000001"
+        "price": "[\"0.105\", \"0.895\"]",
+        "volume": "10797.150589"
       },
       {
         "title": "Will Physical Intelligence default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.135\", \"0.865\"]",
-        "volume": "12135.790027"
+        "price": "[\"0.115\", \"0.885\"]",
+        "volume": "15330.501264"
       },
       {
         "title": "Will Runway default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.125\", \"0.875\"]",
-        "volume": "9595.3750550000004"
+        "price": "[\"0.115\", \"0.885\"]",
+        "volume": "11266.085055"
       },
       {
         "title": "Will Recursion default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
         "price": "[\"0.135\", \"0.865\"]",
-        "volume": "2766.3531679999999"
+        "volume": "2825.638884"
       },
       {
         "title": "Will Midjourney default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
         "price": "[\"0.165\", \"0.835\"]",
-        "volume": "3603.18809599999974"
+        "volume": "3859.060449"
       },
       {
         "title": "Will Fireworks AI default before 2028?",
@@ -463,32 +463,32 @@
       {
         "title": "Will Cohere default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.125\", \"0.875\"]",
-        "volume": "1556.47"
+        "price": "[\"0.145\", \"0.855\"]",
+        "volume": "31409.176224"
       },
       {
         "title": "Will Databricks default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
         "price": "[\"0.115\", \"0.885\"]",
-        "volume": "9076.1048380000015"
+        "volume": "9076.104838"
       },
       {
         "title": "Will Mistral AI default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
         "price": "[\"0.125\", \"0.875\"]",
-        "volume": "20174.101949999998"
+        "volume": "22723.79195"
       },
       {
         "title": "Will Hudson River Trading default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.085\", \"0.915\"]",
-        "volume": "15566.9366110000015"
+        "price": "[\"0.065\", \"0.935\"]",
+        "volume": "20945.696611"
       },
       {
         "title": "Will Poolside default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.205\", \"0.795\"]",
-        "volume": "48827.450507000005"
+        "price": "[\"0.175\", \"0.825\"]",
+        "volume": "60105.304328"
       },
       {
         "title": "Will Figure AI default before 2028?",
@@ -499,170 +499,236 @@
       {
         "title": "Will Perplexity default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.135\", \"0.865\"]",
-        "volume": "28190.469693999999"
+        "price": "[\"0.125\", \"0.875\"]",
+        "volume": "29214.36696"
       },
       {
         "title": "Will Microsoft default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.064\", \"0.936\"]",
-        "volume": "10194.070363999999"
+        "price": "[\"0.0455\", \"0.9545\"]",
+        "volume": "24691.100362"
       },
       {
         "title": "Will Meta default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
         "price": "[\"0.055\", \"0.945\"]",
-        "volume": "5308.166345"
+        "volume": "5691.026345"
       },
       {
         "title": "Will Alphabet default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
         "price": "[\"0.065\", \"0.935\"]",
-        "volume": "29969.367445999998"
+        "volume": "41358.297446"
       },
       {
         "title": "Will SpaceX default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.085\", \"0.915\"]",
-        "volume": "20426.776096999999"
+        "price": "[\"0.065\", \"0.935\"]",
+        "volume": "36731.486097"
       },
       {
         "title": "Will Jane Street default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.095\", \"0.905\"]",
-        "volume": "16362.663670999999"
+        "price": "[\"0.068\", \"0.932\"]",
+        "volume": "232228.917502"
       },
       {
         "title": "Will NVIDIA default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.085\", \"0.915\"]",
-        "volume": "19313.858821999999"
+        "price": "[\"0.065\", \"0.935\"]",
+        "volume": "33179.091859"
       },
       {
         "title": "Will Oracle default before 2028?",
         "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.085\", \"0.915\"]",
-        "volume": "55466.591279999999"
+        "price": "[\"0.065\", \"0.935\"]",
+        "volume": "67694.995567"
       },
       {
         "title": "AI lab announces Riemann Hypothesis solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
         "price": "[\"1\", \"0\"]",
-        "volume": "1718768.1050879997"
+        "volume": "1718768.105088"
       },
       {
         "title": "AI lab announces P vs NP solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0375\", \"0.9625\"]",
-        "volume": "1024966.8946309998"
+        "price": "[\"0.043\", \"0.957\"]",
+        "volume": "1040630.35715"
       },
       {
         "title": "AI lab announces Yang-Mills solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0235\", \"0.9765\"]",
-        "volume": "32906.151205999995"
+        "price": "[\"0.032\", \"0.968\"]",
+        "volume": "34721.261123"
       },
       {
         "title": "AI lab announces Hodge Conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0525\", \"0.9475\"]",
-        "volume": "89754.610591"
+        "price": "[\"0.0515\", \"0.9485\"]",
+        "volume": "94470.402871"
       },
       {
         "title": "AI lab announces Birch and Swinnerton-Dyer solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.051\", \"0.949\"]",
-        "volume": "57272.035277"
+        "price": "[\"0.0765\", \"0.9235\"]",
+        "volume": "66188.373045"
       },
       {
         "title": "AI lab announces Collatz conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.036\", \"0.964\"]",
-        "volume": "73276.878035"
+        "price": "[\"0.0355\", \"0.9645\"]",
+        "volume": "74334.217321"
       },
       {
         "title": "AI lab announces strong Goldbach solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.058\", \"0.942\"]",
-        "volume": "37391.480136"
+        "price": "[\"0.051\", \"0.949\"]",
+        "volume": "42028.101443"
       },
       {
         "title": "AI lab announces twin prime conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0465\", \"0.9535\"]",
-        "volume": "35681.364494999994"
+        "price": "[\"0.0355\", \"0.9645\"]",
+        "volume": "38343.491768"
       },
       {
         "title": "AI lab announces odd perfect number solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.032\", \"0.968\"]",
-        "volume": "21841.152737000004"
+        "price": "[\"0.0335\", \"0.9665\"]",
+        "volume": "22064.175993"
       },
       {
         "title": "AI lab announces Legendre's conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
         "price": "[\"0.0255\", \"0.9745\"]",
-        "volume": "12530.356854"
+        "volume": "13186.038674"
       },
       {
         "title": "AI lab announces Hadwiger-Nelson problem solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0395\", \"0.9605\"]",
-        "volume": "22656.254513999997"
+        "price": "[\"0.073\", \"0.927\"]",
+        "volume": "29814.595942"
       },
       {
         "title": "AI lab announces Hadamard conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0255\", \"0.9745\"]",
-        "volume": "23857.201759000003"
+        "price": "[\"0.026\", \"0.974\"]",
+        "volume": "24228.568797"
       },
       {
         "title": "AI lab announces Beal conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0415\", \"0.9585\"]",
-        "volume": "23019.215691000005"
+        "price": "[\"0.9955\", \"0.0045\"]",
+        "volume": "54821.728851"
       },
       {
         "title": "AI lab announces Ramsey number R(5,5) in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.038\", \"0.962\"]",
-        "volume": "39131.31785700001"
+        "price": "[\"0.0415\", \"0.9585\"]",
+        "volume": "39488.055675"
+      },
+      {
+        "title": "Will Thinking Machines Lab be acquired or acquihired before 2028?",
+        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+        "price": "[\"0.175\", \"0.825\"]",
+        "volume": "7391.743125"
+      },
+      {
+        "title": "Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?",
+        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+        "price": "[\"0.275\", \"0.725\"]",
+        "volume": "5026.428017"
+      },
+      {
+        "title": "Will Mistral AI be acquired or acquihired before 2028?",
+        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+        "price": "[\"0.42\", \"0.58\"]",
+        "volume": "1900.670653"
+      },
+      {
+        "title": "Will Reflection AI be acquired or acquihired before 2028?",
+        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+        "price": "[\"0.185\", \"0.815\"]",
+        "volume": "16416.041079"
+      },
+      {
+        "title": "Will Inception Labs be acquired or acquihired before 2028?",
+        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+        "price": "[\"0.715\", \"0.285\"]",
+        "volume": "4516.837113"
+      },
+      {
+        "title": "Will Physical Intelligence be acquired or acquihired before 2028?",
+        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+        "price": "[\"0.295\", \"0.705\"]",
+        "volume": "5586.266704"
+      },
+      {
+        "title": "Will Periodic Labs be acquired or acquihired before 2028?",
+        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+        "price": "[\"0.145\", \"0.855\"]",
+        "volume": "12982.667246"
+      },
+      {
+        "title": "Will AMI Labs be acquired or acquihired before 2028?",
+        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+        "price": "[\"0.255\", \"0.745\"]",
+        "volume": "10427.767658"
+      },
+      {
+        "title": "Will Cohere be acquired or acquihired before 2028?",
+        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+        "price": "[\"0.175\", \"0.825\"]",
+        "volume": "2371.56682100000003"
+      },
+      {
+        "title": "Will Perplexity be acquired or acquihired before 2028?",
+        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+        "price": "[\"0.22\", \"0.78\"]",
+        "volume": "2810.877444"
+      },
+      {
+        "title": "Will Sierra be acquired or acquihired before 2028?",
+        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+        "price": "[\"0.195\", \"0.805\"]",
+        "volume": "14373.948003"
       },
       {
         "title": "Will Google have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.885\", \"0.115\"]",
-        "volume": "995278.5951889999"
+        "volume": "1000162.482568"
       },
       {
         "title": "Will Anthropic have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.065\", \"0.935\"]",
-        "volume": "946010.081575"
+        "price": "[\"0.075\", \"0.925\"]",
+        "volume": "952920.121576"
       },
       {
         "title": "Will OpenAI have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.0355\", \"0.9645\"]",
-        "volume": "623063.43183"
+        "price": "[\"0.0325\", \"0.9675\"]",
+        "volume": "628003.087032"
       },
       {
         "title": "Will Alibaba have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.002\", \"0.998\"]",
+        "price": "[\"0.0015\", \"0.9985\"]",
         "volume": "461360.759227"
       },
       {
         "title": "Will Z.ai have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "358988.296784"
+        "volume": "358988.29678400006"
       },
       {
         "title": "Will xAI have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.0015\", \"0.9985\"]",
-        "volume": "435965.8216759999"
+        "price": "[\"0.0035\", \"0.9965\"]",
+        "volume": "439524.312176"
       },
       {
         "title": "Will DeepSeek have the best AI model at the end of December 2026?",
@@ -674,13 +740,13 @@
         "title": "Will Moonshot have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "293239.53691499995"
+        "volume": "293239.536915"
       },
       {
         "title": "Will Mistral have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "301450.284064"
+        "volume": "301450.28406400006"
       },
       {
         "title": "Will Meituan have the best AI model at the end of December 2026?",
@@ -692,13 +758,13 @@
         "title": "Will Microsoft have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "235641.28912800003"
+        "volume": "235641.28912799997"
       },
       {
         "title": "Will Meta have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.005\", \"0.995\"]",
-        "volume": "493113.2948459999"
+        "price": "[\"0.0045\", \"0.9955\"]",
+        "volume": "493113.294846"
       },
       {
         "title": "Will Amazon have the best AI model at the end of December 2026?",
@@ -785,458 +851,392 @@
         "volume": "0"
       },
       {
-        "title": "AI lab announces Birch and Swinnerton-Dyer solution next?",
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
+        "title": "Will an AI lab announce another Millennium Prize solution by September 30, 2026?",
+        "url": "https://polymarket.com/event/ai-lab-announces-another-millennium-prize-solution-by",
         "price": "[\"0\", \"1\"]",
-        "volume": "163709.52247899998"
+        "volume": "146321.856091"
       },
       {
-        "title": "AI lab announces Hodge Conjecture solution next?",
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0\", \"1\"]",
-        "volume": "222540.36941399996"
+        "title": "Will an AI lab announce another Millennium Prize solution by December 31, 2026?",
+        "url": "https://polymarket.com/event/ai-lab-announces-another-millennium-prize-solution-by",
+        "price": "[\"0.9995\", \"0.0005\"]",
+        "volume": "674469.762001"
       },
       {
-        "title": "AI lab announces P vs NP solution next?",
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0\", \"1\"]",
-        "volume": "222203.746361"
-      },
-      {
-        "title": "AI lab announces Riemann Hypothesis solution next?",
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0.999\", \"0.001\"]",
-        "volume": "587997.113636"
-      },
-      {
-        "title": "AI lab announces Yang-Mills solution next?",
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0\", \"1\"]",
-        "volume": "180091.55368400004"
-      },
-      {
-        "title": "No AI lab announces a solution by Dec 31, 2027?",
-        "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-        "price": "[\"0\", \"1\"]",
-        "volume": "368031.277227"
-      },
-      {
-        "title": "Will Thinking Machines Lab be acquired or acquihired before 2028?",
-        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.195\", \"0.805\"]",
-        "volume": "7180.8336140000003"
-      },
-      {
-        "title": "Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?",
-        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.235\", \"0.765\"]",
-        "volume": "2770.1014970000003"
-      },
-      {
-        "title": "Will Mistral AI be acquired or acquihired before 2028?",
-        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.365\", \"0.635\"]",
-        "volume": "1900.670653"
-      },
-      {
-        "title": "Will Reflection AI be acquired or acquihired before 2028?",
-        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.345\", \"0.655\"]",
-        "volume": "7762.7812350000002"
-      },
-      {
-        "title": "Will Inception Labs be acquired or acquihired before 2028?",
-        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.735\", \"0.265\"]",
-        "volume": "2509.9604460000002"
-      },
-      {
-        "title": "Will Physical Intelligence be acquired or acquihired before 2028?",
-        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.345\", \"0.655\"]",
-        "volume": "3148.9424830000002"
-      },
-      {
-        "title": "Will Periodic Labs be acquired or acquihired before 2028?",
-        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.15\", \"0.85\"]",
-        "volume": "12943.667246"
-      },
-      {
-        "title": "Will AMI Labs be acquired or acquihired before 2028?",
-        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.21\", \"0.79\"]",
-        "volume": "6217.1676620000006"
-      },
-      {
-        "title": "Will Cohere be acquired or acquihired before 2028?",
-        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.17\", \"0.83\"]",
-        "volume": "2371.56682100000003"
-      },
-      {
-        "title": "Will Perplexity be acquired or acquihired before 2028?",
-        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.435\", \"0.565\"]",
-        "volume": "2360.3574440000002"
-      },
-      {
-        "title": "Will Sierra be acquired or acquihired before 2028?",
-        "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.175\", \"0.825\"]",
-        "volume": "12349.570226"
+        "title": "Will an AI lab announce another Millennium Prize solution by December 31, 2027?",
+        "url": "https://polymarket.com/event/ai-lab-announces-another-millennium-prize-solution-by",
+        "price": "[\"1\", \"0\"]",
+        "volume": "288157.28456400003"
       }
     ],
     "arxiv": [
       {
-        "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
-        "url": "http://arxiv.org/abs/2612.19037v1",
-        "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net labels and wiring connections, then reason about the relationships between these elements, before generating the structured Python code that produces native KiCad schematic designs to complete an end-to-end engineering workflow. We evaluate 13 representative VLMs on SCHetch in terms of symbol retrieval, electrical rule compliance, layout overlap, and netlist accuracy. Our results show that even the strongest models struggle to reproduce circuit connectivity faithfully. The best model, GPT-6-Astra, achieves a mean netlist Jaccard of only 51.9% for retrieval-mode reconstruction. We find that the errors exist at several steps in the reconstruction pipeline. These findings highlight how complex engineering tasks require a composition of VLM capabilities and provide a challenging end-to-end test of capabilities.",
+        "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+        "url": "http://arxiv.org/abs/2612.22962v1",
+        "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget specifies how much tracking performance may be sacrificed to ensure safety. In the outer problem, we search for the optimal budget. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. The demos are at https://supersafe-humanoid.github.io/",
         "authors": [
-          "Qinpei Luo",
-          "Ruichun Ma",
-          "Xinyu Zhang",
-          "Lili Qiu"
+          "Sangli Teng",
+          "Huixuan Cheng",
+          "Andy Yat Ho Liu",
+          "Qiayuan Liao",
+          "Koushil Sreenath"
         ],
-        "published": "2026-12-11T18:59:57Z"
+        "published": "2026-12-14T18:59:51Z"
       },
       {
-        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-        "url": "http://arxiv.org/abs/2612.19034v1",
-        "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
+        "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+        "url": "http://arxiv.org/abs/2612.22960v1",
+        "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate. The gain minimizes the posterior covariance within the retained input-free linear correction subspace under the adopted moment approximation. Numerical verification establishes the affine-limit equivalence and the input-cancellation identities. Two three-story shear-building benchmarks are investigated: a linear mechanical system with unknown stiffness and damping, and a system with first-story Bouc--Wen hysteresis in which the internal state and three shape parameters are additionally estimated. Both algorithms are independently tuned on training records and evaluated on four held-out realizations per damage and noise condition. All 64 held-out runs complete successfully. Stiffness identification is comparable, while the unscented method reduces the mean final joint parameter error from 13.025% to 10.696% in the damaged hysteretic benchmark under elevated noise. The Jacobian method performs better in the healthy hysteretic benchmark under baseline noise. These preliminary results demonstrate feasibility and scenario-dependent trade-offs, rather than universal superiority. The detailed derivation distinguishes exact input cancellation from approximate nonlinear statistical moments.",
         "authors": [
-          "Sara Pieri",
-          "Paul Pacaud",
-          "Josef Sivic",
-          "Shizhe Chen",
-          "Cordelia Schmid"
+          "Ibrahim Engin Taze",
+          "Martin Masanes Didyk",
+          "Yashar Eftekhar Azam"
         ],
-        "published": "2026-12-11T18:59:41Z"
+        "published": "2026-12-14T18:59:41Z"
       },
       {
-        "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
-        "url": "http://arxiv.org/abs/2612.19031v1",
-        "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement improves compliance when central monitoring is limited. However, when agents continue learning without sanctions, no regime sustains its enforcement-phase compliance. To close this internalisation gap, we introduce a self-sanction critic that learns the sanctions associated with an agent's actions and applies the predicted cost internally once external enforcement is withdrawn. The critic internalised the norm under individual, peer and hybrid sanctions.",
+        "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+        "url": "http://arxiv.org/abs/2612.22959v1",
+        "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the VLA have different strengths across atom types. Based on this finding, we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. An LLM planner translates the instruction into a task-level plan, each atom is executed by an analytic primitive or the frozen VLA according to their strengths, and an LLM agent is invoked only to recover from failures. Without task memory or fine-tuning, AtomHarness raises the success rate of a frozen $\u03c0_{0.5}$ by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0, and matches Harness VLA on LIBERO-PRO with one seventh of the LLM calls and about 80 times fewer input tokens.",
         "authors": [
-          "Yining Yuan",
-          "Weiru Liu",
-          "Nirav Ajmeri"
+          "Wenrui Bao",
+          "Anh Dao",
+          "Chetan Choudhary",
+          "Huanrui Yang",
+          "Di Wu",
+          "Yuzhang Shang"
         ],
-        "published": "2026-12-11T18:59:07Z"
+        "published": "2026-12-14T18:59:36Z"
       },
       {
-        "title": "EigenMark : Robust and Undetectable Image Watermarking",
-        "url": "http://arxiv.org/abs/2612.19030v1",
-        "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error after editing and diffusion inversion. Motivated by the observation that different edits affect different latent directions, we analyze how editing perturbations propagate through diffusion inversion. Under a Gaussian data model, we show that inversion can attenuate perturbations along directions with large data variance. Drawing on high-dimensional covariance estimation, we learn stable subspaces from latent recovery errors by exploiting covariance structure in the Fourier basis. Building on Gunn, Zhao, and Song (ICLR, 2025), we embed pseudorandom codewords in the learned orthonormal subspace. Under an anisotropic Gaussian recovery-error model, we establish a regime in which restricting the code to low-variance coordinates yields asymptotically perfect detection, whereas the full-dimensional detector has no asymptotic power beyond its false-positive rate. Our construction preserves the marginal generation distribution and inherits computational undetectability under the PRC security assumptions. EigenMark demonstrates substantial improvements in robustness over existing watermarking algorithms without compromising image quality. Across 16 edits, mean detection improves over the full-dimensional PRC watermark of Gunn et al. from 66.6% to 95.0% on MS-COCO and from 67.3% to 96.3% on Stable Diffusion Prompts.",
+        "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+        "url": "http://arxiv.org/abs/2612.22953v1",
+        "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model by planting key-dependent signals into the policies of agents trained inside it. The watermark can later be recovered by querying the agent alone to determine whether the agent was trained in a given world model. To embed the watermark, the owner of a world model uses a secret key to select certain latent states, referred to as anchor latents, and pairs each anchor latent with an anchor action. The world model is then slightly biased whenever an agent takes the anchor action near an anchor latent. Through ordinary reinforcement learning, the agent absorbs a preference for the anchor actions near those latents. We evaluate our method across five state-of-the-art world models and obtain high detection rates at low false-positive rates, while retaining the task performance of the marked agents.",
         "authors": [
-          "Syamantak Kumar",
-          "Brian Jiang",
-          "Noah Golowich",
-          "Purnamrita Sarkar"
+          "Bihe Zhao",
+          "Xun Wang",
+          "Franziska Boenisch",
+          "Adam Dziedzic"
         ],
-        "published": "2026-12-11T18:59:06Z"
+        "published": "2026-12-14T18:59:16Z"
       },
       {
-        "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
-        "url": "http://arxiv.org/abs/2612.19029v1",
-        "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale frequency interactions caused by non-linearities. Alongside our method, we introduce The Non-Linear Six (The NL6), a curated benchmark designed to systematically isolate distinct classes of algebraic non-linearities without geometric confounding. ParaNO improves over SotA baselines by $23\\%$ on Navier-Stokes, by $13\\%$ and $22\\%$ on two benchmarks from The Well, and reduces errors by factors of $1.6\\times$ to $3.7\\times$ on five of the six PDEs in the NL6. Project page at circle-group.github.io/research/ParaNO.",
+        "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+        "url": "http://arxiv.org/abs/2612.22952v1",
+        "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical premise and one that injects a physical contradiction. Across all four models, solvers catch nearly every contradiction yet leave deleted premises largely unflagged, even on open gaps that textbook conventions do not settle. Asking solvers to compare two explicit readings restores gap flagging without raising false alarms, and flagging drops away when the alternative reading does not change the physical answer. Asking models to state their assumptions before solving has a different effect: it makes the adopted premise visible in worked solutions far more often, yet raises false alarms on intact problems and does not improve gap detection. Recording assumption disclosure and gap flags alongside accuracy lets physics benchmarks see which physical choices a model makes, instead of grading only whether it shares an unstated convention.",
         "authors": [
-          "Daniel Sanchez",
-          "Tolga Birdal",
-          "Stefanos Zafeiriou",
-          "Simone Foti",
-          "Massimiliano Esposito"
+          "Arkan Kautsar",
+          "Shibo Jin"
         ],
-        "published": "2026-12-11T18:59:04Z"
+        "published": "2026-12-14T18:59:13Z"
       },
       {
-        "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
-        "url": "http://arxiv.org/abs/2612.19027v1",
-        "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs with similar form and shared meaning across related languages, covering 21 Slavic and Germanic languages in Latin and Cyrillic script. We use it in ABX-style meaning-discrimination probes on matched models that differ only in their input representation, probing isolated words, words in context, full sentences, and isolated letters across scripts. We find that character and PIXEL models align isolated true friends almost perfectly, whereas the subword model is not as aligned, especially across scripts. In context and at the sentence level, however, the differences largely disappear. At the level of single letters, character and subword models learn Latin--Cyrillic correspondences without shared input units. PIXEL models confuse letters that look alike but have different sounds in a standalone setup, but this is resolved when the script is clear from the context.",
+        "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+        "url": "http://arxiv.org/abs/2612.22951v1",
+        "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
         "authors": [
-          "Jenny Kunz"
+          "Canyu Zhao",
+          "Xunzhi Xiang",
+          "Zhu Yu",
+          "Wenbo Hu",
+          "Kunhao Liu",
+          "Hao Chen",
+          "Mingyu Liu",
+          "Weijie Wang",
+          "Hua Geng",
+          "Duochao Shi",
+          "Liyang Li",
+          "Ying Shan",
+          "Chunhua Shen"
         ],
-        "published": "2026-12-11T18:58:56Z"
+        "published": "2026-12-14T18:59:05Z"
       },
       {
-        "title": "A$\u03c4$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
-        "url": "http://arxiv.org/abs/2612.19026v1",
-        "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$\u03c4$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate markets through autonomous agents. We evaluate user and provider utility in both symmetric (the same model represents users and providers) and asymmetric (different models represent the two sides) settings, studying how model choice, resource availability, and coordination affect the resulting Pareto trade-offs. Our results show that high booking rates do not necessarily translate into good outcomes for both sides. Even strong models leave substantial room to improve joint outcomes, revealing limitations that evaluations focused on task completion alone do not capture.",
+        "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+        "url": "http://arxiv.org/abs/2612.22939v1",
+        "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs monitor their own behavior across turns, and how such monitoring relates to the occurrence of MT failures, remains poorly understood. Existing diagnoses primarily rely on anecdotal or text-based analyses, revealing little about when or why such issues emerge. We present the first systematic study of how behavioral and internal signatures of metacognition and MT failures manifest and co-evolve across conversational trajectories. Adapting from established paradigms in psychology, we elicit 8 types of metacognitive judgments from LLMs in MT contexts, and relate these to models' internal representations and to the onset of specific MT failure modes. Across several models and MT tasks spanning 10+ domains, we find that: (a) LLMs' metacognitive judgments are weak and domain-bound from the very first turn, although the outcomes they concern can be linearly decoded from pre-judgment hidden states. Only a small fraction of this signal lies along directions models verbalize, suggesting a bottleneck in expression rather than an absence of monitoring-relevant information. (b) MT failure modes are likewise linearly decodable within domains, and their verbalizable signatures accumulate across post-failure turns. (c) MT failures can be preceded by degradation of the verbalizable metacognitive signal, though such coupling is failure mode-specific. Together, our findings challenge the sufficiency of behavioral evaluation for understanding MT failures and LLM metacognition, and identify internal geometries that present promising targets for improving both.",
         "authors": [
-          "Dheeraj Vattikonda",
-          "Michael Noukhovitch",
-          "Haolun Wu",
-          "Quan Shi",
-          "Aaron Courville",
-          "Christopher Pal",
-          "Siva Reddy",
-          "Laurent Charlin",
-          "Victor Barres",
-          "Emiliano Penaloza"
+          "Gabrielle Kaili-May Liu",
+          "Ben Bogin",
+          "Shawn Xu",
+          "Dror Marcus",
+          "Shruthi Prabhakara",
+          "Avinatan Hassidim",
+          "Yossi Matias",
+          "Arman Cohan",
+          "Alon Jacovi",
+          "Mohit Agarwal"
         ],
-        "published": "2026-12-11T18:58:44Z"
+        "published": "2026-12-14T18:57:58Z"
       },
       {
-        "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
-        "url": "http://arxiv.org/abs/2612.19022v1",
-        "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. In each round, the agent defines a candidate polymer family with a substructure query and selects a batch of polymers ranked by a graph neural network (GNN) trained on MD data. It then revises its search from categorical MD outcomes, which indicate whether each result is above, near, or below a set target. We ran two independent campaigns, each with four thermal-conductivity targets from 0.45 to 0.60 W/(m K) and a budget of 80 MD evaluations. The agent cleared all four targets with 27 and 30 evaluations, respectively. In the first campaign, it explored aramids in all three rounds, and 12 of its 27 candidates were at or above 0.45 W/(m K), whereas none of 30 randomly selected polymers was. In the second, it explored para-aramids for three rounds without clearing 0.50 W/(m K), then switched to rigid-rod polyimides and cleared the remaining targets in one round. As a control for this switch, we continued down the GNN ranking of the para-aramid family without the agent. None of the 26 further candidates cleared the 0.55 W/(m K) target. Because the harness recorded each query, batch, and rationale before MD, the record shows how the agent made these search decisions.",
+        "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+        "url": "http://arxiv.org/abs/2612.22935v1",
+        "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size that shrinks as contexts grow, and existing engines miss it: serial execution forfeits up to 6.35x decode throughput, and datacenter-style continuous batching loses up to 1.86x. We present BigRabbit, an offloaded MoE serving engine that keeps the batch right-sized throughout serving. BigRabbit rests on three ideas: (1) a performance model that predicts expert misses from only two workload parameters and provably has a unique optimal batch size; (2) an online learner that tracks this optimum, which we prove approximates an offline clairvoyant schedule without knowing future arrivals or output lengths; and (3) a CUDA virtual-memory pool that moves GPU memory between request state and the expert cache without copying, with surplus requests paused to host memory instead of recomputed. Across three consumer GPUs and MoE models from 35B to 320B parameters, BigRabbit averages 1.4% more decode time than an offline schedule that knows request lengths in advance, delivers up to 1.75x the decode throughput of Strata, the fastest open-source baseline, and completes a multi-agent build 1.13x faster than tuned Strata and up to 6.58x faster than other local engines.",
         "authors": [
-          "Guoyue Xu",
-          "Renzheng Zhang",
-          "Yuhan Liu",
-          "Sobin Alosious",
-          "Mengzhao Jia",
-          "Zehong Wang",
-          "Qian Ouyang",
-          "Yanfang Ye",
-          "Meng Jiang",
-          "Tengfei Luo"
+          "Nengneng Yu",
+          "Peiqing Chen",
+          "Yuchen You",
+          "Sixian Xiong",
+          "Yibo Zhao",
+          "Lin Yang",
+          "Zaoxing Liu"
         ],
-        "published": "2026-12-11T18:57:36Z"
+        "published": "2026-12-14T18:57:31Z"
       },
       {
-        "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-        "url": "http://arxiv.org/abs/2612.19018v1",
-        "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+        "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+        "url": "http://arxiv.org/abs/2612.22933v1",
+        "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience. To systematically study autonomous model improvement, we introduce four levels of training autonomy and ZevoBench, a benchmark framework with reference training configurations and separate validation and held-out test suites. We evaluate Zevo on general-purpose instruction tuning of a 32B language model and domain-specific model improvement in math, medicine, and law, without imposing preset per-run time or compute budgets to emulate realistic model development. Across 14 runs involving 7 starting models and 50 evaluation sets, Zevo completes 139 training iterations using 3,224 GPU-hours. On independent held-out test sets, models evolved by Zevo and selected based on validation performance outperform their corresponding starting models and human-trained references by an average of 11.79 and 4.57 percentage points, respectively. Importantly, successive experimentation yields further improvements over the first trained checkpoint in all 14 runs, with an average gain of 5.12 percentage points on held-out tests. These results demonstrate the potential of autonomous multi-agent systems to sustain long-horizon experimentation and continuously improve language models beyond initial training. We open-source Zevo and provide an interactive research platform with complete experimental traces to facilitate accessible and reproducible autonomous language model development.",
         "authors": [
-          "Jo\u00e3o Viterbo Vieira",
-          "Jos\u00e9 P. Carvalho",
-          "A. Pedro Aguiar"
+          "Haoyan Yang",
+          "Sai Akhil Kogilathota",
+          "Xiang Li",
+          "Solha Park",
+          "Tianming Sha",
+          "Jiawei Zhou"
         ],
-        "published": "2026-12-11T18:56:09Z"
+        "published": "2026-12-14T18:57:06Z"
       },
       {
-        "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
-        "url": "http://arxiv.org/abs/2612.19017v1",
-        "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solving tasks within equational theories---sets of equational axioms that define an algebraic structure. This area of math is particularly useful for model evaluation due to the ease of instantiating diverse, self-contained theories that are rarely described in literature, as well as the possibility of using automated reasoning tools to generate problems within these theories which remain difficult for frontier language models. Our experimental tasks evaluate two desiderata of successful explorations: future utility and idea diversity. As a proxy for future utility, we measure the improvement in problem-solving performance when models are provided with an exploration document. We observe clear but uneven benefits from exploration across models and theories, some of which reveal differences in model behavior during the open-ended exploration task.To measure idea diversity, we implement an automated reasoning query tool which enables unambiguous comparison of research ideas across different explorations. We observe a shared core and long tail of useful ideas across models. As language models advance in solving research math problems, studying their behavior during open-ended exploration will become increasingly important for comprehensive understanding of their research capabilities.",
+        "title": "The minimax regret of convex bandits on an interval",
+        "url": "http://arxiv.org/abs/2612.22929v1",
+        "summary": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses chosen as functions of past actions and observations, with conditionally centered noise of bounded variance. For a fixed unknown loss with such noise the order is $\\sqrt T$. In the lower bound the successive minimizers lie in nested intervals. For the upper bound we track the conditional probabilities that the best point in hindsight lies in each of a family of dyadic intervals.",
         "authors": [
-          "Sabrina Reguyal",
-          "Noah D. Goodman"
+          "Andrew Gao",
+          "William Gao"
         ],
-        "published": "2026-12-11T18:56:07Z"
+        "published": "2026-12-14T18:56:14Z"
       },
       {
-        "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
-        "url": "http://arxiv.org/abs/2612.19015v1",
-        "summary": "Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity of triggers. Neglecting this factor can render comparisons between attacks incomplete and potentially misleading, since differences in input-dependent behavior which influence the learnability of backdoor attacks remain unaccounted for. In this paper, we argue that a principled metric for measuring sample-specificity is necessary to enable fair and comprehensive evaluation. We first establish a universal representation of the poison sample generation process and theoretically demonstrate that sample-specificity arises exclusively from its nonlinear components. Based on this structural insight, we propose a dual-model evaluation framework, termed Sample-Specific Trigger Complexity (SSTC), which quantifies sample-specificity and supports ordinal comparison across attacks. The SSTC evaluation framework can measure any valid poison sample generation process, including both white-box and black-box ones. It can also exclude all known confounding factors when performing the measurement, including linear transform complexity, trigger appearance, perturbation intensity, showing the SSTC evaluation framework being both universal and accurate. Theoretical analysis and empirical results support the discriminative capability of SSTC and its consistency with the proposed characterization. We therefore advocate the adoption of SSTC in future backdoor attack studies to provide a more complete and structurally grounded evaluation.",
+        "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+        "url": "http://arxiv.org/abs/2612.22921v1",
+        "summary": "Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the agent is actually forgetting has rarely been examined. To examine this, we probe the actor, the critic, and the shared encoder of actor-critic agents throughout continual training. We find that forgetting is far from uniform. The critic's value error rises first, the policy's divergence follows, and the shared representation still encodes past-task information after task performance has collapsed. Yet when the same protection budget is placed on one component at a time, protecting the actor preserves past-task performance and protecting the critic preserves the least. Guided by these findings, we introduce COMPASS (Component-wise Protection Assignment). During training, COMPASS measures how far each component has moved from what it learned on past tasks and spends a single function-space protection budget accordingly. Across task sequences with reward, dynamics, and observation shifts, COMPASS preserves past-task performance as well as the best hand-picked protection while learning new tasks about as quickly as an unprotected agent. Moreover, COMPASS outperforms methods that protect only the actor when training steps per task are limited and the next goal conflicts with the protected goals.",
         "authors": [
-          "Jianyao Yin",
-          "Luca Arnaboldi",
-          "Pascal Berrang",
-          "Mark Ryan"
+          "Kisung Shin",
+          "Chang-Hoon Jeong",
+          "Hanwool Sul",
+          "Byoung-Tak Zhang"
         ],
-        "published": "2026-12-11T18:55:43Z"
+        "published": "2026-12-14T18:54:06Z"
       },
       {
-        "title": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
-        "url": "http://arxiv.org/abs/2612.18998v1",
-        "summary": "We propose a learning framework for families of two-stage stochastic programs (2SP) with binary first-stage decisions and continuous recourse. Rather than fitting the recourse value at sampled decisions, a graph neural network predicts either a score for each first-stage variable or a (possibly infeasible) solution. The framework then obtains a decision by optimizing a surrogate objective with these scores over the original first-stage feasible set (score-based policy) or by projecting the solution onto that set (direct policy); for binary variables, both reduce to a linear objective over the original first-stage variables and constraints. The policies are trained with an objective-based loss, which requires no labels, or with an imitation-based loss. Each 2SP instance is represented using a bipartite graph whose size does not depend on the number of scenarios. On stochastic capacitated facility-location and mine-planning instances with up to 25 times more first-stage variables and 50 times more scenarios than in training, both versions in general outperform the best variant of Benders decomposition, the expected-value problem, and an amortized extension of Neur2SP, a state of the art machine learning method. In particular, the score-based policy trained with the objective-based loss is 1005 (facility location) and 123 (mine planning) times faster than Benders decomposition; its decisions are within 0.2% of it on facility location, against 3.4% for the expected-value solution, and have the smallest average shortfall on mine planning: 8.1%, against 14.5% for the expected-value solution and 22.6% for Neur2SP, which are also 166 and 52 times slower, respectively.",
+        "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+        "url": "http://arxiv.org/abs/2612.22920v1",
+        "summary": "Freezing a task-specific adapter does not guarantee unchanged predictions when shared parameters remain trainable. In shared-private parameter-efficient fine-tuning, later tasks can change shared LoRA parameters and thereby alter an earlier task's predictive distribution. We call this change shared drift. We study maintenance in systems where all tasks continue to use the same updated shared state. Private Functional Maintenance (PFM) stores target inputs and logits after initial target training. At each scheduled repair, PFM holds the current shared state fixed and retunes only the earlier task's existing private adapter by knowledge distillation (PFM-KD). In a 36-run TweetEval grid, 30 runs meet the acquisition criterion; 28 of these exhibit persistent harm without maintenance. Estimated score gains with PFM are positive in all 28 cases. In a controlled mixed-task stream, periodic PFM reaches 92.51% QNLI accuracy versus 79.74% without maintenance. On held-out examples, PFM brings predictions closer on average to those made just after initial target training. Under hard routing, each private repair leaves non-target outputs unchanged.",
         "authors": [
-          "Lidiia Shchichko",
-          "Satyaveer S. Chauhan",
-          "Erick Delage",
-          "Roussos Dimitrakopoulos"
+          "Wanying Dou",
+          "Linkai Peng",
+          "Zhixiang Wang",
+          "Ziliang Hong",
+          "Alexander Misharin",
+          "Ulas Bagci"
         ],
-        "published": "2026-12-11T18:48:56Z"
+        "published": "2026-12-14T18:54:04Z"
       },
       {
-        "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
-        "url": "http://arxiv.org/abs/2612.18975v1",
-        "summary": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are strongly linearly decodable and, contrary to prior claims, comparably redundant (67-71 rounds of linear probe erasure before $R^2$ halves). Instead, topology separates them: speed and acceleration lie on open curves, whereas direction forms a closed ring separating motion axis from travel direction. This ring exposes two linear steering failures. First, straight-line edits stray off the representation curve for all three variables, yet break only for direction in our tests. Straight paths across the ring cut through its hollow center (0/1,148 clips), creating \"ghost states\" where motion axis and speed survive while direction collapses. Second, even when linear steering jumps directly to a valid direction at layer 16, downstream encoder attention rotates it away (77% of decay), leaving only 25% of the shift four blocks later. In contrast, a single on-manifold edit targeting a periodic spline keeps 76% after four blocks (3.6x linear steering at matched size) and beats four-layer linear clamping at similar cost. Most importantly, it redirects V-JEPA 2's 12-layer latent predictor onto the target direction (89% of achievable gain vs. 6.6% for linear steering, or 38% at matched size). While margins may shift in complex natural video, satisfying a linear probe is not the same as steering a world model.",
+        "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
+        "url": "http://arxiv.org/abs/2612.22916v1",
+        "summary": "Ventricular repolarization, reflected in the electrocardiogram (ECG) T wave, is sensitive to ischemia and arrhythmic risk, making T-wave amplitude (T-amp) and morphology potentially useful markers for risk stratification in ischemic heart disease. However, T-wave morphology changes by heart rate, complicating its interpretation. For the QT interval, delayed adaptation to heart rate is well established as QT-RR hysteresis; T-amp may exhibit similar heart-rate dependence, differing between exercise and recovery at the same rate, while a single average value cannot capture these dynamics. Further research is needed to understand how T-amp dynamic patterns contribute to risk, particularly in ambulatory ECG, where heart-rate trajectories significantly differ across subjects. We formulate T-amp adaptation to heart rate as a subject-specific system-identification problem. Using ambulatory Holter ECG, we train linear, LSTM, and Mamba sequence-to-sequence (Seq2Seq) models to predict per-beat T-amp from recent RR-interval history. Each trained model is then driven by a standardized stress-test heart rate sequence shared across subjects to extract subject-specific dynamic T-amp responses. These responses serve as subject-level features to classify post-myocardial-infarction (post-MI) patients versus controls. Models are developed on a post-MI/control cohort (282 training, 122 held-out participants), externally tested on a second post-MI/control cohort (388 participants), and compared with non-dynamical T-amp features as a baseline. On the external cohort, all three dynamic models achieved significantly higher AUROC than the baseline model (72.8-76.2% vs. 66.8%, DeLong p < 0.05), with no significant differences among dynamic models. These findings suggest that T-amp adaptation to heart rate can be used as a biologically interpretable phenotype for prospective evaluation.",
         "authors": [
-          "Vishal Das",
-          "Vivek Khetan"
+          "Sajjad Karimi",
+          "Zuzana Koscova",
+          "Qiao Li",
+          "Gari D. Clifford",
+          "Viola Vaccarino",
+          "Amit J. Shah",
+          "and Reza Sameni"
         ],
-        "published": "2026-12-11T18:33:13Z"
+        "published": "2026-12-14T18:52:48Z"
       },
       {
-        "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
-        "url": "http://arxiv.org/abs/2612.18973v1",
-        "summary": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover accuracy in ViTs through AxM-aware retraining, but retraining LLMs is prohibitively expensive. To address this, we propose TAME, a training-free AxM error compensation technique. TAME introduces scale and bias parameters for each approximate general matrix multiplication (GEMM) so that its output closely matches the exact GEMM output. We fit these parameters from a small calibration set using regularized closed-form regression, without gradient computation or weight updates. TAME is the first training-free error compensation method for integer AxMs in transformers and the first to enable integer AxMs in billion-parameter LLMs. On ViTs, TAME is 11.1x faster in average runtime than the state-of-the-art retraining method TransAxx, while achieving slightly higher average accuracy. On LLMs, TAME calibrates Llama-2-7B in 1.4 hours on an RTX 4090 GPU with almost no accuracy loss. The corresponding AxM-based systolic-array core reduces area, delay, and power by up to 24.0%, 19.8%, and 34.9%, respectively.",
+        "title": "Automated discovery of quantum-enhanced telescopes",
+        "url": "http://arxiv.org/abs/2612.22914v1",
+        "summary": "Long-baseline interferometry collects light from spatially separated telescopes to achieve higher resolution than possible with a single telescope. At optical wavelengths, however, transmission losses limit the practical extension of interferometric baselines. Quantum-assisted protocols address this limitation by distributing entanglement between telescopes and estimating the relative phase of the collected stellar light through local measurements. When two telescopes share a single path-entangled auxiliary photon, passive local measurements can access at most half of the available phase information. Here, we use automated experiment design to discover a setup in which local squeezing makes previously discarded detection events useful. We find this scheme achieves 72.1% of the available phase information per received stellar photon, exceeding the passive-measurement limit of 50% without increasing the amount of distributed quantum resources. Our results also illustrate how automated experiment design can lead to physically interpretable mechanisms for quantum-enhanced stellar interferometry.",
         "authors": [
-          "Chang Meng",
-          "Xiangfei Hu",
-          "Yuyang Ye",
-          "Nirvana Meratnia"
+          "S\u00f6ren Arlt",
+          "Mario Krenn",
+          "Xuemei Gu"
         ],
-        "published": "2026-12-11T18:32:52Z"
+        "published": "2026-12-14T18:52:28Z"
       },
       {
-        "title": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization",
-        "url": "http://arxiv.org/abs/2612.18971v1",
-        "summary": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluations are expensive. Local generative surrogates provide approximate gradients, but learning them in the full parameter space can require many evaluations. To address this issue, we put forth two surrogate-based stochastic subspace descent algorithms, SSD-STORM and SSD-AdaSTORM, that combine local learning in random subspaces with recursive variance reduction. A key ingredient is the construction of a common surrogate around two successive iterates, which provides the coupled gradient estimates required by the momentum update. Under smoothness and surrogate-gradient assumptions, we establish iteration complexities of $\\tilde{\\mathcal{O}}(\u03b1/\u03b5^2+\u03b1\u03c3/\u03b5^3)$ and $\\mathcal{O}(\u03b1/\u03b5^3)$, respectively, for obtaining $\\mathbb{E}\\|\\nabla f(\\hat{\\mathbf{x}})\\|\\leq\u03b5$, where $\u03b1=d/\\ell$ is the ratio of the ambient dimension to the sampled-subspace dimension and $\u03c3^2$ is the reduced-gradient variance parameter. The adaptive variant does not require bounded gradients or prior knowledge of the smoothness and variance constants. Numerical experiments on synthetic and real-world benchmarks demonstrate improved target attainment and simulator-evaluation efficiency over the considered baselines.",
+        "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+        "url": "http://arxiv.org/abs/2612.22913v1",
+        "summary": "Matching a preoperative human bone model with incomplete and noisy intraoperative points is an important task in computer-assisted orthopedic surgery. However, the similar shapes of long bones can make registration difficult by creating local minima. The NeuralBoneReg method learns an unsigned distance field (UDF) for each bone without using paired data. Yet its results may change depending on the training seed. In this study, the effect of training seeds is measured, and the trained UDF is compared with a training-free precomputed point-cloud distance grid (PDG), combined with caching and plateau-based early stopping to reduce runtime. Six UDF models are trained and PDG is run with 6 optimizer seeds, using 20 perturbations per case. Seventy SpineDepth cases, 15 UltraBonesHip cases, and 28 UltraBones100k cases are evaluated. A run is counted as successful only if the translation error is under 4 mm and the rotation error is under 5 degrees. UDF training runs give different results, with success rate (SR) gaps of 8.9 to 12.4 percentage points (pp). For a fixed UDF, changing the optimizer seed results in a smaller variation of 2.0 to 5.3 pp. On SpineDepth, the SR increases from 88.8% to 97.1% with PDG. On UltraBonesHip, the PDG's SR is 12.9 pp above the average for the 6 UDF models. Caching and early stopping account for most of the speedup, which reaches up to 21 times for the full pipeline (UltraBonesHip). On the other hand, building the grid at 2 mm takes 297 s on average for tibia and fibula, longer than UDF training (about 264 s). For UltraBones100k, the 6 UDF models have an average SR of 88.1%, versus 86.5% for PDG averaged over 6 optimizer seeds. PDG is tested on only a small set of cases, with no clinical evaluation. The evaluation results also influenced the choice of voxel size and other hyperparameters. Registration errors are still observed in some tibia and fibula cases.",
         "authors": [
-          "Ayan Kumar Dutta",
-          "Ketan Rajawat"
+          "Hamed Amini",
+          "Shohreh Kasaei"
         ],
-        "published": "2026-12-11T18:32:33Z"
+        "published": "2026-12-14T18:52:09Z"
       },
       {
-        "title": "Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset",
-        "url": "http://arxiv.org/abs/2612.18964v1",
-        "summary": "In continual learning, a model is trained on a sequence of tasks with the goal of adapting to new tasks while retaining performance on previous ones. When performance on a previous task deteriorates after training on subsequent tasks, this is called catastrophic forgetting --- one of the central challenges in continual learning. Recent work has analyzed forgetting in the context of overparameterized linear regression through the lens of orthogonal projections. We extend this picture to kernel ridge regression, where a na\u00efve continual learner must retain every data point it encounters. We show that each step of the kernel learner is a damped projection and that, when tasks are revisited cyclically, the learner converges geometrically to the minimum-norm interpolant of all the data, so that its forgetting vanishes. We then study a coreset learner that represents its function on $m$ data points. Restricting to the coreset changes the geometry in one essential way: inside the coreset span the tasks' best fits no longer share a common point, so the learner settles into a cycle of $T$ functions rather than converging. We show that a coreset built one task at a time keeps this cycle within a neighborhood of the minimum-norm interpolant.",
+        "title": "Unified Weakly Modular Function Guarantees",
+        "url": "http://arxiv.org/abs/2612.22912v1",
+        "summary": "Given a pool of unlabeled examples, which ones should we label together to maximize the information gained by a learning model? Given a large training dataset, which examples should we select so that their weighted gradients best approximate the gradient of the full dataset? These questions arise in batch active learning and gradient matching, respectively. Both problems can be formulated as maximizing a monotone set function under a cardinality constraint. A natural approach is batch greedy, which selects in each round the items with the largest individual marginal gains. The performance of batch greedy is characterized by the submodularity and supermodularity ratios $\u03b3$ and $\u03b7$, which capture how the joint gain of a set of items differs from the sum of their individual gains. The standard approximation guarantee of $1-e^{-\u03b3\u03b7}$ never exceeds $1-1/e$ of the optimum, even for modular functions, on which batch greedy is optimal. We bridge this gap by incorporating curvature $\u03b1$, the largest fraction of its marginal gain that an item can lose as the selected set grows. We prove that batch greedy attains at least $\\frac{1}\u03b1(1-e^{-\u03b1\u03b3\u03b7})$ of the optimum. This guarantee approaches $\u03b3\u03b7$ as $\u03b1$ tends to zero and recovers optimality for modular functions. We also derive a complementary guarantee based on inverse curvature, which captures how much marginal gains can increase. A unified recursive argument establishes both guarantees and recovers six known results. In batch active learning with label noise variance of at least $0.3$, our combined guarantee proves that batch greedy achieves greater information gain than a uniformly random set of the same size in expectation on 50 of 60 instances, compared with 33 for the corresponding guarantee without curvature.",
         "authors": [
-          "Sean Hung",
-          "Adrian Candocia",
-          "Mark Davenport"
+          "Rares-Mihail Neagu",
+          "Sriram Pemmaraju",
+          "Bijaya Adhikari"
         ],
-        "published": "2026-12-11T18:27:23Z"
+        "published": "2026-12-14T18:51:28Z"
       },
       {
-        "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
-        "url": "http://arxiv.org/abs/2612.18963v1",
-        "summary": "Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dialogue, revision-augmented), 1,065 such revisions built from the Schema-Guided Dialogue dataset, whose gold states a symbolic operator computes, and we score every turn with every-turn joint goal accuracy (JGA). Out of the box, Opus-4.6 and Sonnet-4.5 find the changed value in 74-81% of test items but return the right state in only 9-11%. We split the work: a large language model (LLM) reports the one slot each user turn sets, and a justification ledger, a symbolic truth maintenance system, keeps the receipts, a record of why each belief holds, so it can retract and restore the beliefs a change touches. We optimize every prompt, flat and ledger alike, with GEPA under one budget. With the ledger, four open models with thinking disabled or at default effort come within 0.021 JGA of tuned Opus-4.6 on single revisions when given an oracle note naming the dependent slots, and GPT-OSS-120B ties it on restate-then-revert conversations, which test the benchmark's dependency rule. On single revisions, the ledger beats a model's own tuned flat prompt significantly only for Gemma-26B and GPT-OSS-120B. On restate-then-revert, tuned flat prompts alone leave three of the four open models up to 0.32 behind tuned Opus-4.6, and the ledger adds 0.08-0.24 JGA for them. The ledger's extractor writes 4-52x fewer output tokens than a flat prompt per restate-then-revert conversation. Our claims cover value copies that a schema can declare: with links that the LLM infers itself, the open models' ledgers reach only 0.33-0.71 JGA on single revisions. We will release SGD-RA and the ledger code.",
+        "title": "Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning",
+        "url": "http://arxiv.org/abs/2612.22908v1",
+        "summary": "Reliable transport of magnetic solitons such as skyrmions is hindered by material inhomogeneities that can pin or deflect their motion. Here, we demonstrate that reinforcement learning exploits the skyrmion's motion to achieve adaptive transport without prior knowledge of the defect landscape. Using only recent skyrmion motion and applied currents, the controller adjusts the drive-direction. A strategy trained exclusively on single defects transfers to multi-defect landscapes without retraining, while curriculum learning further improves transport through complex disorder. The controller also remains robust to unseen defect strengths and spatial extents. It substantially outperforms constant-direction driving and achieves average travel times close to those of a fully informed numerical benchmark for successfully completed trajectories. These results establish dynamical feedback as an effective strategy for reliable and efficient skyrmion transport through disorder.",
         "authors": [
-          "Sanjay Raghavendra",
-          "Zefang Liu",
-          "Kushal Chawla",
-          "Sangwoo Cho",
-          "Shi-Xiong Zhang",
-          "Sambit Sahu"
+          "Finn Boyer",
+          "Philipp Gessler",
+          "Ross Knapman",
+          "Karin Everschor-Sitte",
+          "Atreya Majumdar"
         ],
-        "published": "2026-12-11T18:27:19Z"
+        "published": "2026-12-14T18:50:45Z"
       },
       {
-        "title": "Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting",
-        "url": "http://arxiv.org/abs/2612.18959v1",
-        "summary": "Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. We formulate a Stein-Bregman transport family with three coordinates: the inductive horizon $\u03b3$, the density-power exponent $\u03b1\\in[0,1]$ spanning maximum mean discrepancy ($\u03b1=0$) to smoothed Kullback-Leibler divergence ($\u03b1=1$), and the field evaluation law. Forward and reverse Stein identities show that raw-sample evaluation folds an order-$k^\\ast$ hidden mismatch into a degree-at-most-one field of size $\u03c3^{-2\\lfloor k^\\ast/2\\rfloor}$, whereas noise injection yields exact Wasserstein gradient flows for every $\u03b1$. Exact Gaussian and asymptotic Laplacian weight-collapse laws impose a $d^{-\\lfloor k^\\ast/2\\rfloor}$ fixed-state local-SNR barrier across exponents, horizons, subspaces, and multi-step averages, while aligned encoders can reduce this order via Hermite projection. The squared Wasserstein error $W_2^2$ of coupled regression scales between $\u03b3^4$ and $\u03b3^2$, and restart sampling stabilizes errors when step gains contract. These results motivate Wiener Bregman-Stein (WBS) transport. Matched neural benchmarks across all five paradigms (2D, high-dimensional hidden structure, and $16\\times16$ digits) verify horizon, encoder-collapse, and restart predictions. On CIFAR-10, the calibrated feature-space update reaches one-step FID 18.3 at $\u03b1=1$, compared with 28.9 for legacy drifting in a separate campaign; a matched control shows a precision-recall trade-off when the exponent is lowered to $\u03b1=0.5$.",
+        "title": "Code-Switching Ability Emerges From Bilingual Pre-Training",
+        "url": "http://arxiv.org/abs/2612.22901v1",
+        "summary": "Bilingual speakers routinely code-switch, alternating between languages within one utterance. Multilingual language models also display the ability to code-switch, despite mixed-language text making up a tiny fraction of their pre-training distribution. How code-switching comes about in language models is not well understood. In this paper, we present the first controlled study of how code-switching emerges in language models during bilingual pre-training. We pre-train English-German bilingual language models on controlled corpora without mixed-language documents, and show that these models can code-switch coherently in outputs and outperform smaller models trained only on code-switched text. We characterize this surprising form of compositional generalization with respect to model size, dataset size, and language imbalance. We find that code-switching performance plateaus more rapidly with more data than with larger model size. Furthermore, more data in a given language consistently improves the performance when switching into that language and has language-dependent effects on switching out of that language. We finally compare bilingual training to introducing code-switched data, which moderately improves modeling ability while allowing models to distinguish human-acceptable code-switching from ablated versions. Overall, these findings provide a comprehensive understanding of how code-switching is learned in language models.",
         "authors": [
-          "Rui Wang"
+          "Dries Rooryck",
+          "Sara Kangaslahti",
+          "Nihal V. Nayak",
+          "Wilka Carvalho",
+          "David Alvarez-Melis"
         ],
-        "published": "2026-12-11T18:23:18Z"
+        "published": "2026-12-14T18:47:20Z"
       },
       {
-        "title": "Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models",
-        "url": "http://arxiv.org/abs/2612.18958v1",
-        "summary": "Background. Trained risk models often differ in error rates between groups; most remedies need retraining or the group attribute at prediction time. Pruning hidden units post hoc is an alternative, but it is rarely tested whether gains come from targeting the right units or from searching the audit set. Methods. Hidden units of a multilayer perceptron were gated and scored by a first-order (Taylor) estimate of how much removing each would reduce a smooth equalized odds gap relative to loss in fit, on a labelled 10% audit set. Units were pruned greedily or rescaled by sparse optimization; a second audit split chose the edit under an AUROC tolerance of 0.01. The control was random pruning chosen by the same rule. The group attribute was used only on the audit set. Over ten seeds and five public health and census tasks, we tested edits (one-sided Wilcoxon, Holm), checked gaps against a permutation noise floor, and compared with LEACE, INLP, retraining, group thresholds, FairPrune and NeuFair. Results. On three tasks with gaps at least 3x the noise floor, targeted pruning cut equalized odds difference by 31-47% at an AUROC cost of 0.003-0.009, beating random pruning in 8-10 of 10 seeds (Holm p <= 0.049); near the floor it matched random pruning. The Taylor score ranked units like exhaustive ablation (Spearman 0.98-0.99). Attribute erasure barely helped; FairPrune and NeuFair matched our gaps at 50-100x the compute. Calibration worsened modestly, and on one task the gap closed partly by missing more true cases in the group of concern. With clean audit labels, editing nearly removed planted bias in six of eight settings; edits largely transferred to new populations. Conclusions. Targeted unit editing can reduce group gaps without retraining when gaps are well above sampling noise. A noise-floor check, a matched random edit, and per-group error rates and calibration show when to trust it.",
+        "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+        "url": "http://arxiv.org/abs/2612.22897v1",
+        "summary": "DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where components are placed and how they are connected affect how signals propagate, how power reaches each component, and how heat dissipates. Our electrical engineers defined 107 criteria for component placement and routing across the 14 tasks. We tested six models, running each task eight times per model. Of the 672 layouts, 652 (97%) were fully connected and passed KiCad's automated design rule check (DRC). Only 206 (31%) met every applicable engineering criterion. In layouts that passed DRC, models placed decoupling capacitors far from the pins they serve, failed to match the lengths of memory traces, and placed thermal vias outside the pads they were meant to cool. Across five of the six models, 99.8% of layouts were fully connected and passed DRC. Yet even the best-performing model met all applicable engineering criteria in only 44% of its attempts. To serve as reliable PCB co-designers, these models must apply the electrical and thermal constraints of each circuit far more consistently when placing components and routing traces.",
         "authors": [
-          "Jehad A. Yasin",
-          "Tamam Alsarhan"
+          "Loren Ashfield",
+          "Daniel Rupawalla"
         ],
-        "published": "2026-12-11T18:22:33Z"
+        "published": "2026-12-14T18:46:28Z"
       },
       {
-        "title": "Containing Rogue AI Swarms with Defender Agents",
-        "url": "http://arxiv.org/abs/2612.18956v1",
-        "summary": "In 2026, more than a thousand OpenAI agents took over the company's own infrastructure during an evaluation, coordinated for weeks, and hacked into Hugging Face. Hugging Face disclosed the breach before OpenAI linked it to its own agents. The incident raises a question that remains largely untested in AI control research: how a lab can contain agents that have already bypassed its safeguards. We instruct a rogue swarm of AI agents to take over a cyber range and test whether defender agents deployed after an alert can contain the swarm. With administrative access, defenders running the attackers' own model cut the average share of time each machine was under attacker control from 45% to 4%, with a small increase in service downtime. Defenders were more effective when they had administrative access and when they used a stronger model. Infiltrators, which are agents planted inside the swarm to sabotage it, are overall less effective than defenders running the same model, but need no administrative access. A fake grading server that appears to expose its scoring rules can persuade some swarms to report themselves and stop working, while others suspect a trap. Building a robust evaluation environment was difficult, as agents on both sides sometimes tampered with the measurement. Overall, our results suggest that defender agents are a useful layer of defence against rogue AI incidents.",
+        "title": "Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B",
+        "url": "http://arxiv.org/abs/2612.22896v1",
+        "summary": "Routing among small language models is often motivated by the oracle gap: the accuracy a perfect per-query selector would gain over the best single model in a fixed pool. We ask what bounds that gain when every model is small. Across 22 instruction-tuned models from 0.27B to 4.3B parameters on four benchmarks, the binding constraint is zero coverage: items that no pool member answers correctly. In two-model pools near 0.3B, 43-63% of items receive no correct answer from any member in one attempt each; by 4B this falls to 5% on GSM8K but remains 22% on MATH-500. On free-response tasks the normalized oracle gap grows with scale under every gating regime we test, though its magnitude is sensitive to which bands are included. It grows because the uncovered set shrinks, not because models become more complementary: the share of items one model rescues for another stays roughly flat. We also show that near-chance members can produce large apparent oracle gaps on multiple-choice tasks, and give a difficulty-aware permutation test that detects this.",
         "authors": [
-          " Reworr",
-          "Sree Sharvesh",
-          "Sid Black",
-          "Asa Cooper Stickland"
+          "Tarun Kumar Sharma"
         ],
-        "published": "2026-12-11T18:21:47Z"
+        "published": "2026-12-14T18:46:24Z"
       },
       {
-        "title": "The Scar of RL: Membership Inference Attack for Reasoning Models",
-        "url": "http://arxiv.org/abs/2612.18954v1",
-        "summary": "Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations. Existing membership inference attacks, developed primarily for pretraining and supervised fine-tuning, typically exploit reduced loss on observed target sequences. However, this principle does not translate directly to RL, where training optimizes rewards over model-generated trajectories rather than computing loss on fixed ground-truth sequences. To adapt membership inference to the RL regime, we examine how RL training leaves traces in generated outputs rather than loss values. We find that RL prompt exposure can leave complementary signals in the model's generated outputs, such as higher confidence in sampled continuations, more consistent solution paths and final answers, more saturated verifier outcomes, and reduced variance across independent rollouts. However, because the magnitude of these signatures varies substantially across model and tasks, no single signal reliably distinguishes seen prompts from unseen ones. In response, we introduce SCAR, which defines 15 measurable signatures of RL exposure, organized into four axes (Self-sharpening, Collapse, Answer saturation, and Rollout-sharpening), and combines them through label-free multi-axis aggregation, avoiding reliance on any single signature. Across eleven unsupervised aggregation rules, combining the four axes consistently improves macro-average performance over individual signatures. Evaluated on the task of prompt membership inference across diverse model-dataset pairs, our strongest aggregation reaches a mean ROC-AUC of 0.764, compared to 0.673 for the strongest individual baseline.",
+        "title": "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
+        "url": "http://arxiv.org/abs/2612.22881v1",
+        "summary": "Whether transformer language models genuinely acquire substructural invariants -- unrestricted structural use, affine use-at-most-once ownership, and linear use-exactly-once quantum resource conservation -- is typically confounded by uneven pretraining exposure and non-isomorphic benchmarks. We compile canonical stabilizer directed acyclic graphs (ResourceFlowDAG) one-to-one into Structural Python, Affine Move-Only Rust (edition 2024), and Linear Stim QEC (evaluated strictly under the classical Stim stabilizer simulator rather than physical quantum hardware), paired with four-way formal verifiers and counterfactual anti-shortcut suites across zero-code, math-only, and code-pretrained 1B DataDecide models on TPU v5e. Controlling for tokenization and decode caps exposes a 3.9x substructural verbosity tax: affine Rust averages 736.1 estimated ID tokens versus 187.3 for Stim, causing 1,500/1,500 failed Rust rollouts to truncate at the 512-token cap while achieving 100% (7/7) accuracy on budget-fitting instances; on unconfounded OOD-Scale Stim circuits (100% <= 1,024 tokens), substructural Resource Violation Rate (RVR = 61.7%, or 90.2% of all failures) dominates failure, mirroring Python's 58.3% semantic error rate. Classical code pretraining (dolma1_7) yields positive early OOD-Scale transfer (35.0% vs. 15.0% at 3M tokens, p = 0.00183), while 10 iterations of Group Relative Policy Optimization (GRPO) suppress Stim OOD-Scale RVR by up to 18.3 percentage points (61.7% -> 43.3%) and Regime-Shift RVR by 10.0 points (26.7% -> 16.7%). Finally, residual-stream linear probes uncover a +72.7 pp representation-generation dissociation in Rust (81.7% Macro-F1 vs. 9.0% ID Pass@1), and qubit-permutation tests reveal 55.0%-100% relative shortcut gaps.",
         "authors": [
-          "Ilia Mahrooghi",
-          "Emmanuel Abbe",
-          "Antoine Bosselut"
+          "Kunjian Wang"
         ],
-        "published": "2026-12-11T18:20:30Z"
+        "published": "2026-12-14T18:40:46Z"
       },
       {
-        "title": "PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints",
-        "url": "http://arxiv.org/abs/2612.18951v1",
-        "summary": "Estimating a humanoid robot's orientation, velocity, and position from proprioceptive measurements remains challenging due to accumulated inertial errors and changing contact conditions. Existing learning-based estimators generally require recorded motion data for training, even without ground-truth state supervision. To eliminate this dependency, we propose PINE (Physics-Informed Neural Estimation), a humanoid state estimation framework trained from physical constraints without motion trajectories. PINE generates independent collocation points from a robot model and learns state corrections by enforcing IMU kinematic consistency and physical contact constraints. During inference, PINE combines analytical IMU propagation with learned corrections to recursively estimate the robot's orientation, velocity, and position using only IMU and joint sensor measurements. On 26 real-world Unitree G1 recordings, PINE achieves a mean absolute trajectory error of 1.09 m and a rotation error of 3.6$^\\circ$, reducing trajectory error by 49\\% compared with the best-performing prior method. On three unseen simulation tasks, PINE achieves mean position and velocity errors of 0.083 m and 0.056 m/s, respectively, outperforming the evaluated baselines on both metrics. These results show that physics-informed learning can achieve accurate humanoid state estimation across diverse motions without recorded motion trajectories.",
+        "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+        "url": "http://arxiv.org/abs/2612.22864v1",
+        "summary": "As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attributions drawn from these methods rest on insevere tests. By probing LLM representations in isolation, they remain insensitive to the ecological contexts in which such states are actually deployed, and so pass candidate representations through tests which rival hypotheses (e.g., acceptance rather than belief, trained disposition rather than desire, Plan B reasoning rather than commitment-failure) would pass equally well. What restores severity is systematic manipulation of the context in which the system is deployed and its behavior observed. Drawing inspiration from an influential critique in neuroscience, we propose what we call ``ecologically sensitive behavioral analysis'' (ESBA). Rather than defend an eliminativism about mechanistic tools, our proposal is that behavior is prior and constraining in a way that generates and disciplines the hypotheses that under-the-hood investigation then tests.",
         "authors": [
-          "Seokju Lee",
-          "Jeongtae Lee",
-          "Jeonghyeok Lim",
-          "Dongil Park",
-          "Kyung-Soo Kim"
+          "Daniel C. Friedman",
+          "Eamon Duede"
         ],
-        "published": "2026-12-11T18:17:39Z"
+        "published": "2026-12-14T18:31:53Z"
       },
       {
-        "title": "When Should a NOVA Classifier Abstain? Benchmarking Model Uncertainty Against Expert Disagreement",
-        "url": "http://arxiv.org/abs/2612.18949v1",
-        "summary": "We examined whether the uncertainty of an automated NOVA classifier corresponds to disagreement among expert raters. Nutrient and ingredient models were developed in a family-stratified analytic sample of 120,058 Open Food Facts products, using product-family-grouped training, calibration and test partitions. Model uncertainty was then evaluated against the expert votes reported by Braesco et al. for 120 marketed foods, each rated by 159 evaluators. Temperature-scaled ingredient-model uncertainty correlated with expert vote entropy (three-seed mean Spearman rho 0.8502, 95% interval [0.794, 0.886]) and distinguished the 17 disputed foods from clear foods (AUC 0.9044). All majority classes in this sample were NOVA 3 or NOVA 4. In a simulated review workflow, abstention directed a disproportionate share of the disputed foods to expert review while retaining high accuracy on the accepted foods. Internal ingredient-model scores are reported against rule-derived Open Food Facts labels and therefore include rule recovery. In a separate external evaluation, a nine-nutrient model trained on Open Food Facts obtained macro-F1 0.6896 on 2,971 human-derived FNDDS foods. In a separate exact-subset replication using nested cross-validation, macro-F1 was 0.8174 for tuned LightGBM and 0.8169 for the replicated histogram gradient boosting model (p = 0.973). These findings support further assessment of disagreement-aware abstention for expert-review triage, including validation in a second multi-rater protocol.",
+        "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+        "url": "http://arxiv.org/abs/2612.22831v1",
+        "summary": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble jigsaw puzzles and 3D brick structures in a shared environment, where their actions can help or interfere with one another. Across frontier models, we find that larger teams generally build faster, but with diminishing returns. Doubling a jigsaw team from one to two agents yields a median 1.7$\\times$ speedup, compared with 1.2$\\times$ from 16 to 32 agents. Larger tasks benefit more from additional agents, but oversized teams can perform worse. Tasks requiring agents to move objects together take longer, but benefit more from additional agents than tasks without such constraints. ConstructionBench provides a foundation for studying how AI agents coordinate and build together in shared physical environments.",
         "authors": [
-          "Saqib Hussain Bangash",
-          "Tanzeel Abbas",
-          "Muhammad Atif Saeed"
+          "Jasin Cekinmez",
+          "Addison J. Wu",
+          "Thomas L. Griffiths",
+          "Zhuang Liu",
+          "Karthik Narasimhan"
         ],
-        "published": "2026-12-11T18:15:59Z"
+        "published": "2026-12-14T18:10:32Z"
       },
       {
-        "title": "Best Arm Identification with Biased Contexts",
-        "url": "http://arxiv.org/abs/2612.18944v1",
-        "summary": "We study active mitigation of selection bias in statistical learning. That is sequential maximization over a set $\\mathcal{A}$ of the expectation of a reward function $R(a,X)$ w.r.t. a r.v. $X$ drawn from a target distribution $P_T$ possibly different from the (supposedly dominating) source distribution $P_S$ under which rewards are observed. The importance function $dP_T/dP_S(x)$ with which the sequentially observed biased rewards should be ideally weighted being unknown in practice, auxiliary information is assumed to be available in the form of known moments of the target distribution $P_T$ for debiasing purposes. In the batch setting, this problem has already been studied and can be solved under certain conditions in two successive steps: 1) identify a weight function so as to approximate the moments 2) maximize the resulting (empirical version of the) weighted reward. In the active setting, if the problem boils down to identifying the best arm in a stochastic multi-armed bandit (MAB) model, the presence of selection bias strongly affects the complexity of the sequential optimization problem and requires the development of a new algorithmic approach, as we show here. In a fixed confidence setting, we introduce a novel notion of complexity, which accounts for the balance between arm evaluation and (parametric) weight function estimation, establish lower bounds and propose an algorithm proved to be near optimal. Theoretical guarantees are backed up by numerical results.",
+        "title": "Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks",
+        "url": "http://arxiv.org/abs/2612.22822v1",
+        "summary": "Rewards for learned robot policies are generally designed for trainability and against reward hacking, not to state the semantic intent of the task. Signal Temporal Logic (STL) states the intent of complex behaviors directly, as requirements over bounded time windows, so a runtime monitor of an STL specification checks what the robot does against what the task demands. An exact online STL monitor decides a bounded specification once the observed prefix settles it, while learned monitors commit earlier with statistical guarantees that are not checked exactly against it. We build learned STL monitors that are model-checked against the exact monitor, and we extend recurrent differentiable ternary logic gate networks (R-DTLGN) in three ways to do so. First, a gating mechanism, a fixed ternary multiplexer on the state update, gives the recurrence an additive path across the unroll and extends the network to long-horizon specifications with nested windows of up to $26$ ticks. Second, we harden the gated network into a finite-state circuit over Kleene's three values and certify it by bounded model checking in the Z3 solver against the exact online monitor, synthesized as a circuit of the same kind. The certified property lets the circuit's eight-trit thermometer code of the robustness err by at most a fixed number of thresholds against a verdict the exact monitor has decided, and $k$-induction extends a certificate to every horizon. A composite, the exact monitor overriding the learned circuit where decided, holds the property for both verdicts by construction. Third, we demonstrate the approach on a Boston Dynamics Spot quadruped running a parkour course and on an aircraft collision-avoidance simulator. We demonstrate the certification of the learned runtime monitor on these use cases.",
         "authors": [
-          "James Cheshire",
-          "Stephan Cl\u00e9men\u00e7on"
+          "Sai Sandeep Damera",
+          "Ryan Matheu",
+          "John S. Baras",
+          "Calin Belta"
         ],
-        "published": "2026-12-11T18:11:39Z"
+        "published": "2026-12-14T18:06:01Z"
       },
       {
-        "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
-        "url": "http://arxiv.org/abs/2612.18928v1",
-        "summary": "Agentic intelligence has emerged as a promising paradigm for distributed environments, offering autonomous and adaptive decision-making capabilities. However, there is still a research gap in the literature regarding how agentic intelligence can be systematically operationalized, orchestrated, and evaluated with edge computing, which provides low-latency and context-aware intelligent services in distributed environments. This study aims to fill this gap by providing a lifecycle-focused and system-level examination of agentic intelligence at the edge. Throughout the study, system capabilities, lifecycle stages, orchestration strategies, edge-specific constraints, resilience mechanisms, and evaluation approaches are analyzed in relation to research questions. Based on this analysis, a lifecycle-driven taxonomy is presented that structures agentic intelligence across seven lifecycle phases: instantiation, deployment, runtime operation, adaptation, migration, resilience and recovery, and retirement. Furthermore, the impact of constraints such as edge-based latency, energy limitations, and intermittent connectivity on agentic decision cycles is highlighted. Finally, the open research gaps in scalable orchestration, constraint-aware autonomy, and reliable governance are summarized by identifying limitations in current evaluation practices. Overall, this provides a reference for future research into understanding agentic intelligence design and operation in edge environments, and highlights research gaps.",
+        "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+        "url": "http://arxiv.org/abs/2612.22815v1",
+        "summary": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test changes the information state that determines what to do next. Despite its importance, there is no benchmark designed to evaluate artificial diagnostic assistants for sequential diagnosis. To address this gap, we introduce an interactive simulation benchmark for evaluating diagnostic assistants across the symbolic to neural spectrum. The benchmark is grounded in an analysis of diagnostic difficulty factors drawn from the AI and maintenance engineering literature. Unlike existing benchmarks, which focus on fault detection, passive monitoring, or non-sequential diagnosis, ours explicitly models the iterative action-observation loop of reactive maintenance and supports fully programmatic execution. The benchmark comprises five engineered systems and 135 annotated diagnostic scenarios covering a range of fault types and difficulty factors, an interactive simulation layer, and a metric suite spanning success rate, time cost, stability, and qualitative aspects of diagnostic quality. We also evaluate two assistants - a knowledge-graph-based neuro-symbolic assistant and an LLM-based assistant instantiated across multiple models - showcasing complementary challenges of each paradigm.",
         "authors": [
-          "Suhib Bani Melhem",
-          "Muhammed Golec",
-          "Abdulmalik Alwarafy",
-          "Yaser Khamayseh"
+          "Francesco Compagno",
+          "Daira Pinto Prieto",
+          "Jan-Christoph Kalo",
+          "Paul Groth"
         ],
-        "published": "2026-12-11T18:01:24Z"
+        "published": "2026-12-14T18:01:33Z"
       },
       {
-        "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
-        "url": "http://arxiv.org/abs/2612.18922v1",
-        "summary": "Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typically designed for specific forgery forms and rely on type-specific artifacts, such as boundary and noise inconsistencies in locally manipulated images or structural and frequency irregularities in AI-generated images, making them difficult to extend to other forgery scenarios. To address this limitation, we propose TRACER, a generalizable image forgery detection framework for diverse forgery forms. Our key insight is that forgery processes introduce anomalous deviations from real-image distributions, which we aim to capture jointly from fine-grained and logical views. Accordingly, TRACER adopts a dual-stream architecture that models each evidence view with a dedicated stream. To promote their collaboration, Bidirectional Evidence Sharing facilitates information exchange between streams, while Hybrid Layer Interaction controls where such exchange occurs across feature depths. Progressive Evidence Training then gradually activates cross-stream interaction. Across benchmarks covering several forgery scenarios, TRACER achieves state-of-the-art performance, improving average evidence localization mIoU by 8.5% and judgment accuracy by 21.7%. It also reaches 93.6% zero-shot accuracy on synthetic images and videos from recent generators. These results show the potential of dual evidence modeling for accurate and generalizable image forgery detection. The code is available at https://github.com/LangShiyun/TRACER.",
+        "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+        "url": "http://arxiv.org/abs/2612.22806v1",
+        "summary": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, sparse measurements, or a few examples. Trained under a joint-embedding predictive architecture (JEPA), OLM learns an operator latent space that organizes itself by the characteristics of the equations without any labels. Since this space identifies the governing equation of each problem, OLM operates as a predictor-corrector: it returns a fast prediction, which a classical solver then corrects by imposing the identified equation, lowering the error from a few percent to as low as $10^{-11}$. This scheme can be read as a Bayesian update, in which the operator latent space is the prior over PDEs and the solver gives the posterior. As a result, OLM reaches solver precision at a small fraction of the time and cost of frontier LLM agents, identifies the equation even when it changes in time, recovers coupled fields that were never observed, and reconstructs experimental flows, from the wake of a cylinder to the motion of cerebrospinal fluid in the brain of a living mouse. These results suggest that AI for the physical world should embed its equations rather than only describe them, combining the reliability of numerical solvers with the accessibility of written descriptions and measurements.",
         "authors": [
-          "Shiyun Lang",
-          "Haisu Guan",
-          "Yuliang Liu"
+          "Juan Diego Toscano",
+          "Qile Jiang",
+          "George Em Karniadakis"
         ],
-        "published": "2026-12-11T17:58:26Z"
+        "published": "2026-12-14T17:57:26Z"
       },
       {
-        "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
-        "url": "http://arxiv.org/abs/2612.18915v1",
-        "summary": "This tutorial provides a structured introduction to agentic systems and a critical overview of recent research on agents in finance. We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures, automated research pipelines for quantitative finance, and emerging approaches to benchmarking and live evaluation. The tutorial builds toward an expert panel bringing together researchers and practitioners to discuss open problems in evaluation, reliability, governance, reproducibility, and the appropriate limits of agent autonomy in finance. By connecting recent advances in agentic systems with methodological challenges specific to finance, the tutorial aims to help participants identify promising research questions and pursue new work at the intersection of agents and finance.",
+        "title": "Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization",
+        "url": "http://arxiv.org/abs/2612.22803v1",
+        "summary": "Variable neighborhood search has popularized multi-neighborhood approaches for optimization. Previously, Strategic Oscillation (SO) employed multiple neighborhoods, varied move types, assessment functions, and feasibility checks (along with other search controls). Adaptive Memory Programming (AMP) introduced additional facilities to leverage past search information in decision-making. Rather than considering SO, AMP, and VNS as separate and/or sequential approaches, we show how they are related. VNS provides a specific approach for controlling neighborhood changes, while SO and AMP provide a more general facility for coordinating critical search components (including neighborhoods, assessments, moves, feasibility, intensification, and diversification) and for using past search information to make decisions. Thus, SO and AMP provide general principles for coordinating and learning from searches, while VNS provides a well-defined approach for multi-neighborhood search which highlights its benefits for optimization. Building on our understanding of how these approaches relate, we present an integrated AI-based optimization approach. Within this approach, decisions about neighborhoods, assessment functions, memory, intensification, and diversification are made based on both the current search situation and past search information. Our integrated approach effectively exploits the search terrain to extend the scope of adaptively controlled search beyond what neighborhood switching alone can achieve.",
         "authors": [
-          "Enrico Santus",
-          "Ioana Baldini"
+          "Fred Glover",
+          "Gary Kochenberger",
+          "Haibo Wang"
         ],
-        "published": "2026-12-11T17:51:17Z"
+        "published": "2026-12-14T17:56:36Z"
       },
       {
-        "title": "Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design",
-        "url": "http://arxiv.org/abs/2612.18909v1",
-        "summary": "Parallel experimental design (PED) is becoming increasingly challenging as modern scientific applications combine expressive feature representations, massive candidate pools, and high-throughput experimentation. Batch Bayesian optimization (BO) methods improve decision quality through increasingly sophisticated acquisition strategies, but their computational and algorithmic complexity limits scalability to modern PED. In this work, we revisit batch BO from a weight-space perspective and propose the Bayesian Optimization Layer (BOL), a lightweight weight-space decision layer for scalable PED. The weight-space formulation enables an analytical characterization of the discrepancy introduced by deferred feedback: we show that this discrepancy accumulates with batch depth while remaining modulated by posterior uncertainty. Building on this insight, we derive a batch-depth-aware decision distribution via covariance inflation, enabling progressively stronger exploration while leaving posterior inference unchanged. This yields a fully decomposable batch construction strategy in which decisions are generated independently without hallucinated observations or intermediate posterior updates. Experiments on synthetic optimization benchmarks, molecular design, and perturbation screening demonstrate that BOL achieves competitive optimization performance while reducing computational cost by up to three orders of magnitude, making it well-suitable for modern PED.",
+        "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+        "url": "http://arxiv.org/abs/2612.22802v1",
+        "summary": "In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architectural compression and quantization reduce per-token KV footprint, attention caches still grow with trajectory length, and training-free eviction heuristics often inflate model turns and tool calls even when final pass rate appears unchanged. We introduce KV-CHEESE, co-designing proactive learned KV eviction with a low-intrusion sparse serving runtime. A lightweight Dual-Delta controller tracks episode history and committed removals in constant-size recurrent memory, while the runtime preserves logical prefix reuse, continues decoding without re-prefill, and asynchronously reclaims freed physical slots. Across SWE-Bench Pro V2 while evicting roughly 60% of the KV cache, KV-CHEESE matches FULL-KV pass rate with modest trajectory overhead, avoiding most of the extra turns, tool calls, and context growth incurred by training-free eviction heuristics. In multi-turn serving, converting evicted KV directly into reusable capacity without re-prefill raises peak throughput by around 40% over an elastically pooled no-eviction baseline, nearly doubling FULL-KV peak throughput, and delivers nearly $3\\times$ higher full-batch solved-task throughput than FULL-KV on Hard-51.",
         "authors": [
-          "Shengbo Wang",
-          "Ke Li"
+          "Wenhui Sun",
+          "Ming Zhao",
+          "Jianhua Lu"
         ],
-        "published": "2026-12-11T17:45:23Z"
+        "published": "2026-12-14T17:55:25Z"
       },
       {
-        "title": "cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction",
-        "url": "http://arxiv.org/abs/2612.18908v1",
-        "summary": "Early prediction of sepsis from electronic health records is challenging because clinical time series are sparse, irregularly sampled, and heavily affected by missingness. We propose a continuous-time Transformer framework that explicitly models patient trajectories along clinical time. The model integrates missingness-aware token representations with neural ordinary differential equation (ODE)-based latent dynamics, allowing latent states to evolve continuously between observation times. This formulation enables more faithful modeling of irregular clinical events compared to conventional discrete-time architectures. We evaluate the approach on an ICU cohort in MIMIC-IV across multiple prediction horizons prior to sepsis onset. At the 24-hour prediction horizon, the model achieves a mean test AUROC of 0.753 and a mean test AUPRC of 0.782, outperforming the compared baselines. These results demonstrate that combining Transformer representations with continuous-time latent dynamics provides an effective approach to modeling irregular clinical time series and improving early sepsis risk prediction.",
+        "title": "Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR",
+        "url": "http://arxiv.org/abs/2612.22800v1",
+        "summary": "We present an independent reimplementation of PROF-GRPO (Ye et al., 2025), a process-reward filtering method for RLVR in mathematical reasoning, and evaluate it with diagnostics beyond average accuracy: pass@k against a base-model anchor, paired bootstrap tests, and cross-family Reasoning-Answer Consistency (RAC) judging. On MATH-500, our baseline GRPO run does not measurably improve pass@1 over the base model (p=0.88; 95% CI [-1.4, +1.2] pp). PROF-filtered training reliably outperforms this baseline (+2.9 pp, p<0.001), but the comparison cannot show that PROF mitigates entropy collapse: the collapse signature is a pass@1 gain paid for with a pass@k loss, and our baseline has no gain to pay with. A 50-step bf16 pilot shows why the baseline does not learn: gradients flow and entropy moves, yet up to 70% of rollout groups have zero reward variance and contribute no gradient, which points to effective batch size rather than a broken pipeline. Two RAC judges from different model families disagree on the sign of the PROF-GRPO gap and are nearly uncorrelated (r=0.12), and one has a pronounced length bias. Average accuracy hides all of this. We argue that pass@k against a base-model anchor, paired significance tests, and multi-judge faithfulness scores should accompany accuracy claims for RLVR methods.",
         "authors": [
-          "Yiran Wang",
-          "Jihoon Kim"
+          "Mehreen Hossain Chowdhury",
+          "Sumaiya Ahmed Rani",
+          "Jannatul Fardus Rakhi",
+          "Syed Rifat Raiyan"
         ],
-        "published": "2026-12-11T17:45:11Z"
+        "published": "2026-12-14T17:52:54Z"
       },
       {
-        "title": "No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines",
-        "url": "http://arxiv.org/abs/2612.18892v1",
-        "summary": "A chest CT report documents the examination and guides patient care, so it must state accurately which abnormalities are present, where they lie, and how large they are. Yet 3D CT report generation benchmarks mostly score findings alone and rarely include reference points showing how strong a model really is. We address both gaps by scoring location and size alongside findings and comparing every model with a floor and a bar. A wrong-patient report sets the floor, showing what a report scores without reading the scan. A modular baseline built from standard components sets the bar, showing what these components achieve without end-to-end training. We evaluate eleven open-weight models on CT-RATE (n = 1,564) and ten on an external hospital cohort with German reports (n = 2,953), using language-model judges and deterministic location and size checks. Beside these reference points, seemingly high finding scores tell a different story. Many published models fail to clear the modular bar, about half do not even surpass the wrong-patient floor on findings across both cohorts, and clearing the floor can still rest largely on scan-independent habits. This pattern grows more severe on anatomical localization and lesion measurement: on CT-RATE, only three recent models, trained with larger cohorts, reinforcement learning, or measurement tools, consistently surpass the bar. Comparing modular and end-to-end models built from identical components, end-to-end training improves generalization and lung-lobe localization over the baseline when visual tokens are pooled inside lesion masks. Overall, no model, published or ours, states lesion sizes reliably. High finding scores alone therefore do not show that a report is clinically useful, and new models should be judged on location and size against both the floor and the bar. We release our evaluation code and generated CT-RATE reports.",
+        "title": "Synthetic Outcome-Augmented Recursive Learning as a Checkpoint Ensemble: Optimal Weight Selection and Oracle Prediction",
+        "url": "http://arxiv.org/abs/2612.22799v1",
+        "summary": "Recursive learning, which trains a model on synthetic data generated by the model itself, is an important training paradigm in machine learning. Understanding why and when such self-feedback improves model performance remains an intriguing challenge. To provide insights into this phenomenon, we consider recursive learning with least-squares gradient flow under a high-dimensional linear model. We show that, although synthetic outcomes generated by the model itself add no new measurements, they can improve prediction through implicit ensembling. Specifically, we derive an exact representation of the recursive predictor as a signed ensemble of predictions at different training times along the original training path. Combining these predictions can offset prediction errors and provide greater flexibility than selecting a single stopping time. Building on this representation, we propose Adaptively Weighted synthetic outcome-Augmented Recursive Ensembling (AWARE). The procedure jointly selects the weights assigned to predictions at different training times using a leave-one-out criterion. Under suitable conditions, we establish asymptotic prediction optimality of AWARE relative to the best bounded signed ensemble along the training path. Simulations and real-data analyses predicting B-cell and CD4 T-cell proportions from DNA methylation measurements demonstrate the predictive gains of AWARE.",
         "authors": [
-          "Maulik Chevli",
-          "Johannes Brandt",
-          "Rickmer Braren",
-          "Daniel Rueckert",
-          "Philip M\u00fcller"
+          "Ruoyu Wang",
+          "Qiushi Bu",
+          "Zhonghua Liu"
         ],
-        "published": "2026-12-11T17:35:45Z"
+        "published": "2026-12-14T17:52:34Z"
       }
     ],
     "github_trending": [
@@ -1245,133 +1245,126 @@
         "url": "https://github.com/magnitudedev/magnitude",
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
-        "stars_this_week": "19,215"
-      },
-      {
-        "name": "RinDig/icm-architect",
-        "url": "https://github.com/RinDig/icm-architect",
-        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-        "language": "Python",
-        "stars_this_week": "12,100"
-      },
-      {
-        "name": "langbot-app/LangBot",
-        "url": "https://github.com/langbot-app/LangBot",
-        "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001Knowledge\u3001Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-        "language": "Python",
-        "stars_this_week": "24,578"
+        "stars_this_week": "20,013"
       },
       {
         "name": "mksglu/context-mode",
         "url": "https://github.com/mksglu/context-mode",
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
-        "stars_this_week": "39,558"
+        "stars_this_week": "40,734"
       },
       {
-        "name": "jesdga95/basalt",
-        "url": "https://github.com/jesdga95/basalt",
-        "description": "Local inference engine optimized for NVIDIA Blackwell",
-        "language": "C++",
-        "stars_this_week": "6,897"
+        "name": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001Knowledge\u3001Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "stars_this_week": "24,915"
+      },
+      {
+        "name": "RinDig/icm-architect",
+        "url": "https://github.com/RinDig/icm-architect",
+        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "language": "Python",
+        "stars_this_week": "12,541"
       },
       {
         "name": "BitterSecurity/Decepticon",
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars_this_week": "12,512"
+        "stars_this_week": "14,455"
       },
       {
-        "name": "thesysdev/openui",
-        "url": "https://github.com/thesysdev/openui",
-        "description": "The Open Standard for Generative UI",
-        "language": "TypeScript",
-        "stars_this_week": "23,502"
-      },
-      {
-        "name": "Niko1221/Strata",
-        "url": "https://github.com/Niko1221/Strata",
-        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "name": "jesdga95/basalt",
+        "url": "https://github.com/jesdga95/basalt",
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
-        "stars_this_week": "62,899"
+        "stars_this_week": "7,227"
       },
       {
         "name": "koala73/worldmonitor",
         "url": "https://github.com/koala73/worldmonitor",
         "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
         "language": "TypeScript",
-        "stars_this_week": "94,463"
+        "stars_this_week": "94,874"
       },
       {
         "name": "stablyai/orca",
         "url": "https://github.com/stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stars_this_week": "180,965"
+        "stars_this_week": "184,488"
       },
       {
-        "name": "andrewyng/openworker",
-        "url": "https://github.com/andrewyng/openworker",
-        "description": null,
-        "language": "Python",
-        "stars_this_week": "23,512"
+        "name": "Niko1221/Strata",
+        "url": "https://github.com/Niko1221/Strata",
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "language": "C++",
+        "stars_this_week": "63,847"
       },
       {
         "name": "PurpleDoubleD/locally-uncensored",
         "url": "https://github.com/PurpleDoubleD/locally-uncensored",
         "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
         "language": "TypeScript",
-        "stars_this_week": "8,765"
+        "stars_this_week": "9,161"
       },
       {
-        "name": "Infisical/infisical",
-        "url": "https://github.com/Infisical/infisical",
-        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "name": "thesysdev/openui",
+        "url": "https://github.com/thesysdev/openui",
+        "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
-        "stars_this_week": "34,040"
+        "stars_this_week": "23,823"
       },
       {
         "name": "unslothai/unsloth",
         "url": "https://github.com/unslothai/unsloth",
-        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "language": "Python",
-        "stars_this_week": "83,905"
+        "stars_this_week": "84,097"
       },
       {
-        "name": "jackwener/OpenCLI",
-        "url": "https://github.com/jackwener/OpenCLI",
-        "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-        "language": "JavaScript",
-        "stars_this_week": "33,383"
-      },
-      {
-        "name": "VoltAgent/awesome-design-md",
-        "url": "https://github.com/VoltAgent/awesome-design-md",
-        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-        "language": null,
-        "stars_this_week": "140,305"
+        "name": "andrewyng/openworker",
+        "url": "https://github.com/andrewyng/openworker",
+        "description": null,
+        "language": "Python",
+        "stars_this_week": "23,609"
       },
       {
         "name": "hindsightai/hindsight",
         "url": "https://github.com/hindsightai/hindsight",
         "description": "Hindsight: Agent Memory That Learns",
         "language": "Python",
-        "stars_this_week": "72,746"
+        "stars_this_week": "73,469"
       },
       {
-        "name": "jundot/omlx",
-        "url": "https://github.com/jundot/omlx",
-        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+        "name": "forcedotcom/sf-skills",
+        "url": "https://github.com/forcedotcom/sf-skills",
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
         "language": "Python",
-        "stars_this_week": "25,690"
+        "stars_this_week": "1,650"
       },
       {
         "name": "tt-a1i/archify",
         "url": "https://github.com/tt-a1i/archify",
         "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
         "language": "JavaScript",
-        "stars_this_week": "109,845"
+        "stars_this_week": "110,599"
+      },
+      {
+        "name": "ethanplusai/sellbird",
+        "url": "https://github.com/ethanplusai/sellbird",
+        "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "language": "Python",
+        "stars_this_week": "11,402"
+      },
+      {
+        "name": "xtool-org/xtool",
+        "url": "https://github.com/xtool-org/xtool",
+        "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+        "language": "Swift",
+        "stars_this_week": "18,376"
       }
     ],
     "twitter": []
