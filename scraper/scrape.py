@@ -40,9 +40,9 @@ ARXIV_CATEGORIES = ["cs.AI", "cs.LG", "cs.CL"]
 # Negative keywords appended to the X/Twitter query to kill spam at the source
 TWITTER_NEGATIVE_KEYWORDS = ["-course", "-giveaway", "-crypto"]
 
-# X/Twitter is the one paid source (twitterapi.io). Reads from an env var
-# so the key is never committed — set it as a GitHub Actions secret named
-# TWITTERAPI_KEY. If it's not set, the script just skips this source.
+# Optional metered X search. Pass the chosen provider's key to the scraper
+# through its environment. Never reuse a TwitterAPI.io key for Sorsa.
+SORSA_API_KEY = os.environ.get("SORSA_API_KEY", "").strip()
 TWITTERAPI_KEY = os.environ.get("TWITTERAPI_KEY")
 
 HEADERS = {"User-Agent": "market-research-dashboard/1.0"}
@@ -415,15 +415,16 @@ def fetch_github_repos_fallback():
 
 
 # ---------------------------------------------------------------------------
-# 8. X / Twitter — twitterapi.io (the one paid source)
+# 8. X / Twitter — optional metered search
 # ---------------------------------------------------------------------------
 
 def fetch_twitter(topic):
-    if not TWITTERAPI_KEY:
-        log("Skipping X/Twitter — no TWITTERAPI_KEY set.")
+    if not (SORSA_API_KEY or TWITTERAPI_KEY):
+        log("Skipping X/Twitter — no search key set.")
         return []
 
-    log("Fetching X/Twitter (twitterapi.io)...")
+    provider = "Sorsa" if SORSA_API_KEY else "twitterapi.io"
+    log(f"Fetching X/Twitter ({provider})...")
     results = []
     query_base = f"{topic} " + " ".join(TWITTER_NEGATIVE_KEYWORDS)
 
@@ -431,30 +432,44 @@ def fetch_twitter(topic):
     # the first batch that comes back with results.
     for min_faves in (500, 300, 100, 20):
         try:
-            resp = requests.get(
-                "https://api.twitterapi.io/twitter/tweet/advanced_search",
-                params={
-                    "query": f"{query_base} min_faves:{min_faves}",
-                    "queryType": "Latest",
-                },
-                headers={**HEADERS, "X-API-Key": TWITTERAPI_KEY},
-                timeout=20,
-            )
-            if not resp.ok:
-                continue
+            query = f"{query_base} min_faves:{min_faves}"
+            if SORSA_API_KEY:
+                resp = requests.post(
+                    "https://api.sorsa.io/v3/search-tweets",
+                    json={"query": query, "order": "latest"},
+                    headers={**HEADERS, "ApiKey": SORSA_API_KEY},
+                    timeout=20, allow_redirects=False,
+                )
+            else:
+                resp = requests.get(
+                    "https://api.twitterapi.io/twitter/tweet/advanced_search",
+                    params={"query": query, "queryType": "Latest"},
+                    headers={**HEADERS, "X-API-Key": TWITTERAPI_KEY},
+                    timeout=20,
+                )
+            # Relaxing the threshold cannot fix auth, rate limits or downtime.
+            if resp.status_code != 200:
+                log(f"  {provider} search stopped (HTTP {resp.status_code}).")
+                break
             tweets = resp.json().get("tweets", [])
             if tweets:
                 for t in tweets:
+                    user = t.get("author") or t.get("user") or {}
+                    author = user.get("userName") or user.get("username")
+                    url = t.get("url") or t.get("twitterUrl")
+                    if not url and t.get("id"):
+                        url = f"https://x.com/{author or 'i'}/status/{t['id']}"
                     results.append({
-                        "text": t.get("text"),
-                        "url": t.get("url") or t.get("twitterUrl"),
-                        "author": (t.get("author") or {}).get("userName"),
-                        "likes": t.get("likeCount"),
-                        "created_at": t.get("createdAt"),
+                        "text": t.get("text") or t.get("full_text"),
+                        "url": url,
+                        "author": author,
+                        "likes": t.get("likeCount", t.get("likes_count")),
+                        "created_at": t.get("createdAt") or t.get("created_at"),
                     })
                 break
         except Exception as e:
             log(f"  X/Twitter fetch failed at min_faves={min_faves}: {e}")
+            break
 
     return results
 
