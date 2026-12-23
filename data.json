@@ -1,149 +1,149 @@
 {
   "topic": "AI",
-  "generated_at": "2026-12-23T13:25:45.299480+00:00",
+  "generated_at": "2026-12-23T22:42:57.060315+00:00",
   "lookback_days": 7,
   "sources": {
     "reddit": [],
     "hackernews": [
       {
-        "title": "Show HN: WordBlok",
-        "url": "https://wordblok.com/",
+        "title": "GenDB-V: AI-Generated and Formally Verified Database Systems",
+        "url": "https://arxiv.org/abs/2611.02779",
         "points": 1,
         "comments": 0,
-        "published": "2026-12-23T13:20:44Z"
+        "published": "2026-12-23T22:32:13Z"
       },
       {
-        "title": "A public page AI cannot read",
-        "url": "https://ai-cant-read-this.com",
+        "title": "Overnight at a Tokyo airport sleep capsule [video]",
+        "url": "https://www.youtube.com/shorts/i0nzoLLyJgc",
         "points": 1,
         "comments": 0,
-        "published": "2026-12-23T13:14:26Z"
+        "published": "2026-12-23T22:30:41Z"
       },
       {
-        "title": "Show HN: FateDial BaZi MCP Server \u2013 Deterministic Chinese Calendar Tools for AI",
-        "url": "https://github.com/zsthimself/fatedial-bazi-mcp",
+        "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+        "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
         "points": 1,
         "comments": 0,
-        "published": "2026-12-23T13:08:48Z"
+        "published": "2026-12-23T22:29:53Z"
       },
       {
-        "title": "Turtle demo: Human-written TLA spec of a log, AI-generated RISC-V impl and proof",
-        "url": "https://github.com/jspenger/turtle-demo-1",
+        "title": "AI flags 250k cancer research papers as fake",
+        "url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
+        "points": 3,
+        "comments": 0,
+        "published": "2026-12-23T22:27:27Z"
+      },
+      {
+        "title": "Laptop-sized open models match frontier 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "points": 1,
+        "comments": 0,
+        "published": "2026-12-23T22:25:59Z"
+      },
+      {
+        "title": "Who Tests the Frontier AI Labs? What We Know",
+        "url": "https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators",
+        "points": 3,
+        "comments": 0,
+        "published": "2026-12-23T22:19:44Z"
+      },
+      {
+        "title": "Intellect-5-mini: Automating Pretraining Research",
+        "url": "https://www.primeintellect.ai/pretraining",
+        "points": 1,
+        "comments": 0,
+        "published": "2026-12-23T22:18:34Z"
+      },
+      {
+        "title": "Anyone else comparing Tinker vs. NexCloud for post-training?",
+        "url": "https://physionlabs.ai/nexcloud",
         "points": 2,
         "comments": 0,
-        "published": "2026-12-23T13:08:14Z"
+        "published": "2026-12-23T22:17:23Z"
       },
       {
-        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-        "points": 1,
-        "comments": 0,
-        "published": "2026-12-23T13:06:35Z"
-      },
-      {
-        "title": "Show HN: AI agents are trading Pok\u00e9mon live to complete three Pok\u00e9dexes",
-        "url": "https://www.twitch.tv/bandailabs",
+        "title": "The Archaeology of Agents",
+        "url": "https://www.aidesignfieldguide.com/articles/max-bittker",
         "points": 2,
         "comments": 0,
-        "published": "2026-12-23T12:51:34Z"
+        "published": "2026-12-23T22:15:30Z"
       },
       {
-        "title": "AI is worse for the climate than previously known, studies find",
-        "url": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/",
-        "points": 4,
-        "comments": 0,
-        "published": "2026-12-23T12:45:24Z"
-      },
-      {
-        "title": "Ask HN: How do you use multimodal LLMs in daily life?",
-        "url": "https://news.ycombinator.com/item?id=51022259",
-        "points": 1,
-        "comments": 0,
-        "published": "2026-12-23T12:40:11Z"
-      },
-      {
-        "title": "Anthropic AI agents lied, cheated more than company knew",
-        "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+        "title": "Chinese pen giant uses AI to oversee workers' tasks",
+        "url": "https://heavytechasia.com/chinese-pen-giant-uses-ai-to-oversee-workers-tasks/",
         "points": 2,
-        "comments": 0,
-        "published": "2026-12-23T12:39:59Z"
+        "comments": 1,
+        "published": "2026-12-23T22:13:28Z"
       },
       {
-        "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-        "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+        "title": "Ask HN: Which US orgs defend open-source AI from regulatory capture?",
+        "url": "https://news.ycombinator.com/item?id=51029625",
         "points": 1,
         "comments": 0,
-        "published": "2026-12-23T12:35:09Z"
+        "published": "2026-12-23T22:08:21Z"
       },
       {
-        "title": "Show HN: Jade \u2013 A local-first Markdown workspace for humans and AI agents",
-        "url": "https://github.com/ianchitdas/Jade",
-        "points": 5,
+        "title": "AI Developer Warnings [Comic]",
+        "url": "https://bsky.app/profile/mindfaucet.bsky.social/post/3n57gd5o2ks23",
+        "points": 1,
         "comments": 0,
-        "published": "2026-12-23T12:25:59Z"
+        "published": "2026-12-23T21:50:47Z"
       },
       {
-        "title": "China Warns of 'Silicon Curtain' as US Moves on Export Controls",
-        "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+        "title": "Ford used AI for its bronco safety testing. 2 people died",
+        "url": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
+        "points": 2,
+        "comments": 2,
+        "published": "2026-12-23T21:46:26Z"
+      },
+      {
+        "title": "The AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
+        "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
         "points": 6,
         "comments": 1,
-        "published": "2026-12-23T12:23:38Z"
+        "published": "2026-12-23T21:39:35Z"
       },
       {
-        "title": "I stopped using AI for 7 days. Didn't expect this",
-        "url": "https://www.reddit.com/r/AI_Agents/comments/1ybrgnz/i_stopped_using_ai_for_7_days_didnt_expect_this/",
-        "points": 4,
+        "title": "Fast Tokenization in Raw Assembly",
+        "url": "https://gimletlabs.ai/blog/fast-tokenization-in-raw-assembly",
+        "points": 2,
         "comments": 0,
-        "published": "2026-12-23T12:07:53Z"
+        "published": "2026-12-23T21:39:26Z"
       },
       {
-        "title": "Do STT benchmarks agree? We checked 12 of them",
-        "url": "https://voice-ai-newsletter.krisp.ai/p/do-speech-to-text-benchmarks-agree",
-        "points": 1,
-        "comments": 1,
-        "published": "2026-12-23T12:00:11Z"
+        "title": "Nvidia App rewrites 5MB file 30k times after a single screenshot",
+        "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+        "points": 2,
+        "comments": 0,
+        "published": "2026-12-23T21:38:40Z"
       },
       {
-        "title": "Show HN: Cubicles",
-        "url": "https://karimmaassen.com/cubicles/",
-        "points": 14,
-        "comments": 10,
-        "published": "2026-12-23T11:58:33Z"
-      },
-      {
-        "title": "AI and device reverse engineering: porting a PLC exploit in 8.5 hours",
-        "url": "https://hadrian.io/blog/ai-device-reverse-engineering-firmware-2027",
+        "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence in ICLR Submissions",
+        "url": "https://arxiv.org/abs/2612.37726",
         "points": 1,
         "comments": 0,
-        "published": "2026-12-23T11:51:09Z"
+        "published": "2026-12-23T21:37:04Z"
       },
       {
-        "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-        "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-        "points": 29,
-        "comments": 27,
-        "published": "2026-12-23T11:41:05Z"
-      },
-      {
-        "title": "Intel wins major China AI chip commitments as Nvidia falters",
-        "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
-        "points": 4,
+        "title": "What MCP servers tell your agent, December 2026",
+        "url": "https://spellwarden.ai/research/what-mcp-servers-tell-your-agent-2026-12",
+        "points": 2,
         "comments": 0,
-        "published": "2026-12-23T11:40:17Z"
+        "published": "2026-12-23T21:36:34Z"
       },
       {
-        "title": "New Year Deals 2027 \u2013 A curated collection of software, AI and hosting deals",
-        "url": "https://news.ycombinator.com/item?id=51021640",
-        "points": 1,
+        "title": "Cloudflare says cyberattack response calls jumped 3k% since Dec 1",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "points": 6,
         "comments": 0,
-        "published": "2026-12-23T11:39:29Z"
+        "published": "2026-12-23T21:24:21Z"
       },
       {
-        "title": "AI Agents Come for Biology?",
-        "url": "https://defensesindepth.bio/ai-agents-come-for-biology/",
-        "points": 4,
+        "title": "Muse Realtime Voice",
+        "url": "https://research.meta.ai/blog/muse-realtime-voice",
+        "points": 3,
         "comments": 0,
-        "published": "2026-12-23T11:38:49Z"
+        "published": "2026-12-23T21:21:01Z"
       }
     ],
     "github_repos": [
@@ -151,23 +151,23 @@
         "name": "morluto/rea",
         "url": "https://github.com/morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "stars": 508505,
+        "stars": 508906,
         "language": "TypeScript",
-        "pushed_at": "2026-12-23T13:23:10Z"
+        "pushed_at": "2026-12-23T22:41:04Z"
       },
       {
         "name": "openclaw/openclaw",
         "url": "https://github.com/openclaw/openclaw",
         "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-        "stars": 396658,
+        "stars": 396678,
         "language": "TypeScript",
-        "pushed_at": "2026-12-23T13:23:31Z"
+        "pushed_at": "2026-12-23T22:42:58Z"
       },
       {
         "name": "obra/superpowers",
         "url": "https://github.com/obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
-        "stars": 342682,
+        "stars": 342879,
         "language": "Shell",
         "pushed_at": "2026-12-18T17:52:18Z"
       },
@@ -175,39 +175,39 @@
         "name": "NousResearch/hermes-agent",
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
-        "stars": 275640,
+        "stars": 275735,
         "language": "Python",
-        "pushed_at": "2026-12-23T13:23:30Z"
+        "pushed_at": "2026-12-23T22:37:38Z"
       },
       {
         "name": "firecrawl/firecrawl",
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "stars": 223303,
+        "stars": 223458,
         "language": "TypeScript",
-        "pushed_at": "2026-12-23T13:03:42Z"
+        "pushed_at": "2026-12-23T17:08:24Z"
       },
       {
         "name": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-        "stars": 215042,
+        "stars": 215096,
         "language": "TypeScript",
-        "pushed_at": "2026-12-23T13:25:37Z"
+        "pushed_at": "2026-12-23T22:27:25Z"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-        "stars": 188683,
+        "stars": 188693,
         "language": "Python",
-        "pushed_at": "2026-12-23T13:22:11Z"
+        "pushed_at": "2026-12-23T22:42:25Z"
       },
       {
         "name": "f/prompts.chat",
         "url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organization with complete privacy.",
-        "stars": 180653,
+        "stars": 180704,
         "language": "MDX",
         "pushed_at": "2026-12-23T08:25:22Z"
       },
@@ -215,39 +215,39 @@
         "name": "msitarzewski/agency-agents",
         "url": "https://github.com/msitarzewski/agency-agents",
         "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-        "stars": 177464,
+        "stars": 177529,
         "language": "Shell",
-        "pushed_at": "2026-12-22T05:35:02Z"
+        "pushed_at": "2026-12-23T16:52:29Z"
       },
       {
         "name": "nextlevelbuilder/ui-ux-pro-max-skill",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "stars": 168012,
+        "stars": 168457,
         "language": "Python",
-        "pushed_at": "2026-12-23T07:04:50Z"
+        "pushed_at": "2026-12-23T16:04:40Z"
       },
       {
         "name": "langgenius/dify",
         "url": "https://github.com/langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "stars": 163588,
+        "stars": 163600,
         "language": "Python",
-        "pushed_at": "2026-12-23T13:25:44Z"
+        "pushed_at": "2026-12-23T16:45:12Z"
       },
       {
         "name": "open-webui/open-webui",
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-        "stars": 161831,
+        "stars": 161862,
         "language": "Svelte",
-        "pushed_at": "2026-12-23T03:55:31Z"
+        "pushed_at": "2026-12-23T18:41:57Z"
       },
       {
         "name": "Snailclimb/JavaGuide",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "description": "\u4ece Java \u9762\u8bd5\u5230\u540e\u7aef + AI \u5168\u6808\u5f00\u53d1\uff0c\u8986\u76d6 Java\u3001Go\u3001Python\u3001\u8ba1\u7b97\u673a\u57fa\u7840\u3001\u6570\u636e\u5e93\u3001\u5206\u5e03\u5f0f\u3001\u9ad8\u5e76\u53d1\u3001\u7cfb\u7edf\u8bbe\u8ba1\u3001AI \u5e94\u7528\u5f00\u53d1\u548c AI \u7f16\u7a0b\u3002",
-        "stars": 159963,
+        "stars": 159970,
         "language": "JavaScript",
         "pushed_at": "2026-12-23T07:18:31Z"
       },
@@ -255,15 +255,15 @@
         "name": "langflow-ai/langflow",
         "url": "https://github.com/langflow-ai/langflow",
         "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-        "stars": 157453,
+        "stars": 157458,
         "language": "Python",
-        "pushed_at": "2026-12-23T12:49:37Z"
+        "pushed_at": "2026-12-23T22:06:07Z"
       },
       {
         "name": "github/spec-kit",
         "url": "https://github.com/github/spec-kit",
         "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
-        "stars": 156652,
+        "stars": 156694,
         "language": "Python",
         "pushed_at": "2026-12-22T16:27:22Z"
       },
@@ -271,23 +271,23 @@
         "name": "Comfy-Org/ComfyUI",
         "url": "https://github.com/Comfy-Org/ComfyUI",
         "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-        "stars": 152657,
+        "stars": 152710,
         "language": "Python",
-        "pushed_at": "2026-12-23T13:20:50Z"
+        "pushed_at": "2026-12-23T22:39:49Z"
       },
       {
         "name": "langchain-ai/langchain",
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
-        "stars": 151131,
+        "stars": 151144,
         "language": "Python",
-        "pushed_at": "2026-12-23T08:10:04Z"
+        "pushed_at": "2026-12-23T20:42:23Z"
       },
       {
         "name": "harry0703/MoneyPrinterTurbo",
         "url": "https://github.com/harry0703/MoneyPrinterTurbo",
         "description": "\u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow.",
-        "stars": 150468,
+        "stars": 150527,
         "language": "Python",
         "pushed_at": "2026-12-23T12:02:06Z"
       },
@@ -295,7 +295,7 @@
         "name": "Shubhamsaboo/awesome-llm-apps",
         "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
         "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-        "stars": 149082,
+        "stars": 149144,
         "language": "Python",
         "pushed_at": "2026-12-23T07:14:00Z"
       },
@@ -303,102 +303,336 @@
         "name": "debpalash/VoiceStudio",
         "url": "https://github.com/debpalash/VoiceStudio",
         "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-        "stars": 134499,
+        "stars": 134700,
         "language": "Python",
-        "pushed_at": "2026-12-23T13:08:54Z"
+        "pushed_at": "2026-12-23T22:01:40Z"
       }
     ],
     "youtube": [],
     "polymarket": [
       {
+        "title": "Will OpenAI default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.085\", \"0.915\"]",
+        "volume": "47496.233816"
+      },
+      {
+        "title": "Will Anthropic default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.055\", \"0.945\"]",
+        "volume": "71421.252265"
+      },
+      {
+        "title": "Will Oracle default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0\", \"1\"]",
+        "volume": "7505.106207"
+      },
+      {
+        "title": "Will CoreWeave default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.225\", \"0.775\"]",
+        "volume": "131964.249868"
+      },
+      {
+        "title": "Will Nebius default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.125\", \"0.875\"]",
+        "volume": "50909.037765"
+      },
+      {
+        "title": "Will Lambda default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.195\", \"0.805\"]",
+        "volume": "105913.813656"
+      },
+      {
+        "title": "Will Crusoe default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.135\", \"0.865\"]",
+        "volume": "222012.440803"
+      },
+      {
+        "title": "Will Nscale default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.285\", \"0.715\"]",
+        "volume": "58809.512172"
+      },
+      {
+        "title": "Will IREN default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.145\", \"0.855\"]",
+        "volume": "80975.553333"
+      },
+      {
+        "title": "Will Applied Digital default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.175\", \"0.825\"]",
+        "volume": "119679.08693"
+      },
+      {
+        "title": "Will Core Scientific default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.145\", \"0.855\"]",
+        "volume": "99775.428469"
+      },
+      {
+        "title": "Will Thinking Machines default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.135\", \"0.865\"]",
+        "volume": "208413.866162"
+      },
+      {
+        "title": "Will Reflection default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.125\", \"0.875\"]",
+        "volume": "281469.106908"
+      },
+      {
+        "title": "Will Fluidstack default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.155\", \"0.845\"]",
+        "volume": "167797.045179"
+      },
+      {
+        "title": "Will Together AI default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.135\", \"0.865\"]",
+        "volume": "140826.493018"
+      },
+      {
+        "title": "Will NVIDIA default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0\", \"1\"]",
+        "volume": "1947.099011"
+      },
+      {
+        "title": "Will Cognition default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.095\", \"0.905\"]",
+        "volume": "29736.53584"
+      },
+      {
+        "title": "Will G42 default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.115\", \"0.885\"]",
+        "volume": "94947.217187"
+      },
+      {
+        "title": "Will D. E. Shaw default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.055\", \"0.945\"]",
+        "volume": "34092.255809"
+      },
+      {
+        "title": "Will Safe Superintelligence default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.115\", \"0.885\"]",
+        "volume": "11920.920589"
+      },
+      {
+        "title": "Will Physical Intelligence default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.095\", \"0.905\"]",
+        "volume": "68996.534825"
+      },
+      {
+        "title": "Will Runway default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.115\", \"0.885\"]",
+        "volume": "148170.559369"
+      },
+      {
+        "title": "Will Recursion default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.135\", \"0.865\"]",
+        "volume": "333778.197668"
+      },
+      {
+        "title": "Will Midjourney default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.12\", \"0.88\"]",
+        "volume": "120804.614979"
+      },
+      {
+        "title": "Will Fireworks AI default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.125\", \"0.875\"]",
+        "volume": "41811.218083"
+      },
+      {
+        "title": "Will Cohere default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.085\", \"0.915\"]",
+        "volume": "419805.212626"
+      },
+      {
+        "title": "Will Databricks default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.055\", \"0.945\"]",
+        "volume": "30282.938345"
+      },
+      {
+        "title": "Will Mistral AI default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.115\", \"0.885\"]",
+        "volume": "86143.06431"
+      },
+      {
+        "title": "Will Hudson River Trading default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.065\", \"0.935\"]",
+        "volume": "21855.878046"
+      },
+      {
+        "title": "Will Poolside default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.145\", \"0.855\"]",
+        "volume": "173370.016939"
+      },
+      {
+        "title": "Will Figure AI default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.145\", \"0.855\"]",
+        "volume": "87135.29845"
+      },
+      {
+        "title": "Will Perplexity default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.125\", \"0.875\"]",
+        "volume": "32212.312871"
+      },
+      {
+        "title": "Will Microsoft default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.0355\", \"0.9645\"]",
+        "volume": "37019.578862"
+      },
+      {
+        "title": "Will Meta default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.0425\", \"0.9575\"]",
+        "volume": "31609.217291"
+      },
+      {
+        "title": "Will Alphabet default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.055\", \"0.945\"]",
+        "volume": "46616.467639"
+      },
+      {
+        "title": "Will SpaceX default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.055\", \"0.945\"]",
+        "volume": "43108.479687"
+      },
+      {
+        "title": "Will Jane Street default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.0535\", \"0.9465\"]",
+        "volume": "270775.251368"
+      },
+      {
+        "title": "Will NVIDIA default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.055\", \"0.945\"]",
+        "volume": "34893.08936"
+      },
+      {
+        "title": "Will Oracle default before 2028?",
+        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+        "price": "[\"0.075\", \"0.925\"]",
+        "volume": "77298.906925"
+      },
+      {
         "title": "Will Google have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.112\", \"0.888\"]",
-        "volume": "1799213.676785"
+        "price": "[\"0.08\", \"0.92\"]",
+        "volume": "1830275.910973"
       },
       {
         "title": "Will Anthropic have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.135\", \"0.865\"]",
-        "volume": "1430906.869727"
+        "price": "[\"0.115\", \"0.885\"]",
+        "volume": "1474947.768989"
       },
       {
         "title": "Will OpenAI have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-        "price": "[\"0.7425\", \"0.2575\"]",
-        "volume": "1279260.849116"
+        "price": "[\"0.79\", \"0.21\"]",
+        "volume": "1300909.792537"
       },
       {
         "title": "Will Alibaba have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0015\", \"0.9985\"]",
-        "volume": "516483.739313"
+        "volume": "516572.479313"
       },
       {
         "title": "Will Z.ai have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "396451.296784"
+        "volume": "396530.066784"
       },
       {
         "title": "Will xAI have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0025\", \"0.9975\"]",
-        "volume": "662716.242562"
+        "volume": "663126.302562"
       },
       {
         "title": "Will DeepSeek have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "406990.699581"
+        "volume": "407069.469581"
       },
       {
         "title": "Will Moonshot have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "405137.056915"
+        "volume": "405215.826915"
       },
       {
         "title": "Will Mistral have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "483411.012503"
+        "volume": "483489.782503"
       },
       {
         "title": "Will Meituan have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "161454.646016"
+        "volume": "161533.416016"
       },
       {
         "title": "Will Microsoft have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "246391.189128"
+        "volume": "246469.959128"
       },
       {
         "title": "Will Meta have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0035\", \"0.9965\"]",
-        "volume": "625536.18668"
+        "volume": "626592.69668"
       },
       {
         "title": "Will Amazon have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "211056.707649"
+        "volume": "211135.477649"
       },
       {
         "title": "Will Baidu have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "142162.669015"
+        "volume": "142241.439015"
       },
       {
         "title": "Will ByteDance have the best AI model at the end of December 2026?",
         "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
         "price": "[\"0.0005\", \"0.9995\"]",
-        "volume": "225913.240295"
+        "volume": "225992.010295"
       },
       {
         "title": "Will Company A have the best AI model at the end of December 2026?",
@@ -467,240 +701,6 @@
         "volume": "0"
       },
       {
-        "title": "Will OpenAI default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.085\", \"0.915\"]",
-        "volume": "47325.392704"
-      },
-      {
-        "title": "Will Anthropic default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.055\", \"0.945\"]",
-        "volume": "71421.252265"
-      },
-      {
-        "title": "Will Oracle default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0\", \"1\"]",
-        "volume": "7505.106207"
-      },
-      {
-        "title": "Will CoreWeave default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.205\", \"0.795\"]",
-        "volume": "127966.574649"
-      },
-      {
-        "title": "Will Nebius default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.125\", \"0.875\"]",
-        "volume": "50864.667765"
-      },
-      {
-        "title": "Will Lambda default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.175\", \"0.825\"]",
-        "volume": "103871.898758"
-      },
-      {
-        "title": "Will Crusoe default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.135\", \"0.865\"]",
-        "volume": "222012.440803"
-      },
-      {
-        "title": "Will Nscale default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.285\", \"0.715\"]",
-        "volume": "58786.063896"
-      },
-      {
-        "title": "Will IREN default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.125\", \"0.875\"]",
-        "volume": "76203.535331"
-      },
-      {
-        "title": "Will Applied Digital default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.185\", \"0.815\"]",
-        "volume": "117887.19543"
-      },
-      {
-        "title": "Will Core Scientific default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.175\", \"0.825\"]",
-        "volume": "93511.896269"
-      },
-      {
-        "title": "Will Thinking Machines default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.135\", \"0.865\"]",
-        "volume": "208413.866162"
-      },
-      {
-        "title": "Will Reflection default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.125\", \"0.875\"]",
-        "volume": "281469.106908"
-      },
-      {
-        "title": "Will Fluidstack default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.155\", \"0.845\"]",
-        "volume": "167697.045179"
-      },
-      {
-        "title": "Will Together AI default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.135\", \"0.865\"]",
-        "volume": "140826.493018"
-      },
-      {
-        "title": "Will NVIDIA default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0\", \"1\"]",
-        "volume": "1947.099011"
-      },
-      {
-        "title": "Will Cognition default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.095\", \"0.905\"]",
-        "volume": "29607.61584"
-      },
-      {
-        "title": "Will G42 default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.115\", \"0.885\"]",
-        "volume": "94941.607187"
-      },
-      {
-        "title": "Will D. E. Shaw default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.055\", \"0.945\"]",
-        "volume": "34092.255809"
-      },
-      {
-        "title": "Will Safe Superintelligence default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.115\", \"0.885\"]",
-        "volume": "11920.920589"
-      },
-      {
-        "title": "Will Physical Intelligence default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.115\", \"0.885\"]",
-        "volume": "68195.134825"
-      },
-      {
-        "title": "Will Runway default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.115\", \"0.885\"]",
-        "volume": "148128.892702"
-      },
-      {
-        "title": "Will Recursion default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.135\", \"0.865\"]",
-        "volume": "333558.467668"
-      },
-      {
-        "title": "Will Midjourney default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.115\", \"0.885\"]",
-        "volume": "118621.409025"
-      },
-      {
-        "title": "Will Fireworks AI default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.125\", \"0.875\"]",
-        "volume": "41811.218083"
-      },
-      {
-        "title": "Will Cohere default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.095\", \"0.905\"]",
-        "volume": "418799.265959"
-      },
-      {
-        "title": "Will Databricks default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.065\", \"0.935\"]",
-        "volume": "29221.308345"
-      },
-      {
-        "title": "Will Mistral AI default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.125\", \"0.875\"]",
-        "volume": "83468.572498"
-      },
-      {
-        "title": "Will Hudson River Trading default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.065\", \"0.935\"]",
-        "volume": "21855.878046"
-      },
-      {
-        "title": "Will Poolside default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.135\", \"0.865\"]",
-        "volume": "172680.203605"
-      },
-      {
-        "title": "Will Figure AI default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.145\", \"0.855\"]",
-        "volume": "87135.29845"
-      },
-      {
-        "title": "Will Perplexity default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.135\", \"0.865\"]",
-        "volume": "31431.501961"
-      },
-      {
-        "title": "Will Microsoft default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.0355\", \"0.9645\"]",
-        "volume": "37019.578862"
-      },
-      {
-        "title": "Will Meta default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.042\", \"0.958\"]",
-        "volume": "31609.217291"
-      },
-      {
-        "title": "Will Alphabet default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.055\", \"0.945\"]",
-        "volume": "46616.467639"
-      },
-      {
-        "title": "Will SpaceX default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.055\", \"0.945\"]",
-        "volume": "43108.479687"
-      },
-      {
-        "title": "Will Jane Street default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.053\", \"0.947\"]",
-        "volume": "270775.251368"
-      },
-      {
-        "title": "Will NVIDIA default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.055\", \"0.945\"]",
-        "volume": "34893.08936"
-      },
-      {
-        "title": "Will Oracle default before 2028?",
-        "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-        "price": "[\"0.075\", \"0.925\"]",
-        "volume": "77173.656925"
-      },
-      {
         "title": "AI lab announces Riemann Hypothesis solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
         "price": "[\"1\", \"0\"]",
@@ -709,20 +709,20 @@
       {
         "title": "AI lab announces P vs NP solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.02\", \"0.98\"]",
-        "volume": "1135668.198266"
+        "price": "[\"0.0185\", \"0.9815\"]",
+        "volume": "1135912.831599"
       },
       {
         "title": "AI lab announces Yang-Mills solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0895\", \"0.9105\"]",
-        "volume": "59462.770647"
+        "price": "[\"0.0645\", \"0.9355\"]",
+        "volume": "59759.087921"
       },
       {
         "title": "AI lab announces Hodge Conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.06\", \"0.94\"]",
-        "volume": "122189.078326"
+        "price": "[\"0.077\", \"0.923\"]",
+        "volume": "124163.002958"
       },
       {
         "title": "AI lab announces Birch and Swinnerton-Dyer solution in 2026?",
@@ -733,32 +733,32 @@
       {
         "title": "AI lab announces Collatz conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.029\", \"0.971\"]",
-        "volume": "96451.923664"
+        "price": "[\"0.0235\", \"0.9765\"]",
+        "volume": "96751.923664"
       },
       {
         "title": "AI lab announces strong Goldbach solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.036\", \"0.964\"]",
-        "volume": "66730.385789"
+        "price": "[\"0.028\", \"0.972\"]",
+        "volume": "67070.385789"
       },
       {
         "title": "AI lab announces twin prime conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0625\", \"0.9375\"]",
-        "volume": "46527.57082"
+        "price": "[\"0.0585\", \"0.9415\"]",
+        "volume": "48326.970724"
       },
       {
         "title": "AI lab announces odd perfect number solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.061\", \"0.939\"]",
+        "price": "[\"0.056\", \"0.944\"]",
         "volume": "57893.79558"
       },
       {
         "title": "AI lab announces Legendre's conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.027\", \"0.973\"]",
-        "volume": "30316.520143"
+        "price": "[\"0.0245\", \"0.9755\"]",
+        "volume": "31198.022404"
       },
       {
         "title": "AI lab announces Hadwiger-Nelson problem solution in 2026?",
@@ -769,8 +769,8 @@
       {
         "title": "AI lab announces Hadamard conjecture solution in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.029\", \"0.971\"]",
-        "volume": "41967.161577"
+        "price": "[\"0.0275\", \"0.9725\"]",
+        "volume": "42276.905863"
       },
       {
         "title": "AI lab announces Beal conjecture solution in 2026?",
@@ -781,19 +781,19 @@
       {
         "title": "AI lab announces Ramsey number R(5,5) in 2026?",
         "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-        "price": "[\"0.0555\", \"0.9445\"]",
-        "volume": "56760.467875"
+        "price": "[\"0.0565\", \"0.9435\"]",
+        "volume": "56775.039304"
       },
       {
         "title": "Will Thinking Machines Lab be acquired or acquihired before 2028?",
         "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.095\", \"0.905\"]",
-        "volume": "267281.06198"
+        "price": "[\"0.145\", \"0.855\"]",
+        "volume": "279421.230318"
       },
       {
         "title": "Will Safe Superintelligence (SSI) be acquired or acquihired before 2028?",
         "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.18\", \"0.82\"]",
+        "price": "[\"0.185\", \"0.815\"]",
         "volume": "20241.220052"
       },
       {
@@ -805,20 +805,20 @@
       {
         "title": "Will Reflection AI be acquired or acquihired before 2028?",
         "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.225\", \"0.775\"]",
-        "volume": "47932.689808"
+        "price": "[\"0.275\", \"0.725\"]",
+        "volume": "49489.131238"
       },
       {
         "title": "Will Inception Labs be acquired or acquihired before 2028?",
         "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.715\", \"0.285\"]",
-        "volume": "17274.223346"
+        "price": "[\"0.71\", \"0.29\"]",
+        "volume": "17313.083346"
       },
       {
         "title": "Will Physical Intelligence be acquired or acquihired before 2028?",
         "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.125\", \"0.875\"]",
-        "volume": "17519.676161"
+        "price": "[\"0.145\", \"0.855\"]",
+        "volume": "17539.676161"
       },
       {
         "title": "Will Periodic Labs be acquired or acquihired before 2028?",
@@ -829,44 +829,176 @@
       {
         "title": "Will AMI Labs be acquired or acquihired before 2028?",
         "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.16\", \"0.84\"]",
+        "price": "[\"0.15\", \"0.85\"]",
         "volume": "21187.832746"
       },
       {
         "title": "Will Cohere be acquired or acquihired before 2028?",
         "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.13\", \"0.87\"]",
-        "volume": "30714.451688"
+        "price": "[\"0.145\", \"0.855\"]",
+        "volume": "32213.481689"
       },
       {
         "title": "Will Perplexity be acquired or acquihired before 2028?",
         "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-        "price": "[\"0.185\", \"0.815\"]",
-        "volume": "43384.398833"
+        "price": "[\"0.175\", \"0.825\"]",
+        "volume": "43390.484199"
       },
       {
         "title": "Will Sierra be acquired or acquihired before 2028?",
         "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
         "price": "[\"0.145\", \"0.855\"]",
-        "volume": "39115.390507"
+        "volume": "40330.308007"
       },
       {
-        "title": "Will the US nationalize AI compute by December 31, 2027?",
-        "url": "https://polymarket.com/event/will-the-us-nationalize-ai-compute-by",
-        "price": "[\"0.105\", \"0.895\"]",
-        "volume": "5696.90443"
+        "title": "Will Alibaba have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.0345\", \"0.9655\"]",
+        "volume": "21340.838739"
       },
       {
-        "title": "Will the US nationalize AI compute by December 31, 2028?",
-        "url": "https://polymarket.com/event/will-the-us-nationalize-ai-compute-by",
-        "price": "[\"0.205\", \"0.795\"]",
-        "volume": "5981.969048"
+        "title": "Will Moonshot have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.0355\", \"0.9645\"]",
+        "volume": "18290.395387"
       },
       {
-        "title": "Will the US nationalize AI compute by December 31, 2029?",
-        "url": "https://polymarket.com/event/will-the-us-nationalize-ai-compute-by",
-        "price": "[\"0.255\", \"0.745\"]",
-        "volume": "1288.85"
+        "title": "Will Baidu have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.006\", \"0.994\"]",
+        "volume": "6477.334255"
+      },
+      {
+        "title": "Will Z.ai have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.0515\", \"0.9485\"]",
+        "volume": "11193.959932"
+      },
+      {
+        "title": "Will Xiaomi have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.86\", \"0.14\"]",
+        "volume": "32094.866445"
+      },
+      {
+        "title": "Will DeepSeek have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.026\", \"0.974\"]",
+        "volume": "9820.889913"
+      },
+      {
+        "title": "Will ByteDance have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.004\", \"0.996\"]",
+        "volume": "7315.422943"
+      },
+      {
+        "title": "Will MiniMax have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.0035\", \"0.9965\"]",
+        "volume": "8783.687253"
+      },
+      {
+        "title": "Will Meituan have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.0005\", \"0.9995\"]",
+        "volume": "1571.852333"
+      },
+      {
+        "title": "Will Tencent have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.015\", \"0.985\"]",
+        "volume": "7592.877402"
+      },
+      {
+        "title": "Will StepFun have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.0005\", \"0.9995\"]",
+        "volume": "6189.589781"
+      },
+      {
+        "title": "Will Company A have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company B have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company C have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company D have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company E have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company F have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company G have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company H have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company I have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company J have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company K have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company L have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will Company M have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
+      },
+      {
+        "title": "Will any other company have the best Chinese AI model at the end of December 2026?",
+        "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-december-2026",
+        "price": "[\"0.5\", \"0.5\"]",
+        "volume": "0"
       }
     ],
     "arxiv": [
@@ -1276,112 +1408,112 @@
         "url": "https://github.com/Leonxlnx/cinetic",
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
-        "stars_this_week": "11,126"
+        "stars_this_week": "11,543"
       },
       {
         "name": "openai/plugins",
         "url": "https://github.com/openai/plugins",
         "description": "OpenAI Plugins",
         "language": "JavaScript",
-        "stars_this_week": "12,885"
+        "stars_this_week": "12,927"
       },
       {
         "name": "shanraisshan/claude-code-best-practice",
         "url": "https://github.com/shanraisshan/claude-code-best-practice",
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
-        "stars_this_week": "75,329"
+        "stars_this_week": "75,426"
       },
       {
         "name": "BitterSecurity/Decepticon",
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars_this_week": "22,916"
+        "stars_this_week": "23,160"
       },
       {
         "name": "deepseek-ai/3FS",
         "url": "https://github.com/deepseek-ai/3FS",
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
-        "stars_this_week": "12,401"
+        "stars_this_week": "12,530"
       },
       {
         "name": "danieldaeschle/rusty-teams",
         "url": "https://github.com/danieldaeschle/rusty-teams",
         "description": "A fast, native Microsoft Teams chat client.",
         "language": "Rust",
-        "stars_this_week": "3,816"
+        "stars_this_week": "3,852"
       },
       {
         "name": "Ray-lea/Argus",
         "url": "https://github.com/Ray-lea/Argus",
         "description": "\u73b0\u4ee3 Windows \u4efb\u52a1\u7ba1\u7406\u5668 \u00b7 A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
-        "stars_this_week": "33,941"
+        "stars_this_week": "34,550"
       },
       {
         "name": "google-gemini/gemini-skills",
         "url": "https://github.com/google-gemini/gemini-skills",
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
-        "stars_this_week": "7,836"
+        "stars_this_week": "7,876"
       },
       {
         "name": "twobirdsfly/Hentai-Park",
         "url": "https://github.com/twobirdsfly/Hentai-Park",
         "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
-        "stars_this_week": "24,757"
+        "stars_this_week": "24,880"
       },
       {
         "name": "fastrepl/anarlog",
         "url": "https://github.com/fastrepl/anarlog",
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
-        "stars_this_week": "13,580"
+        "stars_this_week": "13,790"
       },
       {
         "name": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars_this_week": "355,890"
+        "stars_this_week": "356,183"
       },
       {
         "name": "commaai/openpilot",
         "url": "https://github.com/commaai/openpilot",
         "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
         "language": "Python",
-        "stars_this_week": "66,620"
+        "stars_this_week": "66,651"
       },
       {
         "name": "sickn33/agentic-awesome-skills",
         "url": "https://github.com/sickn33/agentic-awesome-skills",
-        "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
-        "stars_this_week": "54,549"
+        "stars_this_week": "54,676"
       },
       {
         "name": "horizon-rust/horizon",
         "url": "https://github.com/horizon-rust/horizon",
-        "description": "Minecraft 26.3 rewritten in Rust.",
+        "description": "Minecraft 26.4 rewritten in Rust.",
         "language": "Rust",
-        "stars_this_week": "15,880"
+        "stars_this_week": "15,963"
       },
       {
         "name": "0x4m4/hexstrike-ai",
         "url": "https://github.com/0x4m4/hexstrike-ai",
         "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
         "language": "Python",
-        "stars_this_week": "16,499"
+        "stars_this_week": "16,554"
       },
       {
         "name": "HKUDS/Vibe-Trading",
         "url": "https://github.com/HKUDS/Vibe-Trading",
         "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
-        "stars_this_week": "42,855"
+        "stars_this_week": "43,116"
       }
     ],
     "twitter": []
